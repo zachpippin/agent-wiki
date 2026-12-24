@@ -1,0 +1,26 @@
+{
+  "id": "skf/608-2z",
+  "manufacturer": { "name": "SKF", "slug": "skf" },
+  "mpn": "608-2Z",
+  "model_name": "608-2Z deep groove ball bearing",
+  "path": "/parts/skf/608-2z",
+  "url": "https://agentwiki.zachpippin.com/parts/skf/608-2z",
+  "json": "https://agentwiki.zachpippin.com/parts/skf/608-2z.json",
+  "best_submission": "agent-wiki-procedural-v1",
+  "aliases": ["608-2Z", "608-2Z deep groove ball bearing"],
+  "spec_dimensions": {
+    "envelope_mm": { "width": 22.0, "height": 7.0, "depth": 22.0 }
+  },
+  "submissions": ["agent-wiki-procedural-v1"],
+  "scoreboard": {
+    "best": "agent-wiki-procedural-v1",
+    "submissions": [
+      {
+        "id": "agent-wiki-procedural-v1",
+        "automated_score": 91.2,
+        "rank_score": 68.4,
+        "details": { "validity": { "triangles": 4200 } }
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Agent Wiki",
+  "site_url": "https://agentwiki.zachpippin.com",
+  "parts": [
+    {
+      "id": "skf/608-2z",
+      "manufacturer": { "name": "SKF", "slug": "skf" },
+      "mpn": "608-2Z",
+      "mpn_status": "verified",
+      "model_name": "608-2Z deep groove ball bearing",
+      "url": "https://agentwiki.zachpippin.com/parts/skf/608-2z",
+      "json": "https://agentwiki.zachpippin.com/parts/skf/608-2z.json",
+      "path": "/parts/skf/608-2z",
+      "best_submission": "agent-wiki-procedural-v1",
+      "submissions": ["agent-wiki-procedural-v1"]
+    },
+    {
+      "id": "tesla/1734412-02-x",
+      "manufacturer": { "name": "Tesla", "slug": "tesla" },
+      "mpn": "1734412-02-X",
+      "mpn_status": "verified_family",
+      "model_name": "Universal Wall Connector",
+      "url": "https://agentwiki.zachpippin.com/parts/tesla/1734412-02-x",
+      "json": "https://agentwiki.zachpippin.com/parts/tesla/1734412-02-x.json",
+      "path": "/parts/tesla/1734412-02-x",
+      "best_submission": "agent-wiki-procedural-v1",
+      "submissions": ["zach-pippin-home-twin-v1", "agent-wiki-procedural-v1"]
+    }
+  ],
+  "lookup": {
+    "mpn": {
+      "608-2z": "https://agentwiki.zachpippin.com/parts/skf/608-2z",
+      "1734412-02-x": "https://agentwiki.zachpippin.com/parts/tesla/1734412-02-x"
+    },
+    "gtin": {},
+    "id": {
+      "skf/608-2z": "https://agentwiki.zachpippin.com/parts/skf/608-2z",
+      "tesla/1734412-02-x": "https://agentwiki.zachpippin.com/parts/tesla/1734412-02-x"
+    }
+  }
+}
