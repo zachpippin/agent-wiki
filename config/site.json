@@ -5,6 +5,7 @@
   "owner": "Zach Pippin",
   "repo": "zachpippin/agent-wiki",
   "repo_url": "https://github.com/zachpippin/agent-wiki",
+  "site_url": "https://agentwiki.zachpippin.com",
   "default_asset_license": "CC-BY-4.0",
   "code_license": "Apache-2.0",
   "attribution": "Agent Wiki contributors"

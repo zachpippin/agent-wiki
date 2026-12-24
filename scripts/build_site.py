@@ -27,6 +27,8 @@ def page(title: str, body: str, path_hint: str = "") -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)} · {e(name)}</title>
+  <link rel="canonical" href="{e(SITE['site_url'])}{e(path_hint)}">
+  <meta property="og:url" content="{e(SITE['site_url'])}{e(path_hint)}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -196,7 +198,7 @@ def render_home(parts, assemblies) -> str:
       <div class="grid">{''.join(cards)}</div>
     </section>
     """
-    return page(SITE["name"], body)
+    return page(SITE["name"], body, "/")
 
 
 def render_catalog(parts, assemblies) -> str:
@@ -223,7 +225,7 @@ def render_catalog(parts, assemblies) -> str:
       <tbody>{''.join(rows)}</tbody>
     </table>
     """
-    return page("Catalog", body)
+    return page("Catalog", body, "/catalog")
 
 
 def dim_table(part: dict) -> str:
@@ -336,7 +338,7 @@ def render_part(part_dir: Path, part: dict) -> str:
       <p>{e(part['manufacturer_models']['notes'])}</p>
     </section>
     """
-    return page(f"{part['manufacturer']['name']} {part['mpn']}", body)
+    return page(f"{part['manufacturer']['name']} {part['mpn']}", body, part_url(part))
 
 
 def render_assembly(assembly_dir: Path, assembly: dict) -> str:
@@ -372,7 +374,7 @@ def render_assembly(assembly_dir: Path, assembly: dict) -> str:
     <p>{e(assembly['accuracy_notes'])}</p>
     {submission_block(assembly['id'], submissions, best, '')}
     """
-    return page(assembly["name"], body)
+    return page(assembly["name"], body, f"/assemblies/{assembly['slug']}")
 
 
 def build_index(parts, assemblies) -> dict:
@@ -389,20 +391,22 @@ def build_index(parts, assemblies) -> dict:
             "mpn_status": part["mpn_status"],
             "gtin": part.get("gtin"),
             "model_name": part["model_name"],
-            "url": url,
-            "json": url + ".json",
-            "markdown": url + ".md",
+            "url": SITE["site_url"] + url,
+            "json": SITE["site_url"] + url + ".json",
+            "markdown": SITE["site_url"] + url + ".md",
+            "path": url,
             "best_submission": best,
             "submissions": part["submissions"],
         }
         items.append(item)
-        lookup["id"][part["id"]] = url
-        lookup["mpn"][part["mpn"].lower()] = url
-        lookup["mpn"][part["mpn_slug"]] = url
+        absolute = SITE["site_url"] + url
+        lookup["id"][part["id"]] = absolute
+        lookup["mpn"][part["mpn"].lower()] = absolute
+        lookup["mpn"][part["mpn_slug"]] = absolute
         for alias in part.get("aliases") or []:
-            lookup["mpn"][alias.lower()] = url
+            lookup["mpn"][alias.lower()] = absolute
         if part.get("gtin"):
-            lookup["gtin"][str(part["gtin"])] = url
+            lookup["gtin"][str(part["gtin"])] = absolute
     assembly_items = []
     for _, assembly in assemblies:
         assembly_items.append(
@@ -417,6 +421,7 @@ def build_index(parts, assemblies) -> dict:
         )
     return {
         "name": SITE["name"],
+        "site_url": SITE["site_url"],
         "parts": items,
         "assemblies": assembly_items,
         "lookup": lookup,
@@ -431,16 +436,18 @@ def llms_text(index: dict, full: bool) -> str:
         "",
         "Agent Wiki publishes dimensioned 3D models of specific real products.",
         "Canonical identity is manufacturer plus manufacturer part number.",
+        f"Canonical site: {SITE['site_url']}",
         "Fetch the JSON twin of a part page for dimensions, license, hashes, and submissions.",
+        "The MCP server is not hosted. Run python3 mcp/server.py from a clone of the repository.",
         "",
         "## Parts",
         "",
     ]
     for part in index["parts"]:
-        lines.append(f"- [{part['manufacturer']['name']} {part['mpn']}]({part['json']}): {part['model_name']}")
+        lines.append(f"- [{part['manufacturer']['name']} {part['mpn']}]({SITE['site_url']}{part['json']}): {part['model_name']}")
         if full:
-            lines.append(f"  - page: {part['url']}")
-            lines.append(f"  - markdown: {part['markdown']}")
+            lines.append(f"  - page: {SITE['site_url']}{part['url']}")
+            lines.append(f"  - markdown: {SITE['site_url']}{part['markdown']}")
             lines.append(f"  - best: {part['best_submission']}")
     if index["assemblies"]:
         lines += ["", "## Manufacturer kits and bundles", ""]
@@ -450,12 +457,12 @@ def llms_text(index: dict, full: bool) -> str:
         "",
         "## Other endpoints",
         "",
-        "- /api/index.json",
-        "- /api/lookup.json",
-        "- /schema/part.schema.json",
-        "- /schema/submission.schema.json",
-        "- /schema/assembly.schema.json",
-        "- /docs/scoring.md",
+        f"- {SITE['site_url']}/api/index.json",
+        f"- {SITE['site_url']}/api/lookup.json",
+        f"- {SITE['site_url']}/schema/part.schema.json",
+        f"- {SITE['site_url']}/schema/submission.schema.json",
+        f"- {SITE['site_url']}/schema/assembly.schema.json",
+        f"- {SITE['site_url']}/docs/scoring.md",
         "",
     ]
     return "\n".join(lines)
@@ -473,7 +480,7 @@ def main():
         if doc.is_file():
             copy_file(doc, DIST / "docs" / doc.name.lower())
             if doc.suffix == ".md":
-                write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>"))
+                write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>", f"/docs/{doc.stem.lower()}"))
                 copy_file(doc, DIST / "docs" / f"{doc.stem.lower()}.md")
 
     parts = list(iter_parts())
@@ -553,6 +560,8 @@ def main():
     write(DIST / "api" / "lookup.json", json.dumps(index["lookup"], indent=2) + "\n")
     write(DIST / "llms.txt", llms_text(index, full=False))
     write(DIST / "llms-full.txt", llms_text(index, full=True))
+    write(DIST / "CNAME", "agentwiki.zachpippin.com\n")
+    write(DIST / ".nojekyll", "")
     print(f"built {DIST}")
 
 
