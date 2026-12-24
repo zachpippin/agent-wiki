@@ -25,13 +25,19 @@ python3 scripts/build_site.py
 python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```
 
+The public site is https://agentwiki.zachpippin.com. GitHub Pages serves the static build from the repository root on that domain.
+
 MCP:
 
 ```
 python3 mcp/server.py
 ```
 
+The MCP server is a local stdio process. It is not hosted on the public site. Clone the repository and run `python3 mcp/server.py`.
+
 ## Agent endpoints
+
+These paths are served from https://agentwiki.zachpippin.com.
 
 - `/parts/<manufacturer>/<mpn>`
 - `/parts/<manufacturer>/<mpn>.json`
