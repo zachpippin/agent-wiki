@@ -9,25 +9,25 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method A. Shape class: block.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch2.py"
   },
   "bounding_box_mm": {
     "width": 27.0,
     "height": 13.0,
-    "depth": 34.7
+    "depth": 34.85
   },
   "dimension_tolerance_mm": 8.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted."
     }
   ],
-  "accuracy_notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted. Measured mesh box is 27.0 x 13.0 x 34.7 mm. Confidence: verified.",
+  "accuracy_notes": "HIWIN MGN12C linear guide block, 27 x 13 x 34.7 mm, with rail channel, four counterbored mounting holes, and end caps. The rail is omitted. Measured mesh box is 27.0 x 13.0 x 34.85 mm. Confidence: verified.",
   "vote_issue": 59,
   "optimize_hook": "scripts/optimize.py"
 }

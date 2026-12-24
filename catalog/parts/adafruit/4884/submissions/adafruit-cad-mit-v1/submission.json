@@ -9,25 +9,25 @@
     "url": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/main/LICENSE"
   },
   "source_tier": "manufacturer_verified",
-  "method": "Converted from the MIT Adafruit CAD Parts STEP file. Logos and silkscreen are not relied on.",
+  "method": "Converted from the MIT Adafruit CAD Parts STEP file, laid flat, and given separate board and component materials. Logos and silkscreen are not relied on.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the Feather silhouette, connectors, buttons, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "Adafruit_CAD_Parts STEP converted with cascadio"
+    "generator": "scripts/model_wave1_batch2.py"
   },
   "bounding_box_mm": {
     "width": 51.95,
-    "height": 22.86,
-    "depth": 6.37
+    "height": 6.37,
+    "depth": 22.86
   },
   "dimension_tolerance_mm": 8.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry."
     }
   ],
-  "accuracy_notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry. Measured mesh box is 51.95 x 22.86 x 6.37 mm. Confidence: verified.",
+  "accuracy_notes": "Feather RP2040 board with USB-C, battery connector, STEMMA QT, buttons, and component bodies. Converted from the MIT Adafruit CAD Parts STEP. Measured mesh box is 51.95 x 6.37 x 22.86 mm. Confidence: verified.",
   "vote_issue": 16,
   "optimize_hook": "scripts/optimize.py"
 }

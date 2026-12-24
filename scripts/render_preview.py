@@ -55,15 +55,24 @@ def main():
     cam = bpy.data.objects.new("cam", cam_data)
     bpy.context.collection.objects.link(cam)
     scene.camera = cam
-    cam.location = center + Vector((extent * 1.15, extent * 0.35, extent * 1.55))
+    # Look from above and to the side so thin boards show the component face.
+    cam.location = center + Vector((extent * 0.95, -extent * 1.15, extent * 1.35))
     cam.rotation_euler = (center - cam.location).to_track_quat("-Z", "Y").to_euler()
 
+    scale = max(extent, 0.02)
     light = bpy.data.lights.new("key", "AREA")
-    light.energy = max(40.0, 250.0 * extent)
-    light.size = max(extent, 0.05)
+    light.energy = 18.0 * scale * scale
+    light.size = scale * 0.8
     light_obj = bpy.data.objects.new("key", light)
     bpy.context.collection.objects.link(light_obj)
-    light_obj.location = center + Vector((extent, -extent, extent))
+    light_obj.location = center + Vector((scale * 0.9, -scale * 1.1, scale * 1.3))
+
+    fill = bpy.data.lights.new("fill", "AREA")
+    fill.energy = 6.0 * scale * scale
+    fill.size = scale
+    fill_obj = bpy.data.objects.new("fill", fill)
+    bpy.context.collection.objects.link(fill_obj)
+    fill_obj.location = center + Vector((-scale * 1.1, scale * 0.6, scale * 0.8))
 
     bpy.ops.render.render(write_still=True)
     print("wrote", dst)
