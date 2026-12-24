@@ -185,15 +185,15 @@
         {
           "id": "adafruit-cad-mit-v1",
           "part_id": "adafruit/2652",
-          "source_tier": "manufacturer_verified",
-          "automated_score": 94.0,
+          "source_tier": "community",
+          "automated_score": 93.85,
           "vote_issue": 15,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/15",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 1094.0,
+          "rank_score": 70.39,
           "components": {
-            "dimension_accuracy": 100.0,
+            "dimension_accuracy": 99.56,
             "scale_unit_sanity": 100.0,
             "mesh_validity": 80.0,
             "budget": 100.0,
@@ -203,32 +203,32 @@
           "details": {
             "dimensions": {
               "measured_extents_mm": {
-                "x": 17.7800003439188,
-                "y": 19.050000235438347,
-                "z": 2.969999797642231,
+                "x": 25.200000032782555,
+                "y": 4.775000270456076,
+                "z": 17.999999225139618,
                 "sorted": [
-                  2.969999797642231,
-                  17.7800003439188,
-                  19.050000235438347
+                  4.775000270456076,
+                  17.999999225139618,
+                  25.200000032782555
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 3.327863730243637e-08
+              "mean_relative_error": 0.00034867095750921724
             },
             "units": {
               "units_guess": "m",
-              "longest_edge": 0.019050000235438347
+              "longest_edge": 0.025200000032782555
             },
             "validity": {
-              "triangles": 7197,
-              "vertices": 7406,
+              "triangles": 3021,
+              "vertices": 3933,
               "watertight": false,
               "winding_consistent": true,
               "volume": null
             },
             "budget": {
-              "triangles": 7197,
-              "glb_bytes": 236224
+              "triangles": 3021,
+              "glb_bytes": 159852
             },
             "provenance": {
               "sources": 1
@@ -242,28 +242,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 236224,
-              "sha256": "98bf4e83881761611862b7a42f94586de693893b35f2b37904ef671da84a324d"
+              "bytes": 159852,
+              "sha256": "02826b96a34fbea14a0530d2e6bd979e93740132f144bd998c9f088f4b3e3139"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 359934,
-              "sha256": "ad71f1e096da54efc09fd4c1e0863bd48495544f46996903956347b4835e76ae"
+              "bytes": 151134,
+              "sha256": "fcad51d90079755aabdb3d13568cea39fa01d30407c93aa2f2e8b24601b4b3c2"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 390874,
-              "sha256": "a8d24a060fed2e2b129ceb45e65bb940edfddd82211136a61ed2e11892614274"
+              "bytes": 191279,
+              "sha256": "19538460eafa59ba50408544f3d065ae506b7b9d40597a06099a4686b66d64cd"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 15454,
-              "sha256": "783997c2df114e534a153df5a4b9eb64aa13d161be81974934bd3647718a972d"
+              "bytes": 1233417,
+              "sha256": "060bf5af99ebf1a7217d8939315fb952511f86a1e00410441c62a2a0c5f0afd3"
             },
-            "generator": "Adafruit_CAD_Parts STEP converted with cascadio"
+            "generator": "scripts/model_wave1_batch2.py"
           }
         }
       ]
@@ -293,16 +293,16 @@
             "dimensions": {
               "measured_extents_mm": {
                 "x": 51.9459992647171,
-                "y": 22.859999909996986,
-                "z": 6.370000075548887,
+                "y": 6.370003800839186,
+                "z": 22.860001772642136,
                 "sorted": [
-                  6.370000075548887,
-                  22.859999909996986,
+                  6.370003800839186,
+                  22.860001772642136,
                   51.9459992647171
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 2.5675687840301793e-05
+              "mean_relative_error": 2.589516257500135e-05
             },
             "units": {
               "units_guess": "m",
@@ -310,14 +310,14 @@
             },
             "validity": {
               "triangles": 34828,
-              "vertices": 37097,
+              "vertices": 38223,
               "watertight": false,
               "winding_consistent": true,
               "volume": null
             },
             "budget": {
               "triangles": 34828,
-              "glb_bytes": 1161668
+              "glb_bytes": 1163756
             },
             "provenance": {
               "sources": 1
@@ -331,28 +331,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1161668,
-              "sha256": "2700e3f4a712113886d7013358fe76e8f3fb88ef2f10f536133eec1fb6eb8b53"
+              "bytes": 1163756,
+              "sha256": "b64f3ed95577d64433babf5a44dcc6f704bf6642e42898f6f18180e78f7e9024"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
               "bytes": 1741484,
-              "sha256": "24120371c75a8a07038db61faf9dfda8c640e05fbddae061e83223a1ed5ebe6c"
+              "sha256": "9bccefb0d6d7e64aa14f27f4192a41c80fb08eda4f50d37417e8939471af6001"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 2045461,
-              "sha256": "9d61484ec333aaf26a611b19adcca2fa6f730ef7c3ef915483f03e6b067389d7"
+              "bytes": 2070028,
+              "sha256": "6b6da3159436a0e23b313f23ce777dff2fda3d400b2c3ce6bab0a847b5d39b4c"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 29274,
-              "sha256": "afd80c84988fd138b784e8603c80330843d245b7015f9cd2553811bf49c185cc"
+              "bytes": 1224213,
+              "sha256": "5d0e043ceefe9cb86576fa6c413b6c2f39b837ca71b8269c4b7674d89917e848"
             },
-            "generator": "Adafruit_CAD_Parts STEP converted with cascadio"
+            "generator": "scripts/model_wave1_batch2.py"
           }
         }
       ]
@@ -4102,16 +4102,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "hiwin/mgn12c",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 59,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/59",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -4121,30 +4121,30 @@
               "measured_extents_mm": {
                 "x": 27.000000700354576,
                 "y": 13.000000268220901,
-                "z": 34.699998795986176,
+                "z": 34.85000133514404,
                 "sorted": [
                   13.000000268220901,
                   27.000000700354576,
-                  34.699998795986176
+                  34.85000133514404
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 2.7089746744527424e-08
+              "mean_relative_error": 2.8294199575894067e-08
             },
             "units": {
               "units_guess": "m",
-              "longest_edge": 0.034699998795986176
+              "longest_edge": 0.03485000133514404
             },
             "validity": {
-              "triangles": 12,
-              "vertices": 8,
-              "watertight": true,
+              "triangles": 1894,
+              "vertices": 2506,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 1.2179700144617245e-05
+              "volume": null
             },
             "budget": {
-              "triangles": 12,
-              "glb_bytes": 1000
+              "triangles": 1894,
+              "glb_bytes": 97648
             },
             "provenance": {
               "sources": 1
@@ -4158,28 +4158,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1000,
-              "sha256": "7409d894b943a4919c248ff5b86e872522426c70839718e01224939dff32ea40"
+              "bytes": 97648,
+              "sha256": "0de542fd3554ba5335da9520fa4fa480d968b110cdc996babdceb344e9a2fbf4"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 684,
-              "sha256": "dd62e5b75522c897e060bf2a47c46b8e210743d9f279b2c718eec0592fdf6072"
+              "bytes": 94784,
+              "sha256": "9e0ef7716f446539009b9f303db639a41ef714e9165d7cef6c2cea05999b8ad5"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 806,
-              "sha256": "cba310a1b21f5b5a470f9e48cecb456c6d0af105ce853f25fb7bdd3dcd047ed6"
+              "bytes": 120769,
+              "sha256": "fa8d8d2b31025145170c0ea9bc3b844811786de314333ef8b6bbab972a3cfdfb"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 5222,
-              "sha256": "969b58a0c6d310fb4438f4c6ac9ca262a7aa981e284347b7b5d1b66a4e021537"
+              "bytes": 1194245,
+              "sha256": "a3dabecd84bc422f2bb0c2b1eef7812a5a3f3d723aa1e71784d67fa0589f4e82"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch2.py"
           }
         }
       ]
@@ -6950,16 +6950,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "schutz/ecobulk-mx-1000",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 92,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/92",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -6968,31 +6968,31 @@
             "dimensions": {
               "measured_extents_mm": {
                 "x": 1200.0000476837158,
-                "y": 1159.999966621399,
-                "z": 1000.0,
+                "y": 1156.5499305725098,
+                "z": 1020.9999084472656,
                 "sorted": [
-                  1000.0,
-                  1159.999966621399,
+                  1020.9999084472656,
+                  1156.5499305725098,
                   1200.0000476837158
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 2.283702864957495e-08
+              "mean_relative_error": 6.314530758116045e-08
             },
             "units": {
               "units_guess": "m",
               "longest_edge": 1.2000000476837158
             },
             "validity": {
-              "triangles": 12,
-              "vertices": 8,
-              "watertight": true,
+              "triangles": 12952,
+              "vertices": 14788,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 1.3920000152587875
+              "volume": null
             },
             "budget": {
-              "triangles": 12,
-              "glb_bytes": 972
+              "triangles": 12952,
+              "glb_bytes": 632168
             },
             "provenance": {
               "sources": 1
@@ -7006,28 +7006,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 972,
-              "sha256": "a96a13eafb416eb93dea82d19ff385f2c9b409e1b162de2b250cc12f9190435b"
+              "bytes": 632168,
+              "sha256": "adb0bc646c8d1a1c631125a9e2b00ab2240f9f039135f9538bb0711ef4138261"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 684,
-              "sha256": "d5a697cfdcf6b2873739ce9760dd5d63306cb2fd44f8c89ed8235674eed33e16"
+              "bytes": 647684,
+              "sha256": "6584d127e034dd555174f5a9d7a715484ef72cb0d54f6b6270de7383f1cc306b"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 806,
-              "sha256": "596eba27e6efd8a28306445953d3a465f5071deb632fdf512a6789fd774554ec"
+              "bytes": 768743,
+              "sha256": "00971c7e33f2046d0bb58eb8d78a99427654096c28432e5afd763faac7e522bc"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 5182,
-              "sha256": "6699ffb4d0d5fd62a639b104d87696cd062495ea0e9ac6092eff5cd00ce4ded0"
+              "bytes": 1291804,
+              "sha256": "f8b2505d322eabe215a2ec7fffafeae11e849752e9d2b2eadfe033fae493c515"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch2.py"
           }
         }
       ]

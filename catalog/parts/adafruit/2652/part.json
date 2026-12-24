@@ -1,6 +1,6 @@
 {
   "id": "adafruit/2652",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Adafruit",
     "slug": "adafruit"
@@ -17,11 +17,11 @@
     "BME280 breakout"
   ],
   "category": "sensor",
-  "summary": "BME280 breakout from Adafruit. The catalog mesh is a conversion of the MIT Adafruit CAD Parts STEP file.",
+  "summary": "Adafruit BME280 STEMMA QT breakout, 25.2 x 18.0 x 4.6 mm, with two QT connectors, seven header holes, mounting holes, and the sensor can. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Adafruit and BME280 breakout are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
-    "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission.",
+    "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm.",
     "envelope_mm": {
       "width": 25.2,
       "height": 4.6,
@@ -52,13 +52,13 @@
     ]
   },
   "manufacturer_models": {
-    "status": "redistributed",
+    "status": "link_only",
     "searched_on": "2026-12-24",
     "sources_checked": [
       "https://github.com/adafruit/Adafruit_CAD_Parts",
       "https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout/downloads"
     ],
-    "notes": "Adafruit CAD Parts publishes this STEP under the MIT license. The catalog redistributes a GLB conversion with the MIT notice.",
+    "notes": "Adafruit CAD Parts publishes a STEP under the MIT license. The older conversion did not match the current STEMMA QT board, so the catalog links that CAD and publishes an original form mesh.",
     "models": [
       {
         "name": "Adafruit BME280.step",
@@ -75,10 +75,10 @@
       "date": null,
       "accessed": "2026-12-24",
       "kind": "spec_page",
-      "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission."
+      "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm."
     }
   ],
-  "accuracy_notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission.",
+  "accuracy_notes": "Adafruit BME280 STEMMA QT breakout, 25.2 x 18.0 x 4.6 mm, with two QT connectors, seven header holes, mounting holes, and the sensor can. No logo is modeled.",
   "submissions": [
     "adafruit-cad-mit-v1"
   ]

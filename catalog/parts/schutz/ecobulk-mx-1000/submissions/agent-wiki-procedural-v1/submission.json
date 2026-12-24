@@ -9,25 +9,25 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch2.py"
   },
   "bounding_box_mm": {
     "width": 1200.0,
-    "height": 1160.0,
-    "depth": 1000.0
+    "height": 1156.55,
+    "depth": 1021.0
   },
   "dimension_tolerance_mm": 25.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified."
     }
   ],
-  "accuracy_notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified. Measured mesh box is 1200.0 x 1160.0 x 1000.0 mm. Confidence: approximate.",
+  "accuracy_notes": "Schutz ECOBULK MX 1000 IBC with galvanized cage, HDPE tank, DN150 fill cap, discharge valve, and 4-way pallet base. Measured mesh box is 1200.0 x 1156.55 x 1021.0 mm. Confidence: approximate.",
   "vote_issue": 92,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -1,6 +1,6 @@
 {
   "id": "schutz/ecobulk-mx-1000",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Schutz",
     "slug": "schutz"
@@ -17,7 +17,7 @@
     "ECOBULK MX 1000 IBC"
   ],
   "category": "standard-logistics",
-  "summary": "ECOBULK MX 1000 IBC from Schutz. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Schutz ECOBULK MX 1000 IBC with galvanized cage, HDPE tank, DN150 fill cap, discharge valve, and 4-way pallet base. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Schutz and ECOBULK MX 1000 IBC are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -70,7 +70,7 @@
       "notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified."
     }
   ],
-  "accuracy_notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified.",
+  "accuracy_notes": "Schutz ECOBULK MX 1000 IBC with galvanized cage, HDPE tank, DN150 fill cap, discharge valve, and 4-way pallet base. Envelope is about 1200 x 1000 x 1160 mm. No logo is modeled.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]
