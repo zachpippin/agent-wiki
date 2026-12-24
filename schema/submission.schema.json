@@ -76,7 +76,7 @@
       }
     },
     "accuracy_notes": { "type": "string" },
-    "vote_issue": { "type": ["integer", "null"] },
+    "vote_issue": { "type": ["integer", "null"], "minimum": 1 },
     "optimize_hook": { "type": "string" }
   }
 }

@@ -40,6 +40,6 @@
     }
   ],
   "accuracy_notes": "Powerwall 3 is on the left and the Expansion is on the right when facing the fronts. The 152.4 mm gap is as modeled, not measured. Logos were removed for trademark reasons.",
-  "vote_issue": null,
+  "vote_issue": 2,
   "optimize_hook": "scripts/optimize.py"
 }

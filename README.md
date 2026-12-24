@@ -11,6 +11,8 @@ The site name lives in `config/site.json`.
 - `schema/` holds the JSON schemas.
 - `scripts/validate.py` checks manifests and mesh scale.
 - `scripts/score.py` publishes the open score.
+- `scripts/fetch_votes.py` reads +1 reactions from each submission vote issue.
+- `scripts/open_vote_issues.py` opens a vote issue after a submission is merged.
 - `scripts/build_site.py` writes the static site to `dist/`.
 - `mcp/server.py` is a read-only MCP server with `search_objects` and `get_object`.
 

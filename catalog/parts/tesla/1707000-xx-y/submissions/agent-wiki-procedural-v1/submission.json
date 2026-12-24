@@ -45,6 +45,6 @@
     }
   ],
   "accuracy_notes": "Procedural enclosure sized to 609.6 x 1104.9 x 193.0 mm, with simple side port covers and a switch. No logo. Competing block model, not a traced surface.",
-  "vote_issue": null,
+  "vote_issue": 4,
   "optimize_hook": "scripts/optimize.py"
 }

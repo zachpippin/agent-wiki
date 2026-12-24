@@ -33,4 +33,4 @@ Code is Apache-2.0. Original meshes default to CC-BY-4.0 with attribution to the
 
 ## Votes
 
-After a submission is merged, a maintainer opens a vote issue from the vote template and records the issue number in `vote_issue`. One GitHub account gets one +1. The current automation token cannot create those issues, so they stay unopened until a maintainer creates them.
+After a submission is merged to `main`, the Open vote issues Action opens a GitHub issue labeled `vote` with the workflow `GITHUB_TOKEN` and records the issue number in `vote_issue`. One GitHub account gets one +1. The scheduled score rebuild reads those reactions.

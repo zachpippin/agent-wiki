@@ -82,15 +82,37 @@ def submission_payload(base_dir: Path, submission: dict, score_row: dict | None,
             }
     payload = dict(submission)
     payload["files"] = public_files
+    issue = submission.get("vote_issue")
+    if issue:
+        payload["vote_url"] = f"{SITE['repo_url']}/issues/{issue}"
     if score_row:
         payload["score"] = {
             "automated_score": score_row["automated_score"],
+            "vote_issue": score_row.get("vote_issue", issue),
             "vote_count": score_row["vote_count"],
             "vote_score": score_row["vote_score"],
             "rank_score": score_row["rank_score"],
             "components": score_row["components"],
         }
     return payload
+
+
+def vote_issue_url(submission: dict) -> str | None:
+    issue = submission.get("vote_issue")
+    if not issue:
+        return None
+    return f"{SITE['repo_url']}/issues/{issue}"
+
+
+def vote_line(submission: dict, score: dict) -> str:
+    count = score.get("vote_count")
+    url = vote_issue_url(submission)
+    if url:
+        return (
+            f"votes {e(count)} · "
+            f"<a href='{e(url)}'>vote issue #{e(submission.get('vote_issue'))}</a>"
+        )
+    return f"votes {e(count)} · vote issue pending"
 
 
 def md_part(part: dict, submissions: list[dict], best: str) -> str:
@@ -113,9 +135,11 @@ def md_part(part: dict, submissions: list[dict], best: str) -> str:
     lines += ["", "## Manufacturer models", "", part["manufacturer_models"]["notes"], "", "## Submissions", ""]
     for sub in submissions:
         score = sub.get("score") or {}
+        vote_url = vote_issue_url(sub)
+        vote_bit = f"vote issue {vote_url}" if vote_url else "vote issue pending"
         lines.append(
             f"- `{sub['id']}` by {sub['author']}: automated {score.get('automated_score')}, "
-            f"votes {score.get('vote_count')}, license {sub['license']['spdx']}"
+            f"votes {score.get('vote_count')}, {vote_bit}, license {sub['license']['spdx']}"
         )
     lines += ["", "## Disclaimer", "", part["trademark_disclaimer"], ""]
     return "\n".join(lines)
@@ -229,7 +253,7 @@ def submission_block(part_or_assembly_id: str, submissions: list[dict], best: st
               <div>{' '.join(badges)}</div>
               <h3>{e(sub['id'])}</h3>
               <p class="meta">{e(sub['author'])} · {e(sub['license']['spdx'])}</p>
-              <p>Automated {e(score.get('automated_score'))} · votes {e(score.get('vote_count'))} · rank {e(score.get('rank_score'))}</p>
+              <p>Automated {e(score.get('automated_score'))} · {vote_line(sub, score)} · rank {e(score.get('rank_score'))}</p>
               <div class="viewer-shell"><model-viewer src="{e(glb)}" camera-controls touch-action="pan-y" camera-orbit="35deg 75deg auto" shadow-intensity="0.6" exposure="1" alt="{e(sub['id'])}"></model-viewer></div>
               <div class="downloads">{''.join(downloads)}</div>
               <p>{e(sub.get('accuracy_notes'))}</p>
@@ -289,7 +313,7 @@ def render_part(part_dir: Path, part: dict) -> str:
     <section class="compare">
       <div class="kicker">Submissions</div>
       <h2>Side by side</h2>
-      <p>Best is chosen by the published rank. Manufacturer verified models, when present, rank above community submissions. Votes use one GitHub +1 per account. Formula: <a href="/docs/scoring">scoring</a>.</p>
+      <p>Best is chosen by the published rank. Manufacturer verified models, when present, rank above community submissions. Votes use one GitHub +1 per account on the submission vote issue. Formula: <a href="/docs/scoring">scoring</a>.</p>
       {submission_block(part['id'], submissions, best, '')}
     </section>
     <section>
@@ -493,10 +517,26 @@ def main():
         payload["submissions"] = submissions
         write(DIST / "assemblies" / assembly["slug"] / "index.html", render_assembly(assembly_dir, assembly))
         write(DIST / "assemblies" / f"{assembly['slug']}.json", json.dumps(payload, indent=2) + "\n")
-        write(
-            DIST / "assemblies" / f"{assembly['slug']}.md",
-            f"# {assembly['name']}\n\n{assembly['summary']}\n\n{assembly['accuracy_notes']}\n",
-        )
+        md_lines = [
+            f"# {assembly['name']}",
+            "",
+            assembly["summary"],
+            "",
+            assembly["accuracy_notes"],
+            "",
+            "## Submissions",
+            "",
+        ]
+        for sub in submissions:
+            score = sub.get("score") or {}
+            vote_url = vote_issue_url(sub)
+            vote_bit = f"vote issue {vote_url}" if vote_url else "vote issue pending"
+            md_lines.append(
+                f"- `{sub['id']}` by {sub['author']}: automated {score.get('automated_score')}, "
+                f"votes {score.get('vote_count')}, {vote_bit}, license {sub['license']['spdx']}"
+            )
+        md_lines.append("")
+        write(DIST / "assemblies" / f"{assembly['slug']}.md", "\n".join(md_lines))
 
     index = build_index(parts, assemblies)
     write(DIST / "api" / "index.json", json.dumps(index, indent=2) + "\n")

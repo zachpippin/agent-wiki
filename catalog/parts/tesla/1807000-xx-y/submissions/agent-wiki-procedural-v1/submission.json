@@ -45,6 +45,6 @@
     }
   ],
   "accuracy_notes": "Procedural Expansion sized to 609.6 x 1104.9 x 167.6 mm, with simple side port covers. No logo.",
-  "vote_issue": null,
+  "vote_issue": 8,
   "optimize_hook": "scripts/optimize.py"
 }

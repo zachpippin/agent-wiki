@@ -27,7 +27,7 @@ from pathlib import Path
 import numpy as np
 import trimesh
 
-from awlib import ROOT, file_record, iter_assemblies, iter_parts, load_json, load_submission, submission_dir
+from awlib import ROOT, SITE, file_record, iter_assemblies, iter_parts, load_json, load_submission, submission_dir
 
 SCORES_PATH = ROOT / "catalog" / "scores.json"
 VOTES_PATH = ROOT / "catalog" / "votes.json"
@@ -228,6 +228,12 @@ def score_submission(part_dir: Path, part: dict, submission: dict, votes: dict, 
         "part_id": part["id"],
         "source_tier": submission.get("source_tier"),
         "automated_score": round(automated, 2),
+        "vote_issue": submission.get("vote_issue"),
+        "vote_url": (
+            f"{SITE['repo_url']}/issues/{submission['vote_issue']}"
+            if submission.get("vote_issue")
+            else None
+        ),
         "vote_count": vote_count,
         "vote_score": round(vscore, 2),
         "rank_score": round(rank, 2),

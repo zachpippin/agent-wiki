@@ -40,6 +40,6 @@
     }
   ],
   "accuracy_notes": "The modeled post is 4 in square, the back panel is 16.5 in tall, and the roof is 11 in wide, matching the Ufixed diagram. Overall modeled height is 40.25 in (1022.3 mm) from the post bottom to the roof top. That height was fit to a real installed measurement, not the diagram's ambiguous 47 in label. The roughly 7.9 in base plate is not modeled. The post bottom is the modeled origin, not a footing surface. This submission is unofficial.",
-  "vote_issue": null,
+  "vote_issue": 11,
   "optimize_hook": "scripts/optimize.py"
 }

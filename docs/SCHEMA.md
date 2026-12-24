@@ -23,5 +23,6 @@ Published JSON includes:
 - accuracy notes
 - author and version
 - score and vote counts
+- vote issue number and URL
 
 Lookup by MPN or GTIN is published at `/api/lookup.json`.

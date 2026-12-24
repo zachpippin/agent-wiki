@@ -40,7 +40,7 @@ The `+ 5` prior keeps a handful of votes from overwhelming the automated score.
 
 ## Votes
 
-Each submission may name a GitHub issue. A `+1` reaction counts as one vote. GitHub allows one reaction of a given type per account. `scripts/fetch_votes.py` reads those reactions. The scheduled Action writes `catalog/votes.json` and rebuilds scores.
+Each submission records its GitHub vote issue in `vote_issue`. A `+1` reaction counts as one vote. GitHub allows one reaction of a given type per account. `scripts/fetch_votes.py` reads those reactions. The scheduled Action writes `catalog/votes.json` and rebuilds scores. When a new submission lands on `main`, the Open vote issues Action creates the issue and writes the number back into the submission record.
 
 ## Best pick
 

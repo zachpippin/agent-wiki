@@ -85,6 +85,7 @@ def check_body_envelope(part, submission, mesh, errors):
 def main():
     errors = []
     count = 0
+    seen_vote_issues = {}
     for part_dir, part in iter_parts():
         count += 1
         try:
@@ -100,6 +101,14 @@ def main():
                 jsonschema.validate(submission, SUB_SCHEMA)
             except jsonschema.ValidationError as exc:
                 fail(errors, f"{part['id']}/{submission_id}: submission schema: {exc.message}")
+            vote_issue = submission.get("vote_issue")
+            if vote_issue:
+                previous = seen_vote_issues.get(vote_issue)
+                label = f"{part['id']}/{submission_id}"
+                if previous:
+                    fail(errors, f"{label}: vote issue #{vote_issue} is already used by {previous}")
+                else:
+                    seen_vote_issues[vote_issue] = label
             base = submission_dir(part_dir, submission_id)
             glb = base / submission["files"]["glb"]
             preview = base / submission["files"]["preview"]
@@ -133,6 +142,14 @@ def main():
                 jsonschema.validate(submission, SUB_SCHEMA)
             except jsonschema.ValidationError as exc:
                 fail(errors, f"{assembly['id']}/{submission_id}: submission schema: {exc.message}")
+            vote_issue = submission.get("vote_issue")
+            if vote_issue:
+                previous = seen_vote_issues.get(vote_issue)
+                label = f"{assembly['id']}/{submission_id}"
+                if previous:
+                    fail(errors, f"{label}: vote issue #{vote_issue} is already used by {previous}")
+                else:
+                    seen_vote_issues[vote_issue] = label
             glb = submission_dir(assembly_dir, submission_id) / submission["files"]["glb"]
             if not glb.exists():
                 fail(errors, f"{assembly['id']}/{submission_id}: missing GLB")

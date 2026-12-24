@@ -54,6 +54,6 @@
     }
   ],
   "accuracy_notes": "Body width, height, and depth are scaled to the datasheet envelope within 3 mm. Handle and cable are interpretive. Unofficial model. A later update may replace this mesh with a more detailed traced model.",
-  "vote_issue": null,
+  "vote_issue": 6,
   "optimize_hook": "scripts/optimize.py"
 }

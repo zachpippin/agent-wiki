@@ -1,0 +1,35 @@
+name: Open vote issues
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**/submissions/**/submission.json"
+      - "scripts/open_vote_issues.py"
+      - ".github/workflows/open-vote-issues.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Open missing vote issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/open_vote_issues.py
+      - name: Record issue numbers
+        run: |
+          git config user.name "github-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog
+          git diff --cached --quiet || git commit -m "Record vote issue numbers for new submissions"
+          git push

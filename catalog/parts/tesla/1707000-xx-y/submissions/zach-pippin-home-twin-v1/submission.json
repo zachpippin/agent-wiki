@@ -52,6 +52,6 @@
     }
   ],
   "accuracy_notes": "Enclosure with glass is 609.6 x 1104.9 x 193.0 mm. Full width including side port covers is 643.13 mm. Height matches the Energy Library 1105 mm figure with the glass cover. The 2024 US datasheet lists the enclosure at 1099 mm. Port covers and the switch are simple blocks. Conduit is omitted. The Tesla emblem was removed for trademark reasons, so the published depth is the enclosure depth rather than the earlier 193.6 mm logo-inclusive box.",
-  "vote_issue": null,
+  "vote_issue": 5,
   "optimize_hook": "scripts/optimize.py"
 }

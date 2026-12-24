@@ -67,6 +67,6 @@
     }
   ],
   "accuracy_notes": "Body alone measures 154.9 x 345.4 x 149.9 mm, matching the 2023-12-12 datasheet envelope of 13.6 x 6.1 x 5.9 in. The full mesh measures 439.3 x 627.0 x 149.9 mm because the coiled cable and handle extend past the body. The source study included a TESLA face wordmark. That wordmark was removed for trademark reasons and replaced with a plain faceplate on both the LOD and the full GLB. This submission is unofficial.",
-  "vote_issue": null,
+  "vote_issue": 7,
   "optimize_hook": "scripts/optimize.py"
 }

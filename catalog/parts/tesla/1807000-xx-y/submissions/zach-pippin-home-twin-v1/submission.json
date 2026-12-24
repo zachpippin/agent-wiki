@@ -52,6 +52,6 @@
     }
   ],
   "accuracy_notes": "Enclosure with glass is 609.6 x 1104.9 x 167.6 mm. Full width including side port covers is 643.13 mm. Port covers are simple blocks. The expansion harness is omitted. The Tesla emblem was removed for trademark reasons.",
-  "vote_issue": null,
+  "vote_issue": 9,
   "optimize_hook": "scripts/optimize.py"
 }

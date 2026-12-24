@@ -43,6 +43,6 @@
     }
   ],
   "accuracy_notes": "Roof width, roof depth, post section, base plate, panel height, and hood height follow the diagram. Estimated thicknesses are included in the mesh and called out on the part page. Unofficial model.",
-  "vote_issue": null,
+  "vote_issue": 10,
   "optimize_hook": "scripts/optimize.py"
 }
