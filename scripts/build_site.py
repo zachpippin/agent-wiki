@@ -10,6 +10,17 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 from awlib import ROOT, SITE, file_record, iter_assemblies, iter_published_parts, load_json, load_submission, part_url, submission_dir
+from game_site import (
+    crown_block,
+    leaderboard_payload,
+    render_contributor,
+    render_leaderboard,
+    render_scoring,
+    render_wanted,
+    scan_history_for_part,
+    wanted_payload,
+)
+from scanlib import rules_payload
 from score import main as score_main
 
 DIST = ROOT / "dist"
@@ -41,6 +52,8 @@ def page(title: str, body: str, path_hint: str = "") -> str:
     <a class="brand" href="/">{e(name)}<span>Open shelf of dimensioned product models</span></a>
     <nav>
       <a href="/catalog">Catalog</a>
+      <a href="/wanted">Wanted</a>
+      <a href="/leaderboard">Leaderboard</a>
       <a href="/docs/scoring">Scoring</a>
       <a href="/llms.txt">llms.txt</a>
       <a href="{e(SITE['repo_url'])}">GitHub</a>
@@ -352,6 +365,7 @@ def render_part(part_dir: Path, part: dict) -> str:
       <h2>Manufacturer models</h2>
       <p>{e(part['manufacturer_models']['notes'])}</p>
     </section>
+    {crown_block(e, part)}
     """
     return page(f"{part['manufacturer']['name']} {part['mpn']}", body, part_url(part))
 
@@ -474,10 +488,19 @@ def llms_text(index: dict, full: bool) -> str:
         "",
         f"- {SITE['site_url']}/api/index.json",
         f"- {SITE['site_url']}/api/lookup.json",
+        f"- {SITE['site_url']}/api/leaderboard.json",
+        f"- {SITE['site_url']}/api/wanted.json",
+        f"- {SITE['site_url']}/api/rules.json",
+        f"- {SITE['site_url']}/leaderboard",
+        f"- {SITE['site_url']}/wanted",
+        f"- {SITE['site_url']}/docs/scoring",
         f"- {SITE['site_url']}/schema/part.schema.json",
         f"- {SITE['site_url']}/schema/submission.schema.json",
+        f"- {SITE['site_url']}/schema/catalog-submission.schema.json",
         f"- {SITE['site_url']}/schema/assembly.schema.json",
         f"- {SITE['site_url']}/docs/scoring.md",
+        f"- {SITE['site_url']}/docs/submissions.md",
+        f"- {SITE['site_url']}/docs/scan-scoring.md",
         "",
     ]
     return "\n".join(lines)
@@ -495,7 +518,8 @@ def main():
         if doc.is_file():
             copy_file(doc, DIST / "docs" / doc.name.lower())
             if doc.suffix == ".md":
-                write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>", f"/docs/{doc.stem.lower()}"))
+                if doc.stem.lower() != "scoring":
+                    write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>", f"/docs/{doc.stem.lower()}"))
                 copy_file(doc, DIST / "docs" / f"{doc.stem.lower()}.md")
         elif doc.is_dir() and doc.name == "previews":
             for preview in doc.rglob("*"):
@@ -508,6 +532,9 @@ def main():
 
     write(DIST / "index.html", render_home(parts, assemblies))
     write(DIST / "catalog" / "index.html", render_catalog(parts, assemblies))
+    write(DIST / "leaderboard" / "index.html", page("Leaderboard", render_leaderboard(e), "/leaderboard"))
+    write(DIST / "wanted" / "index.html", page("Wanted", render_wanted(e), "/wanted"))
+    write(DIST / "docs" / "scoring" / "index.html", page("How scoring works", render_scoring(e), "/docs/scoring"))
 
     for part_dir, part in parts:
         url = part_url(part).lstrip("/")
@@ -529,6 +556,7 @@ def main():
         payload["best_submission"] = best
         payload["submissions"] = submissions
         payload["scoreboard"] = scores["parts"][part["id"]]
+        payload["scan_crown"] = scan_history_for_part(part)
         write(DIST / url / "index.html", render_part(part_dir, part))
         write(DIST / f"{url}.json", json.dumps(payload, indent=2) + "\n")
         write(DIST / f"{url}.md", md_part(part, submissions, best))
@@ -577,6 +605,26 @@ def main():
     index = build_index(parts, assemblies)
     write(DIST / "api" / "index.json", json.dumps(index, indent=2) + "\n")
     write(DIST / "api" / "lookup.json", json.dumps(index["lookup"], indent=2) + "\n")
+    write(DIST / "api" / "leaderboard.json", json.dumps(leaderboard_payload(), indent=2) + "\n")
+    write(DIST / "api" / "wanted.json", json.dumps(wanted_payload(), indent=2) + "\n")
+    write(DIST / "api" / "rules.json", json.dumps(rules_payload(), indent=2) + "\n")
+    leaders = leaderboard_payload()["leaders"]
+    contributor_links = "".join(
+        f"<li><a href='/contributors/{e(row['github'])}'>{e(row['github'])}</a> · {e(row['finalized_points'])} finalized</li>"
+        for row in leaders
+    ) or "<li>No scan contributors yet.</li>"
+    write(
+        DIST / "contributors" / "index.html",
+        page(
+            "Contributors",
+            f"<div class='kicker'>Contributors</div><h1>Scan contributors</h1><p>Profile pages appear after a GitHub contributor lands a scan submission.</p><ul>{contributor_links}</ul>",
+            "/contributors",
+        ),
+    )
+    for row in leaders:
+        body = render_contributor(e, row["github"])
+        if body:
+            write(DIST / "contributors" / row["github"] / "index.html", page(row["github"], body, f"/contributors/{row['github']}"))
     write(DIST / "llms.txt", llms_text(index, full=False))
     write(DIST / "llms-full.txt", llms_text(index, full=True))
     write(DIST / "CNAME", "agentwiki.zachpippin.com\n")

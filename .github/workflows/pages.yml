@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Python packages
-        run: python3 -m pip install trimesh jsonschema numpy
+        run: python3 -m pip install trimesh jsonschema numpy pillow usd-core
       - name: Build static site
         run: npm run build
       - name: Upload Pages artifact

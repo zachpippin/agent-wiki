@@ -133,6 +133,14 @@ model-viewer { width: 100%; height: 520px; background: #e7e2d8; }
 }
 .feedback { margin: 0.4rem 0 0; }
 .feedback a { font-weight: 600; }
+.empty {
+  border: 1px solid var(--ink);
+  background: var(--panel);
+  padding: 1.2rem 1.3rem;
+  margin: 1.4rem 0;
+}
+.crown { margin: 0.6rem 0 1rem; }
+table.wanted td { font-size: 0.92rem; }
 .downloads { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
 .downloads a {
   border: 1px solid var(--ink);
