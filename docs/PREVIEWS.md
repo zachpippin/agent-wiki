@@ -1,0 +1,19 @@
+# Preview renders
+
+Before and after catalog previews for rebuilt published parts. These files are committed so the comparison can be viewed without a separate render run.
+
+## Wave 1 batch 1
+
+- SKF 608-2Z: [before](previews/skf-608-2z-before.png), [after](previews/skf-608-2z-after.png)
+- 80/20 1010: [before](previews/8020-1010-before.png), [after](previews/8020-1010-after.png)
+- Phoenix Contact 1207650: [before](previews/phoenix-contact-1207650-before.png), [after](previews/phoenix-contact-1207650-after.png)
+- EPAL 1: [before](previews/epal-epal-1-before.png), [after](previews/epal-epal-1-after.png)
+- GMA 48x40: [before](previews/gma-48x40-before.png), [after](previews/gma-48x40-after.png)
+- ISO 668 1CC: [before](previews/iso-668-1cc-before.png), [after](previews/iso-668-1cc-after.png)
+
+## Wave 1 batch 2
+
+- Adafruit Feather RP2040: [before](previews/adafruit-4884-before.png), [after](previews/adafruit-4884-after.png)
+- Adafruit BME280: [before](previews/adafruit-2652-before.png), [after](previews/adafruit-2652-after.png)
+- HIWIN MGN12C: [before](previews/hiwin-mgn12c-before.png), [after](previews/hiwin-mgn12c-after.png)
+- Schutz ECOBULK MX 1000: [before](previews/schutz-ecobulk-mx-1000-before.png), [after](previews/schutz-ecobulk-mx-1000-after.png)

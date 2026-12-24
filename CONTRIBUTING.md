@@ -31,6 +31,21 @@ Do not commit private photos, serial numbers, addresses, or other details that i
 
 Code is Apache-2.0. Original meshes default to CC-BY-4.0 with attribution to the named author or Agent Wiki contributors. A submitter may choose another open license and must record the SPDX id.
 
+## Refining cycle
+
+Published models stay in a build, test, feedback, fix, retest loop.
+
+1. Build or revise the mesh, preview, and part record.
+2. Run `python3 scripts/validate.py`, `python3 scripts/test_published.py`, and `python3 scripts/build_site.py`. Then run `python3 scripts/smoke_site.py --dist dist`.
+3. After a Pages deploy, the site smoke test checks the live pages and agent endpoints.
+4. Each part page has a "Report a problem with this model" link. It opens a GitHub issue labeled `model-feedback` with the part MPN in the title and body.
+5. Triage each open `model-feedback` issue and add the `triaged` label once the report is reviewed.
+6. Fix confirmed problems, then rerun the same tests before the part stays published.
+
+A part only stays published while its open `model-feedback` issues are triaged. CI fails if a published part has an open `model-feedback` issue that is not labeled `triaged`.
+
+Before and after preview renders for rebuilt parts live in `docs/previews/`.
+
 ## Votes
 
 After a submission is merged to `main`, the Open vote issues Action opens a GitHub issue labeled `vote` with the workflow `GITHUB_TOKEN` and records the issue number in `vote_issue`. One GitHub account gets one +1. The scheduled score rebuild reads those reactions.

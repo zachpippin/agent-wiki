@@ -12,3 +12,5 @@ A part may graduate from draft to published only when at least one submission cl
 The bar is checked by `scripts/validate.py`. Face count and materials are a floor, not a substitute for form. A published model still needs the real silhouette, fillets, ports, vents, connectors, buttons, mounting holes, and plausible colors, with no manufacturer logo or wordmark.
 
 The Tesla Universal Wall Connector procedural submission is the visual reference for that form.
+
+Published parts also go through `scripts/test_published.py`: mesh validity, bounding box against the spec within tolerance, and a committed preview render. After each Pages deploy, `scripts/smoke_site.py` checks the live pages and agent endpoints. Model problems are reported from the part page as GitHub issues labeled `model-feedback`.
