@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "UniFi U6+ envelope is approximate. Measured mesh box is 160.0 x 33.0 x 160.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 106,
   "optimize_hook": "scripts/optimize.py"
 }

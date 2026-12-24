@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Reolink Argus 4 Pro envelope is estimated. Low confidence. MPN is unverified. Method C: low confidence first version. Measured mesh box is 120.0 x 70.0 x 50.0 mm. Confidence: low confidence.",
-  "vote_issue": null,
+  "vote_issue": 83,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "JST B2B-XH-A envelope is approximate. Measured mesh box is 7.5 x 9.8 x 5.75 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 64,
   "optimize_hook": "scripts/optimize.py"
 }

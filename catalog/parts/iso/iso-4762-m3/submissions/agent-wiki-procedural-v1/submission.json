@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length. Measured mesh box is 5.5 x 23.0 x 5.5 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 61,
   "optimize_hook": "scripts/optimize.py"
 }

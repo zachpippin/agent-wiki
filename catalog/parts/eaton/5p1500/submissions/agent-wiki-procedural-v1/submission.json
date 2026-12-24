@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Eaton 5P1500 tower envelope is approximate. Measured mesh box is 170.0 x 220.0 x 400.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 35,
   "optimize_hook": "scripts/optimize.py"
 }

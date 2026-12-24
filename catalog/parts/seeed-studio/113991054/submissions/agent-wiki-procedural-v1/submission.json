@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "XIAO ESP32C3 envelope is approximate. Measured mesh box is 21.0 x 4.0 x 17.5 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 93,
   "optimize_hook": "scripts/optimize.py"
 }

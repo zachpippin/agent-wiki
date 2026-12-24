@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Starlink dish envelope is estimated. Generation is not recorded. MPN is unverified. Measured mesh box is 500.0 x 300.0 x 40.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 100,
   "optimize_hook": "scripts/optimize.py"
 }

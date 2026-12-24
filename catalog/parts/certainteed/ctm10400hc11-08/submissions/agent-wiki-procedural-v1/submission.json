@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm. Measured mesh box is 1133.0 x 1721.0 x 30.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 32,
   "optimize_hook": "scripts/optimize.py"
 }

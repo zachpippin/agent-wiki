@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Synology DS225+ is 165 mm high, 108 mm wide, and 232.2 mm deep. Measured mesh box is 108.0 x 165.0 x 232.2 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 101,
   "optimize_hook": "scripts/optimize.py"
 }

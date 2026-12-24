@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry. Measured mesh box is 51.95 x 22.86 x 6.37 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 16,
   "optimize_hook": "scripts/optimize.py"
 }

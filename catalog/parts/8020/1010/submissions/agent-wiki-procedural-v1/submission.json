@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length. Measured mesh box is 25.4 x 25.4 x 1000.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 13,
   "optimize_hook": "scripts/optimize.py"
 }

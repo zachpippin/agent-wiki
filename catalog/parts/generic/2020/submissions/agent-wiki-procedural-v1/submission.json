@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "2020 extrusion is 20 x 20 mm. This mesh is a 1000 mm sample length. MPN is unverified. Measured mesh box is 20.0 x 20.0 x 1000.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 51,
   "optimize_hook": "scripts/optimize.py"
 }

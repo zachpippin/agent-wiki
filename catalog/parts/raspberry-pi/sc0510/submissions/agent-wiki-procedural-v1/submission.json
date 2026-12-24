@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Pi Zero 2 W envelope is approximate. Measured mesh box is 65.0 x 5.0 x 30.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 77,
   "optimize_hook": "scripts/optimize.py"
 }

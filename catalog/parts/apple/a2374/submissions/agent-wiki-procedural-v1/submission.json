@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "HomePod mini envelope is approximate. Measured mesh box is 97.0 x 97.0 x 97.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 20,
   "optimize_hook": "scripts/optimize.py"
 }

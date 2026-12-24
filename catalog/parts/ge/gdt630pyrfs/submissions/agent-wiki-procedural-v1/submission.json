@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GE GDT630PYRFS envelope is estimated. Measured mesh box is 598.0 x 845.0 x 620.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 45,
   "optimize_hook": "scripts/optimize.py"
 }

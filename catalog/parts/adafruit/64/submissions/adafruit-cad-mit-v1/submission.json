@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh. Measured mesh box is 85.0 x 55.0 x 9.7 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 17,
   "optimize_hook": "scripts/optimize.py"
 }

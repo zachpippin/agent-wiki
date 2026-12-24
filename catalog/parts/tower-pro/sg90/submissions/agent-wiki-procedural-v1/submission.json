@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "SG90 envelope is approximate. Measured mesh box is 22.8 x 19.75 x 12.2 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 103,
   "optimize_hook": "scripts/optimize.py"
 }

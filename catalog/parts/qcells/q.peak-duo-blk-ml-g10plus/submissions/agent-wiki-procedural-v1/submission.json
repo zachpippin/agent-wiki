@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Qcells ML-G10+ envelope is approximate. MPN is an unverified series. Measured mesh box is 1134.0 x 1722.0 x 30.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 75,
   "optimize_hook": "scripts/optimize.py"
 }

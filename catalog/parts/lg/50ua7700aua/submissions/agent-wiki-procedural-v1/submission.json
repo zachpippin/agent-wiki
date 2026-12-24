@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "LG 50UA7700AUA envelope is approximate and excludes a stand. Measured mesh box is 1118.0 x 650.0 x 70.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 66,
   "optimize_hook": "scripts/optimize.py"
 }

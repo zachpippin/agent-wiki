@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Samsung RF29BB8600QL envelope is estimated. Measured mesh box is 908.0 x 1778.0 x 730.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 91,
   "optimize_hook": "scripts/optimize.py"
 }

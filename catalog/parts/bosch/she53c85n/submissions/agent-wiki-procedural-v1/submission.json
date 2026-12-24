@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Bosch SHE53C85N envelope is approximate. Measured mesh box is 598.0 x 845.0 x 600.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 30,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GE WMR04BAPBBB envelope is estimated. Measured mesh box is 480.0 x 830.0 x 450.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 48,
   "optimize_hook": "scripts/optimize.py"
 }

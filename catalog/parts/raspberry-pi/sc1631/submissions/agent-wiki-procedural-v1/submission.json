@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Pico 2 uses the same 51 x 21 mm form factor as Pico. Height is approximate. Measured mesh box is 51.0 x 3.8 x 21.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 81,
   "optimize_hook": "scripts/optimize.py"
 }

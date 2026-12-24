@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Carrier 24ACC636A003 envelope is estimated. Measured mesh box is 740.0 x 800.0 x 740.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 31,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "LG WM4000HWA envelope is approximate. Measured mesh box is 686.0 x 984.0 x 796.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 67,
   "optimize_hook": "scripts/optimize.py"
 }

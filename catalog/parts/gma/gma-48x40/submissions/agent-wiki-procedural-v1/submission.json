@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate. Measured mesh box is 1219.0 x 140.0 x 1016.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 55,
   "optimize_hook": "scripts/optimize.py"
 }

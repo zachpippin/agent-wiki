@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted. Measured mesh box is 27.0 x 13.0 x 34.7 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 59,
   "optimize_hook": "scripts/optimize.py"
 }

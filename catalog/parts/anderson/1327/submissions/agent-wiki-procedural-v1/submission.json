@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Anderson 1327 housing envelope is approximate. Measured mesh box is 24.0 x 8.0 x 8.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 19,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "ChargePoint Home Flex envelope is estimated pending a datasheet check. Measured mesh box is 180.0 x 300.0 x 90.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 33,
   "optimize_hook": "scripts/optimize.py"
 }

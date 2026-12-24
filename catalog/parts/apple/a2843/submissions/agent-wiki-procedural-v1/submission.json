@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Apple TV 4K envelope is approximate. Measured mesh box is 93.0 x 31.0 x 93.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 22,
   "optimize_hook": "scripts/optimize.py"
 }

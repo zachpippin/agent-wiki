@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Enphase IQ Battery 5P envelope is estimated pending the drawing check. Measured mesh box is 550.0 x 700.0 x 180.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 41,
   "optimize_hook": "scripts/optimize.py"
 }

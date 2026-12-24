@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Pololu 2267 body is 42.3 mm square and 38 mm long, plus a 24 mm shaft. Measured mesh box is 42.3 x 42.3 x 52.5 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 74,
   "optimize_hook": "scripts/optimize.py"
 }

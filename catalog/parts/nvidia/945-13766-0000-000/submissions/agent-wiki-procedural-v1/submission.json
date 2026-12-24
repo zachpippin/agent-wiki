@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Jetson Orin Nano developer kit envelope is estimated. Measured mesh box is 100.0 x 29.0 x 79.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 71,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm. Measured mesh box is 6058.0 x 2591.0 x 2438.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 63,
   "optimize_hook": "scripts/optimize.py"
 }

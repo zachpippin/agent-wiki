@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Victron MultiPlus-II 48/3000 envelope is estimated. MPN is unverified. Measured mesh box is 360.0 x 580.0 x 140.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 109,
   "optimize_hook": "scripts/optimize.py"
 }

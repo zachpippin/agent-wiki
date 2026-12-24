@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Raspberry Pi documentation lists Camera Module 3 at about 25 x 24 x 11.5 mm. Measured mesh box is 25.0 x 24.0 x 11.5 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 78,
   "optimize_hook": "scripts/optimize.py"
 }

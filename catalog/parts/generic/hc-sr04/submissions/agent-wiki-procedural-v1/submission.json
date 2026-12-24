@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "HC-SR04 envelope is approximate. Measured mesh box is 45.0 x 20.0 x 15.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 54,
   "optimize_hook": "scripts/optimize.py"
 }

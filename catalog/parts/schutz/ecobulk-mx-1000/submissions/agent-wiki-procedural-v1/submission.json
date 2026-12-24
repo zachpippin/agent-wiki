@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified. Measured mesh box is 1200.0 x 1160.0 x 1000.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 92,
   "optimize_hook": "scripts/optimize.py"
 }

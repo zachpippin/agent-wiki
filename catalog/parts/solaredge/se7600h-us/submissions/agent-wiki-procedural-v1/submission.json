@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "SolarEdge Home Hub envelope is estimated. Measured mesh box is 450.0 x 550.0 x 180.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 97,
   "optimize_hook": "scripts/optimize.py"
 }

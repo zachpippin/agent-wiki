@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size. Measured mesh box is 12.0 x 10.0 x 8.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 70,
   "optimize_hook": "scripts/optimize.py"
 }

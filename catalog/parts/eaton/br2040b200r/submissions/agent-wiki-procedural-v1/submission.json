@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Eaton BR2040B200R envelope is estimated. Measured mesh box is 390.0 x 520.0 x 120.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 36,
   "optimize_hook": "scripts/optimize.py"
 }

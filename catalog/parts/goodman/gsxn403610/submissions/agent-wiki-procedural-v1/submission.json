@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Goodman GSXN403610 envelope is estimated. This is a representative model, not a confirmed owned unit. Measured mesh box is 740.0 x 740.0 x 740.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 56,
   "optimize_hook": "scripts/optimize.py"
 }

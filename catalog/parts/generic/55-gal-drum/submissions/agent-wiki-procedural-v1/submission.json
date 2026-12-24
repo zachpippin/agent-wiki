@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "55 gallon closed head drum envelope is approximate. MPN is unverified. Measured mesh box is 572.0 x 851.0 x 572.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 52,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GE JP328SK2SS cooktop envelope is estimated. Measured mesh box is 762.0 x 80.0 x 533.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 46,
   "optimize_hook": "scripts/optimize.py"
 }

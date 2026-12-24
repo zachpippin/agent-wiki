@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "EcoFlow DELTA 2 envelope is estimated. MPN is unverified. Measured mesh box is 400.0 x 280.0 x 210.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 38,
   "optimize_hook": "scripts/optimize.py"
 }

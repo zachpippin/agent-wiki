@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Wallbox Pulsar Plus envelope is estimated. MPN is unverified. Measured mesh box is 160.0 x 160.0 x 70.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 110,
   "optimize_hook": "scripts/optimize.py"
 }

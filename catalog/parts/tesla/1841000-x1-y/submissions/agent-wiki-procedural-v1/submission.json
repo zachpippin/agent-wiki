@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Tesla Gateway 3 datasheet lists 660 x 411 x 149 mm. Measured mesh box is 411.0 x 660.0 x 149.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 102,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown. Method C: low confidence first version. Measured mesh box is 360.0 x 500.0 x 110.0 mm. Confidence: low confidence.",
-  "vote_issue": null,
+  "vote_issue": 47,
   "optimize_hook": "scripts/optimize.py"
 }

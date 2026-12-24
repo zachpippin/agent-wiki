@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in. Measured mesh box is 127.0 x 50.0 x 127.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 23,
   "optimize_hook": "scripts/optimize.py"
 }

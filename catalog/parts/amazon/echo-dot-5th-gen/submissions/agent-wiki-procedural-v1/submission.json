@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Echo Dot 5th gen envelope is approximate. MPN is unverified. Measured mesh box is 100.0 x 100.0 x 100.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 18,
   "optimize_hook": "scripts/optimize.py"
 }

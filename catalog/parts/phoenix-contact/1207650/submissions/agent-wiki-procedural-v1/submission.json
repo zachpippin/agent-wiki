@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long. Measured mesh box is 35.0 x 7.5 x 500.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 73,
   "optimize_hook": "scripts/optimize.py"
 }

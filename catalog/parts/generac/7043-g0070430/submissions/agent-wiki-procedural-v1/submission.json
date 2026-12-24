@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Generac 7043 envelope is estimated pending the spec sheet check. Measured mesh box is 1220.0 x 700.0 x 640.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 50,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GE Profile PFQ97HSPVDS envelope is approximate. MPN is unverified. Measured mesh box is 686.0 x 984.0 x 796.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 49,
   "optimize_hook": "scripts/optimize.py"
 }

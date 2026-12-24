@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Nest Thermostat envelope is approximate. Measured mesh box is 84.0 x 84.0 x 84.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 57,
   "optimize_hook": "scripts/optimize.py"
 }

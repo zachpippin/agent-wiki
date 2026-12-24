@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "GT2 20 tooth pulley envelope is approximate. MPN is unverified. Measured mesh box is 16.0 x 16.0 x 20.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 53,
   "optimize_hook": "scripts/optimize.py"
 }

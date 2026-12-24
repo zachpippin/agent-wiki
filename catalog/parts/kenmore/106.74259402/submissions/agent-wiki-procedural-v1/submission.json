@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Kenmore 106.74259402 envelope is estimated. Low confidence. Method C: low confidence first version. Measured mesh box is 760.0 x 1680.0 x 800.0 mm. Confidence: low confidence.",
-  "vote_issue": null,
+  "vote_issue": 65,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "BeagleBone Black envelope is approximate. MPN is unverified. Measured mesh box is 86.4 x 18.0 x 53.3 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 29,
   "optimize_hook": "scripts/optimize.py"
 }

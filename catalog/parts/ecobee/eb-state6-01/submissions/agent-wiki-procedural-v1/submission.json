@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted. Measured mesh box is 103.89 x 103.89 x 103.89 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 37,
   "optimize_hook": "scripts/optimize.py"
 }

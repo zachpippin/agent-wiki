@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "18650 format is about 18.4 mm diameter and 65.0 mm long. Measured mesh box is 18.4 x 65.0 x 18.4 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 60,
   "optimize_hook": "scripts/optimize.py"
 }

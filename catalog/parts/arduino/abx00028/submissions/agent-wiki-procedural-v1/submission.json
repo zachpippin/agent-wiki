@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Nano Every envelope is approximate. Measured mesh box is 45.0 x 7.0 x 18.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 28,
   "optimize_hook": "scripts/optimize.py"
 }

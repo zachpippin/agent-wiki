@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Hue Bridge envelope is approximate. Measured mesh box is 80.0 x 25.0 x 80.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 72,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Arduino UNO R3 length and width are 68.6 x 53.4 mm. Height including headers is approximate. Measured mesh box is 68.6 x 14.0 x 53.4 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 26,
   "optimize_hook": "scripts/optimize.py"
 }

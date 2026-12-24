@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Mitsubishi MXZ outdoor unit envelope is estimated. MPN is an unverified series. Measured mesh box is 900.0 x 700.0 x 320.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 69,
   "optimize_hook": "scripts/optimize.py"
 }

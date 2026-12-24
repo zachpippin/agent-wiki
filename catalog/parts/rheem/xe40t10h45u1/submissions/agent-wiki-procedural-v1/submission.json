@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Rheem XE40T10H45U1 envelope is estimated. Measured mesh box is 560.0 x 1600.0 x 560.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 87,
   "optimize_hook": "scripts/optimize.py"
 }

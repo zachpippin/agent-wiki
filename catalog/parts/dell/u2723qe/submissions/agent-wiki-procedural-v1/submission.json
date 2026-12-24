@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm. Measured mesh box is 611.44 x 385.18 x 185.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 34,
   "optimize_hook": "scripts/optimize.py"
 }

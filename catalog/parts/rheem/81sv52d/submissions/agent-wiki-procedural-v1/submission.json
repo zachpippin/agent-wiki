@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Rheem 81SV52D envelope is approximate. Measured mesh box is 560.0 x 1400.0 x 560.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 86,
   "optimize_hook": "scripts/optimize.py"
 }

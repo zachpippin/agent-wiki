@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Raspberry Pi lists Compute Module 5 as 55 x 40 x 4.7 mm. Measured mesh box is 55.0 x 4.7 x 40.0 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 76,
   "optimize_hook": "scripts/optimize.py"
 }

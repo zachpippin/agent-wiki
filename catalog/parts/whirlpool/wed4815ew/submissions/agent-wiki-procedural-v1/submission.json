@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Whirlpool WED4815EW envelope is estimated. Measured mesh box is 686.0 x 1100.0 x 743.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 111,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "REC Alpha Pure-RX envelope is approximate. MPN is an unverified series. Measured mesh box is 1134.0 x 1762.0 x 30.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 82,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Board outline 85 x 56 mm is from the Raspberry Pi 5 mechanical drawing. Height 20 mm is estimated to include connectors. Measured mesh box is 85.0 x 56.0 x 20.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 80,
   "optimize_hook": "scripts/optimize.py"
 }

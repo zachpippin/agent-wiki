@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Sonos Era 100 is 182.5 x 120 x 130.5 mm. Measured mesh box is 130.5 x 182.5 x 130.5 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 98,
   "optimize_hook": "scripts/optimize.py"
 }

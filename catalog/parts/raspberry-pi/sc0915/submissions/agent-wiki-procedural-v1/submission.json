@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Pico datasheet gives a 51 x 21 mm board. Height about 3.8 mm includes the USB connector and is approximate. Measured mesh box is 51.0 x 3.8 x 21.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 79,
   "optimize_hook": "scripts/optimize.py"
 }

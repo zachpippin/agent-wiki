@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Magic Chef HMCF7W4 envelope is estimated. Measured mesh box is 940.0 x 850.0 x 560.0 mm. Confidence: estimated.",
-  "vote_issue": null,
+  "vote_issue": 68,
   "optimize_hook": "scripts/optimize.py"
 }

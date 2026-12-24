@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Roborock S8 envelope is approximate. Measured mesh box is 350.0 x 97.0 x 350.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 90,
   "optimize_hook": "scripts/optimize.py"
 }

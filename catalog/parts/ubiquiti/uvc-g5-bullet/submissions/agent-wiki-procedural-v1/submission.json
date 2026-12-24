@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "UniFi G5 Bullet envelope is approximate. Measured mesh box is 160.0 x 75.0 x 160.0 mm. Confidence: approximate.",
-  "vote_issue": null,
+  "vote_issue": 108,
   "optimize_hook": "scripts/optimize.py"
 }

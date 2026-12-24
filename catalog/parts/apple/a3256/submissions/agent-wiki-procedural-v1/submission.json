@@ -41,6 +41,6 @@
     }
   ],
   "accuracy_notes": "Apple lists iPhone 17 Pro as 150.0 x 71.9 x 8.75 mm. Camera plateau is omitted. Measured mesh box is 71.9 x 150.0 x 8.75 mm. Confidence: verified.",
-  "vote_issue": null,
+  "vote_issue": 25,
   "optimize_hook": "scripts/optimize.py"
 }
