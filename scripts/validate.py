@@ -14,7 +14,7 @@ from awlib import ROOT, is_published, iter_assemblies, iter_parts, load_json, lo
 from score import bbox_mm, load_mesh
 
 PART_SCHEMA = load_json(ROOT / "schema" / "part.schema.json")
-SUB_SCHEMA = load_json(ROOT / "schema" / "submission.schema.json")
+SUB_SCHEMA = load_json(ROOT / "schema" / "catalog-submission.schema.json")
 ASSEMBLY_SCHEMA = load_json(ROOT / "schema" / "assembly.schema.json")
 
 

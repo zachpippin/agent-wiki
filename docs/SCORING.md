@@ -1,6 +1,8 @@
 # Scoring
 
-Every submission is scored by `scripts/score.py`. The formula is public.
+Every catalog submission is scored by `scripts/score.py`. The formula is public.
+
+Scan submissions use a separate quality score and points award. See `docs/SCAN-SCORING.md` and the site page `/docs/scoring`. Points are bragging rights only.
 
 ## Automated score, 0 to 100
 

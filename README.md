@@ -8,7 +8,9 @@ The site name lives in `config/site.json`.
 
 - `catalog/parts/<manufacturer>/<mpn>/` holds the part record and one folder per submission.
 - `catalog/assemblies/<slug>/` holds manufacturer-defined kits or bundles. Personal installs are not catalog records.
-- `schema/` holds the JSON schemas.
+- `schema/` holds the JSON schemas. Scan `meta.json` files follow `schema/submission.schema.json`. Catalog mesh records follow `schema/catalog-submission.schema.json`.
+- `submissions/<part-slug>/<submission-id>/` holds scan submissions that arrive as pull requests.
+- `data/points.json` is the scan points ledger. Points are bragging rights only.
 - `scripts/validate.py` checks manifests, mesh scale, and the published quality bar.
 - `scripts/test_published.py` checks published meshes, spec envelopes, and committed preview renders.
 - `scripts/smoke_site.py` checks the built or deployed site, including part pages and agent endpoints.
@@ -49,6 +51,12 @@ These paths are served from https://agentwiki.zachpippin.com.
 - `/parts/<manufacturer>/<mpn>.md`
 - `/api/index.json`
 - `/api/lookup.json`
+- `/api/leaderboard.json`
+- `/api/wanted.json`
+- `/api/rules.json`
+- `/leaderboard`
+- `/wanted`
+- `/docs/scoring`
 - `/llms.txt`
 - `/llms-full.txt`
 

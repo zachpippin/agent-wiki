@@ -4,7 +4,9 @@ Part records live at `catalog/parts/<manufacturer>/<mpn>/part.json` and follow `
 
 Each part has `status` of `draft` or `published`. Draft parts stay in the repository. The public site, `/api/index.json`, `/api/lookup.json`, and `llms.txt` list published parts only. A part graduates to published only when at least one submission clears the quality bar in `docs/QUALITY.md`.
 
-Submission records live beside the mesh files and follow `schema/submission.schema.json`.
+Catalog submission records live beside the mesh files and follow `schema/catalog-submission.schema.json`.
+
+Scan submissions live at `submissions/<part-slug>/<submission-id>/` and follow `schema/submission.schema.json`. See `docs/SUBMISSIONS.md`.
 
 Assemblies live at `catalog/assemblies/<slug>/assembly.json` and follow `schema/assembly.schema.json`. An assembly is a manufacturer-defined kit or bundle. `kind` is `manufacturer_kit` or `manufacturer_bundle`, and `manufacturer.source_url` cites the manufacturer page that defines the kit. Personal installs, site layouts, and one product mounted on another are not assemblies.
 

@@ -46,6 +46,10 @@ A part only stays published while its open `model-feedback` issues are triaged. 
 
 Before and after preview renders for rebuilt parts live in `docs/previews/`.
 
+## Scan submissions
+
+A scan of a real product goes in `submissions/<part-slug>/<submission-id>/` with `meta.json`, `model.usdz` and/or `model.glb`, and `photos/` including a nameplate or label photo. Follow `docs/SUBMISSIONS.md` and `schema/submission.schema.json`. CI scores the scan and posts the breakdown on the pull request. Points are bragging rights only. Personal install setups are not accepted.
+
 ## Votes
 
 After a submission is merged to `main`, the Open vote issues Action opens a GitHub issue labeled `vote` with the workflow `GITHUB_TOKEN` and records the issue number in `vote_issue`. One GitHub account gets one +1. The scheduled score rebuild reads those reactions.
