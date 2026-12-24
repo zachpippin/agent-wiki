@@ -13,7 +13,7 @@ import os
 import urllib.request
 from datetime import datetime, timezone
 
-from awlib import ROOT, iter_parts, load_submission
+from awlib import ROOT, iter_assemblies, iter_parts, load_submission
 
 VOTES_PATH = ROOT / "catalog" / "votes.json"
 
@@ -31,11 +31,13 @@ def main():
     token = os.environ.get("GITHUB_TOKEN")
     votes = {}
     notes = []
-    for part_dir, part in iter_parts():
-        for submission_id in part["submissions"]:
+    records = [(part_dir, part["id"], part["submissions"]) for part_dir, part in iter_parts()]
+    records += [(assembly_dir, assembly["id"], assembly["submissions"]) for assembly_dir, assembly in iter_assemblies()]
+    for part_dir, part_id, submission_ids in records:
+        for submission_id in submission_ids:
             submission = load_submission(part_dir, submission_id)
             issue = submission.get("vote_issue")
-            key = f"{part['id']}/{submission_id}"
+            key = f"{part_id}/{submission_id}"
             if not issue:
                 votes[key] = 0
                 notes.append(f"{key}: no vote issue yet")

@@ -44,6 +44,9 @@ python3 mcp/server.py
 - Tesla Universal Wall Connector, family MPN `1734412-02-X`
 - Ufixed UEVST-05 pedestal
 - Assembly of those two parts
+- Tesla Powerwall 3, family `1707000-xx-y`
+- Tesla Powerwall 3 Expansion, family `1807000-xx-y`
+- Assembly of the Powerwall 3 and Expansion
 
 Each part has a procedural submission and a datasheet-traced submission. No official manufacturer CAD was found for either seed. See `docs/FINDING-OFFICIAL-MODELS.md`.
 

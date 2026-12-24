@@ -24,10 +24,13 @@
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "preview_back": "preview-back.png",
     "generator": "scripts/decimate_glb.py"
   },
-  "bounding_box_mm": { "width": 439.3, "height": 1022.3, "depth": 283.7 },
+  "bounding_box_mm": {
+    "width": 439.3,
+    "height": 1022.3,
+    "depth": 283.7
+  },
   "triangle_count_full": 260668,
   "dimension_tolerance_mm": 10.0,
   "provenance": [
@@ -46,7 +49,7 @@
       "kind": "dimension_diagram"
     }
   ],
-  "accuracy_notes": "Combined traced assembly. Stand height is 40.25 in from the installed-measurement fit. The 7.9 in base plate is not modeled. The charger face keeps the source wordmark texture. Unofficial assembly.",
+  "accuracy_notes": "Combined traced assembly. Stand height is 40.25 in from the installed-measurement fit. The 7.9 in base plate is not modeled. The charger face wordmark was removed for trademark reasons and replaced with a plain faceplate. Unofficial assembly.",
   "vote_issue": null,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -1,0 +1,45 @@
+{
+  "id": "zach-pippin-home-twin-v1",
+  "part_id": "assembly/tesla-powerwall-3-with-expansion",
+  "version": "1.0.0",
+  "author": "Zach Pippin",
+  "author_note": "Home twin project, modeled with his Astra agent.",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Zach Pippin",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Traced from the Tesla Powerwall 3 datasheet and the Tesla Energy Library spec pages. Logo meshes were removed for trademark reasons.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Bottom center of the pair, halfway between the two units, on the shared back plane.",
+    "scope": "Powerwall 3 and Expansion side by side."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png"
+  },
+  "bounding_box_mm": {
+    "width": 1405.13,
+    "height": 1104.9,
+    "depth": 193.04
+  },
+  "dimension_tolerance_mm": 6.0,
+  "provenance": [
+    {
+      "title": "Powerwall 3 Datasheet, Energy Library",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-us/Powerwall-3-Datasheet.pdf",
+      "date": "2025",
+      "accessed": "2026-12-24",
+      "kind": "datasheet"
+    }
+  ],
+  "accuracy_notes": "Powerwall 3 is on the left and the Expansion is on the right when facing the fronts. The 152.4 mm gap is as modeled, not measured. Logos were removed for trademark reasons.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

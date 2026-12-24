@@ -1,6 +1,176 @@
 {
   "formula": "docs/SCORING.md",
   "parts": {
+    "tesla/1707000-xx-y": {
+      "best": "zach-pippin-home-twin-v1",
+      "submissions": [
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "tesla/1707000-xx-y",
+          "source_tier": "community",
+          "automated_score": 97.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.75,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 643.1279182434082,
+                "y": 1104.900062084198,
+                "z": 193.0389404296875,
+                "sorted": [
+                  193.0389404296875,
+                  643.1279182434082,
+                  1104.900062084198
+                ]
+              },
+              "body_relative_error": 0.0,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 2.927322683908368e-06
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.104900062084198
+            },
+            "validity": {
+              "triangles": 1212,
+              "vertices": 3636,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 1212,
+              "glb_bytes": 122580
+            },
+            "provenance": {
+              "sources": 2
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 122580,
+              "sha256": "f48ffabbe225336eb2da89da0e71ab5f1e16213ba42cbba8be2c353ecc44ca3d"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 60684,
+              "sha256": "a4e315bef8edc0805aebc93786687dad748a4f972aae9f147a3f56dd19dbfc97"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 146432,
+              "sha256": "a4c7e43f6d690c2375a01cb49e429b73b5bb71a12bdf2090826d96a358d6f197"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1202384,
+              "sha256": "057cac61c5e4fdc4caf9d529d91b876efdd934a593dac5e3d400a7664341cc36"
+            }
+          }
+        },
+        {
+          "id": "agent-wiki-procedural-v1",
+          "part_id": "tesla/1707000-xx-y",
+          "source_tier": "community",
+          "automated_score": 94.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 70.5,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 80.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 643.1999932974577,
+                "y": 1104.9000024795532,
+                "z": 193.00000369548798,
+                "sorted": [
+                  193.00000369548798,
+                  643.1999932974577,
+                  1104.9000024795532
+                ]
+              },
+              "body_relative_error": 0.0,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 1.0604122665052529e-08
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.1049000024795532
+            },
+            "validity": {
+              "triangles": 60,
+              "vertices": 120,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 60,
+              "glb_bytes": 8644
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 8644,
+              "sha256": "2ef4a525efa79e6eb49194d05c8df2d29f6ea7b048a7937fed736f55f8f9bec5"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 3084,
+              "sha256": "860af033031bf269fd8e0a33a78a64001c784d5c285c2cd1401d252f1e82792c"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 5225,
+              "sha256": "ddd318d472d2fcd962c1bb09b6a40bc6353af61a499e2724553392376f418b1d"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1185797,
+              "sha256": "90a3344c4d3624e9f2a95aa4f38922be36cb5b1bb8cc5193081e3e922f161c6a"
+            },
+            "generator": "scripts/generate_powerwall.py"
+          }
+        }
+      ]
+    },
     "tesla/1734412-02-x": {
       "best": "agent-wiki-procedural-v1",
       "submissions": [
@@ -125,14 +295,14 @@
             },
             "validity": {
               "triangles": 41737,
-              "vertices": 24738,
+              "vertices": 24756,
               "watertight": false,
               "winding_consistent": true,
               "volume": null
             },
             "budget": {
               "triangles": 41737,
-              "glb_bytes": 1902948
+              "glb_bytes": 1050828
             },
             "provenance": {
               "sources": 1
@@ -146,40 +316,204 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1902948,
-              "sha256": "ab979bd11f3a739f98260bf53e0c118d5ec5de1bd0cdfeeef477ac4f70d9a795"
+              "bytes": 1050828,
+              "sha256": "597ecd46de62f94fa262b6ef13d1752159b47cc92873cb18ff178f8fd163df19"
             },
             "glb_full": {
               "path": "model.full.glb",
               "exists": true,
-              "bytes": 6696288,
-              "sha256": "da283e76878cf5c88e5f89809fbeee57c40d349b4abf034567b3f0ee3f9c5653"
+              "bytes": 8067060,
+              "sha256": "e1cb3661a611c124a8984b816c5223610695811672abfdf387aa0da518aae83a"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
               "bytes": 2086934,
-              "sha256": "956fa2b22d6b5aaf49149c31bf2a0b0273040544469de188fc0c89271fbda8a7"
+              "sha256": "e5e1e17b1983157756e7ad41c7a1c861d34e717afa9aa702212dfba731fd9ca9"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 1769354,
-              "sha256": "38fb2e6e46e6d04bc94dfafe7828be04b42cbd8bd4d8654ec3046f9ae436cc32"
+              "bytes": 1770000,
+              "sha256": "dd3832f37e02ec3913e5ae7bab7b6be1fff127c7267af92de3249ce833c6967c"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 152332,
-              "sha256": "d47b6dee83abc9ffd36d4e94ec757b2cf9778215d7b4acf456698115dcddc28a"
-            },
-            "preview_back": {
-              "path": "preview-back.png",
-              "exists": true,
-              "bytes": 165837,
-              "sha256": "46374717660b84848d8b5f9c3433b96005ab3c22b15cba8c4a5edab68fefc2d7"
+              "bytes": 1242798,
+              "sha256": "835d0566d53aa6558d392a5491c70bd421c3e57f7c91db2e380a894d4cfab04d"
             },
             "generator": "scripts/decimate_glb.py"
+          }
+        }
+      ]
+    },
+    "tesla/1807000-xx-y": {
+      "best": "zach-pippin-home-twin-v1",
+      "submissions": [
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "tesla/1807000-xx-y",
+          "source_tier": "community",
+          "automated_score": 97.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.75,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 643.1281566619873,
+                "y": 1104.900062084198,
+                "z": 167.63877868652344,
+                "sorted": [
+                  167.63877868652344,
+                  643.1281566619873,
+                  1104.900062084198
+                ]
+              },
+              "body_relative_error": 0.0,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 3.4025741766170544e-06
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.104900062084198
+            },
+            "validity": {
+              "triangles": 1200,
+              "vertices": 3600,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 1200,
+              "glb_bytes": 120576
+            },
+            "provenance": {
+              "sources": 2
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 120576,
+              "sha256": "d17b173d94f0d26ed5e925965b4099be320659d6681f9a0dddf7161868a74f38"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 60084,
+              "sha256": "fcb2ccfc33f2f1d050fa2cdf6b7dadc7ac2c050393587a489959ad4d91b5cf06"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 144992,
+              "sha256": "f8634004b33e3162c66bfc0cec04ac20521f8620ab765fe65b19a9e3a6f7ec4a"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1201716,
+              "sha256": "0fbf07e25d8eb1565e038ec30afe40e7eb16e1e77e67c80d9d5158e2f8bd92fe"
+            }
+          }
+        },
+        {
+          "id": "agent-wiki-procedural-v1",
+          "part_id": "tesla/1807000-xx-y",
+          "source_tier": "community",
+          "automated_score": 94.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 70.5,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 80.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 643.1999932974577,
+                "y": 1104.9000024795532,
+                "z": 167.60000586509705,
+                "sorted": [
+                  167.60000586509705,
+                  643.1999932974577,
+                  1104.9000024795532
+                ]
+              },
+              "body_relative_error": 0.0,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 1.5886458127039882e-08
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.1049000024795532
+            },
+            "validity": {
+              "triangles": 48,
+              "vertices": 96,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 48,
+              "glb_bytes": 7116
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 7116,
+              "sha256": "3f55416ccfae097ac398b6ca24875cf6707c60c82ed26de408e407fb77c34021"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 2484,
+              "sha256": "b590d593ab688ab9d0405b57444ffed55125f60bc95e3f8ee196fd2b1a7a167f"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 4222,
+              "sha256": "ce4fb184db3df765529d3b6c8c46d11c4b2b11ad7a4c859f163b9bec02d604f2"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1185784,
+              "sha256": "fbc3f2a28bf03bd7d4de969b9654fc05d9448fffb857be578ee3436e546edd01"
+            },
+            "generator": "scripts/generate_powerwall.py"
           }
         }
       ]
@@ -360,6 +694,92 @@
     }
   },
   "assemblies": {
+    "assembly/tesla-powerwall-3-with-expansion": {
+      "best": "zach-pippin-home-twin-v1",
+      "submissions": [
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "assembly/tesla-powerwall-3-with-expansion",
+          "source_tier": "community",
+          "automated_score": 97.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.75,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 1405.1282405853271,
+                "y": 1104.900062084198,
+                "z": 193.0389404296875,
+                "sorted": [
+                  193.0389404296875,
+                  1104.900062084198,
+                  1405.1282405853271
+                ]
+              },
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 2.2657301634966366e-06
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.4051282405853271
+            },
+            "validity": {
+              "triangles": 2412,
+              "vertices": 7236,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 2412,
+              "glb_bytes": 240960
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 240960,
+              "sha256": "cd247294f8d79fc7de14b1e27366c5b7daca3add6081bd209bebf9a9e2ded0ce"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 120684,
+              "sha256": "20f18275662f876fbfab07e8147bf780c9e68fc9d8e7ddba5a298fde5802a0eb"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 292136,
+              "sha256": "07a455ec31f7ee5898c9a120b10c6177db9bf38f5dd13cbad7bb0a3a9f0ddb60"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1210949,
+              "sha256": "8079168ea9eede8a89456d86cee4c4fc6b022a2063975291327d6fb9281e28c9"
+            }
+          }
+        }
+      ]
+    },
     "assembly/tesla-uwc-on-ufixed-uevst-05": {
       "best": "zach-pippin-home-twin-v1",
       "submissions": [
@@ -400,14 +820,14 @@
             },
             "validity": {
               "triangles": 42213,
-              "vertices": 25546,
+              "vertices": 25564,
               "watertight": false,
               "winding_consistent": true,
               "volume": null
             },
             "budget": {
               "triangles": 42213,
-              "glb_bytes": 1944508
+              "glb_bytes": 1092388
             },
             "provenance": {
               "sources": 2
@@ -421,14 +841,14 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1944508,
-              "sha256": "c6e1dee5deb04577693996871e3d6f699fa3edc3f5cf5303cc5bb523e3f9c354"
+              "bytes": 1092388,
+              "sha256": "b2f3d546ade2334ace3105f2febb38c3625e3bc7aac38d642939081168d72a76"
             },
             "glb_full": {
               "path": "model.full.glb",
               "exists": true,
-              "bytes": 6744252,
-              "sha256": "997093e5abc7f05360ba7cd702643f968f30c1e0c2348dbcf72fdff28bf1755a"
+              "bytes": 8108624,
+              "sha256": "c79ca68466a8cf59306e9cc117b005eb79e39ae46af090f072127781fb32dc95"
             },
             "stl": {
               "path": "model.stl",
@@ -439,20 +859,14 @@
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 1796829,
-              "sha256": "ae3b89d6bb4228352d9c68ac0da30bcad26f1fab8b907560ba39ba807989184a"
+              "bytes": 1797502,
+              "sha256": "abd66653277f83dcc2051891f25c1594cf7c373ec4f005101620b680bb52a3ca"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 85776,
-              "sha256": "60cd27586e9d4601d8042839fbe0cc2fee4ed32b62ed59a7b5626851687b7f23"
-            },
-            "preview_back": {
-              "path": "preview-back.png",
-              "exists": true,
-              "bytes": 47367,
-              "sha256": "32d68c9804c0ee37552f52786acc3f068f47cb49cf58147ab35f0c0dad773040"
+              "bytes": 1216481,
+              "sha256": "c055e6bb92bbbdfd967dc54e0489e1fe1d219883fe342b07d123ea90dabc7d9f"
             },
             "generator": "scripts/decimate_glb.py"
           }

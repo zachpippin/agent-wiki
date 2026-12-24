@@ -1,0 +1,37 @@
+{
+  "id": "assembly/tesla-powerwall-3-with-expansion",
+  "slug": "tesla-powerwall-3-with-expansion",
+  "name": "Powerwall 3 with Expansion",
+  "summary": "Powerwall 3 on the left and Powerwall 3 Expansion on the right, as modeled. The two units remain separate catalog parts.",
+  "parts": [
+    {
+      "part_id": "tesla/1707000-xx-y",
+      "role": "Powerwall 3"
+    },
+    {
+      "part_id": "tesla/1807000-xx-y",
+      "role": "Expansion"
+    }
+  ],
+  "submissions": [
+    "zach-pippin-home-twin-v1"
+  ],
+  "provenance": [
+    {
+      "title": "Powerwall 3 Specifications",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/BackupGateway/2/en-au/GUID-168E141F-1B5E-4582-8115-32C1E63E344A.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page"
+    },
+    {
+      "title": "Powerwall 3 Expansion Specifications",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/Gateway/3/en-us/GUID-C06DFDA3-BC93-4688-A1B0-76955B93EDF9.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page"
+    }
+  ],
+  "accuracy_notes": "Assembly box is 1405.13 x 1104.9 x 193.04 mm after logo removal. The 152.4 mm gap between enclosures is as modeled, not measured. Conduit and the expansion harness are omitted. Logos were removed for trademark reasons.",
+  "trademark_disclaimer": "Tesla and Powerwall are trademarks of Tesla, Inc. This assembly is unofficial. Catalog meshes do not include the Tesla emblem."
+}

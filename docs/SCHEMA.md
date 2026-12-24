@@ -6,6 +6,10 @@ Submission records live beside the mesh files and follow `schema/submission.sche
 
 Assemblies live at `catalog/assemblies/<slug>/assembly.json` and follow `schema/assembly.schema.json`. An assembly references two or more part ids.
 
+When Tesla publishes only a pattern, the part identity is that family. `part_family.pattern` records values such as `1707000-xx-y`. Specific revisions stay in `variants` or `related_mpns`, and unverified revisions are marked unverified.
+
+Mesh facing is documented per submission. Catalog meshes are meters and Y-up. Some fronts face +Z and some face -Z.
+
 Published JSON includes:
 
 - dimensions in mm and inches

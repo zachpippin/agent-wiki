@@ -1,6 +1,9 @@
 {
   "id": "tesla/1734412-02-x",
-  "manufacturer": { "name": "Tesla", "slug": "tesla" },
+  "manufacturer": {
+    "name": "Tesla",
+    "slug": "tesla"
+  },
   "mpn": "1734412-02-X",
   "mpn_slug": "1734412-02-x",
   "mpn_status": "verified_family",
@@ -11,46 +14,144 @@
   "aliases": [
     "1734412-02-X",
     "1734412-02-x",
+    "1734412-xx-y",
     "Universal Wall Connector",
     "Tesla Universal Wall Connector"
   ],
   "related_mpns": [
     {
       "mpn": "1734412-03-X",
-      "note": "Same body, 13.1 ft (4 m) cable, listed on the 2023-12-12 datasheet.",
-      "status": "verified_family"
+      "note": "Same body, 13.1 ft (4 m) cable. Listed on the Universal Wall Connector datasheet.",
+      "status": "verified_family",
+      "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/What-to-Expect/uwc_datasheet.pdf"
     },
     {
       "mpn": "1734412-03-D",
       "note": "Specific revision named on the Tesla tall pedestal installation sheet supplied with this project.",
-      "status": "verified"
+      "status": "verified",
+      "source": "Tesla installing tall pedestal sheet, project reference"
     },
     {
       "mpn": "1734412-XX-X",
-      "note": "Install manual family identifier. Tesla documentation states the style and pedigree characters do not change form, fit, or function.",
-      "status": "verified_family"
+      "note": "Install manual family identifier.",
+      "status": "verified_family",
+      "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/uwc_install.pdf"
+    },
+    {
+      "mpn": "1734412-xx-y",
+      "note": "Powershare application note pattern. X is style, Y is pedigree.",
+      "status": "verified_family",
+      "source": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/General/ApplicationNote/PowershareFeature/en-us/GUID-82CDB8B8-338D-40A8-94B6-59EC890AEF66.html"
+    },
+    {
+      "mpn": "1734412-XX-Y",
+      "note": "UL Powershare certificate model designation for the Universal Wall Connector.",
+      "status": "verified_family",
+      "source": "https://energylibrary.tesla.com/docs/Public/More/ProductCertificationInformation/Powershare_UL1741_VoC.pdf"
+    },
+    {
+      "mpn": "1734411",
+      "note": "Tesla install guidance says 1734411 can replace 1734412 and vice versa when the connector type matches. This is a replacement family, not the seed identity.",
+      "status": "verified_family",
+      "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-63E4650D-9B53-4E77-9D55-B50B5DCB30BB.html"
+    },
+    {
+      "mpn": "1734412-02-D",
+      "note": "Seen on distributor listings as a 24 ft revision. Not confirmed on a Tesla datasheet or manual in this pass.",
+      "status": "unverified",
+      "source": "https://gruberpower.com/products/batteries/tesla-powerwall-1734412-02-d/"
+    },
+    {
+      "mpn": "1734412-02-A",
+      "note": "Reported by some retail indexes as an earlier 24 ft revision. Not confirmed from a Tesla document in this pass.",
+      "status": "unverified",
+      "source": "retail listings, not a Tesla primary source"
     }
   ],
   "category": "ev-charger",
   "summary": "Hardwired Level 2 AC charger with a curved white faceplate, charcoal rear housing, and a holstered NACS handle. This catalog entry covers the 24 ft cable family. The seed mesh models the body envelope and a representative cable stow.",
   "unofficial": true,
-  "trademark_disclaimer": "Tesla, Wall Connector, and NACS are trademarks of Tesla, Inc. This record is unofficial and is not endorsed by Tesla. The procedural submission includes no Tesla logos, wordmarks, or product photographs. The home twin submission keeps a face wordmark texture from its source study and discloses that on the submission record.",
+  "trademark_disclaimer": "Tesla, Wall Connector, and NACS are trademarks of Tesla, Inc. This record is unofficial and is not endorsed by Tesla. No catalog mesh includes a Tesla logo or wordmark. The home twin charger face wordmark was removed for trademark reasons and replaced with a plain faceplate.",
   "spec_dimensions": {
     "notes": "Body envelope from the Universal Wall Connector datasheet dated 2023-12-12. The install manual lists the same envelope as 345 mm x 155 mm x 150 mm.",
-    "envelope_mm": { "width": 154.94, "height": 345.44, "depth": 149.86 },
+    "envelope_mm": {
+      "width": 154.94,
+      "height": 345.44,
+      "depth": 149.86
+    },
     "items": [
-      { "name": "Height", "in": 13.6, "mm": 345.44, "status": "verified", "axis": "height" },
-      { "name": "Width", "in": 6.1, "mm": 154.94, "status": "verified", "axis": "width" },
-      { "name": "Depth", "in": 5.9, "mm": 149.86, "status": "verified", "axis": "depth" },
-      { "name": "Wire box bracket height", "in": 9.8, "mm": 248.92, "status": "verified", "axis": "other" },
-      { "name": "Wire box bracket width", "in": 4.7, "mm": 119.38, "status": "verified", "axis": "other" },
-      { "name": "Wire box bracket depth", "in": 3.5, "mm": 88.9, "status": "verified", "axis": "other" },
-      { "name": "Cable length, this family", "in": 288.0, "mm": 7315.2, "status": "verified", "axis": "other" }
+      {
+        "name": "Height",
+        "in": 13.6,
+        "mm": 345.44,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Width",
+        "in": 6.1,
+        "mm": 154.94,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Depth",
+        "in": 5.9,
+        "mm": 149.86,
+        "status": "verified",
+        "axis": "depth"
+      },
+      {
+        "name": "Wire box bracket height",
+        "in": 9.8,
+        "mm": 248.92,
+        "status": "verified",
+        "axis": "other"
+      },
+      {
+        "name": "Wire box bracket width",
+        "in": 4.7,
+        "mm": 119.38,
+        "status": "verified",
+        "axis": "other"
+      },
+      {
+        "name": "Wire box bracket depth",
+        "in": 3.5,
+        "mm": 88.9,
+        "status": "verified",
+        "axis": "other"
+      },
+      {
+        "name": "Cable length, this family",
+        "in": 288.0,
+        "mm": 7315.2,
+        "status": "verified",
+        "axis": "other"
+      }
     ]
   },
   "variants": [
-    { "mpn": "1734412-02-X", "cable": "24 ft (7.3 m)", "status": "verified_family" },
-    { "mpn": "1734412-03-X", "cable": "13.1 ft (4 m)", "status": "verified_family" }
+    {
+      "mpn": "1734412-02-X",
+      "cable": "24 ft (7.3 m)",
+      "status": "verified_family"
+    },
+    {
+      "mpn": "1734412-03-X",
+      "cable": "13.1 ft (4 m)",
+      "status": "verified_family"
+    },
+    {
+      "mpn": "1734412-03-D",
+      "cable": "13.1 ft class, specific pedigree D",
+      "status": "verified"
+    },
+    {
+      "mpn": "1734412-02-D",
+      "cable": "24 ft, distributor listing",
+      "status": "unverified"
+    }
   ],
   "mounting_points": [
     {
@@ -102,5 +203,21 @@
     }
   ],
   "accuracy_notes": "The body envelope is fitted to the datasheet. Face curvature, rear slope, handle, and cable stow are interpreted from the datasheet drawings. The cable is a short representative stow, not the full 24 ft length. A later revision may replace this mesh with a traced model.",
-  "submissions": ["zach-pippin-home-twin-v1", "agent-wiki-procedural-v1"]
+  "submissions": [
+    "zach-pippin-home-twin-v1",
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "1734412-xx-y",
+    "status": "verified_family",
+    "style_wildcard": "xx",
+    "pedigree_wildcard": "y",
+    "notes": "Tesla documents 1734412-xx-y and 1734412-XX-X. Style and pedigree characters do not change form, fit, or function.",
+    "source_url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/General/ApplicationNote/PowershareFeature/en-us/GUID-82CDB8B8-338D-40A8-94B6-59EC890AEF66.html"
+  },
+  "mesh_convention": {
+    "units": "m",
+    "up_axis": "Y",
+    "notes": "Facing is recorded per submission. The procedural charger faces -Z. The home twin charger faces +Z. Both keep the back at Z = 0."
+  }
 }

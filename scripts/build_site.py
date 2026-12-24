@@ -139,7 +139,7 @@ def render_home(parts, assemblies) -> str:
     for assembly_dir, assembly in assemblies:
         cards.append(
             f"""<a class="card" href="/assemblies/{assembly['slug']}">
-              <img src="/files/assemblies/{assembly['slug']}/zach-pippin-home-twin-v1/preview.png" alt="{e(assembly['name'])} preview">
+              <img src="/files/assemblies/{assembly['slug']}/{assembly['submissions'][0]}/preview.png" alt="{e(assembly['name'])} preview">
               <div class="meta">Assembly</div>
               <h2>{e(assembly['name'])}</h2>
               <div class="meta">References {len(assembly['parts'])} parts</div>
@@ -328,8 +328,8 @@ def render_assembly(assembly_dir: Path, assembly: dict) -> str:
       <model-viewer src="{e(best_sub['files']['glb']['url'])}" camera-controls touch-action="pan-y" shadow-intensity="0.7" alt="{e(assembly['name'])}"></model-viewer>
     </div>
     <div class="downloads">
-      <a href="{e(best_sub['files']['glb']['url'])}">GLB LOD</a>
-      <a href="{e(best_sub['files']['glb_full']['url'])}">GLB full</a>
+      <a href="{e(best_sub['files']['glb']['url'])}">GLB</a>
+      {f"<a href='{e(best_sub['files']['glb_full']['url'])}'>GLB full</a>" if 'glb_full' in best_sub['files'] else ''}
       <a href="/assemblies/{assembly['slug']}.json">JSON</a>
       <a href="/assemblies/{assembly['slug']}.md">Markdown</a>
     </div>
