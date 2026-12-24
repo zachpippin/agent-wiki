@@ -1,0 +1,52 @@
+{
+  "id": "zach-pippin-home-twin-v1",
+  "part_id": "assembly/tesla-uwc-on-ufixed-uevst-05",
+  "version": "1.0.0",
+  "author": "Zach Pippin",
+  "author_note": "Home twin project, modeled with his Astra agent.",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Zach Pippin",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Traced from the manufacturer datasheet and dimension diagram. The viewer uses a decimated LOD. The full assembly GLB remains downloadable.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "origin": "Center of the post bottom face, same as the stand submission.",
+    "scope": "Charger mounted on the stand, including coiled cable and handle."
+  },
+  "files": {
+    "glb": "model.glb",
+    "glb_full": "model.full.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "preview_back": "preview-back.png",
+    "generator": "scripts/decimate_glb.py"
+  },
+  "bounding_box_mm": { "width": 439.3, "height": 1022.3, "depth": 283.7 },
+  "triangle_count_full": 260668,
+  "dimension_tolerance_mm": 10.0,
+  "provenance": [
+    {
+      "title": "Universal Wall Connector datasheet",
+      "url": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/What-to-Expect/uwc_datasheet.pdf",
+      "date": "2023-12-12",
+      "accessed": "2026-12-24",
+      "kind": "datasheet"
+    },
+    {
+      "title": "Ufixed pedestal dimension diagram",
+      "url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "dimension_diagram"
+    }
+  ],
+  "accuracy_notes": "Combined traced assembly. Stand height is 40.25 in from the installed-measurement fit. The 7.9 in base plate is not modeled. The charger face keeps the source wordmark texture. Unofficial assembly.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

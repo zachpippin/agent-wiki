@@ -1,0 +1,12 @@
+{
+  "name": "agent-wiki",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Open shelf of dimensioned 3D models of specific real products",
+  "scripts": {
+    "validate": "python3 scripts/validate.py",
+    "score": "python3 scripts/score.py",
+    "build": "python3 scripts/build_site.py",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  }
+}

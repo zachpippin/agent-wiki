@@ -1,0 +1,53 @@
+{
+  "id": "zach-pippin-home-twin-v1",
+  "part_id": "tesla/1734412-02-x",
+  "version": "1.0.0",
+  "author": "Zach Pippin",
+  "author_note": "Home twin project, modeled with his Astra agent.",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Zach Pippin",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Traced from the manufacturer datasheet and dimension diagram. The viewer uses a decimated LOD. The full traced GLB remains downloadable.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "origin": "Center of the mounting-back plane, at mid-height of the 13.6 in body. The back plane is at Z = 0 and the unit faces +Z.",
+    "scope": "Body, holster, docked handle, and coiled charging cable."
+  },
+  "files": {
+    "glb": "model.glb",
+    "glb_full": "model.full.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "preview_back": "preview-back.png",
+    "generator": "scripts/decimate_glb.py"
+  },
+  "materials": [
+    { "name": "face_glass", "finish": "gloss clear-coat face with a wordmark texture from the source study" },
+    { "name": "rear_housing", "finish": "dark housing" },
+    { "name": "charging_cable", "finish": "black cable" },
+    { "name": "charge_handle", "finish": "docked handle" }
+  ],
+  "body_bounding_box_mm": { "width": 154.9, "height": 345.4, "depth": 149.9 },
+  "bounding_box_mm": { "width": 439.3, "height": 627.0, "depth": 149.9 },
+  "triangle_count_full": 260192,
+  "dimension_tolerance_mm": 3.0,
+  "provenance": [
+    {
+      "title": "Universal Wall Connector datasheet",
+      "url": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/What-to-Expect/uwc_datasheet.pdf",
+      "date": "2023-12-12",
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Page 2 side and front views: 13.6 in H x 6.1 in W x 5.9 in D."
+    }
+  ],
+  "accuracy_notes": "Body alone measures 154.9 x 345.4 x 149.9 mm, matching the 2023-12-12 datasheet envelope of 13.6 x 6.1 x 5.9 in. The full mesh measures 439.3 x 627.0 x 149.9 mm because the coiled cable and handle extend past the body. The source study kept a TESLA face wordmark texture. That mark is the manufacturer's. This submission is unofficial. The web viewer loads the decimated LOD; the full file is the original traced GLB. Khronos glTF Validator reported 0 errors and 0 warnings on the source file.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

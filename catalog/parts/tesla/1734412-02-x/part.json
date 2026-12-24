@@ -1,0 +1,106 @@
+{
+  "id": "tesla/1734412-02-x",
+  "manufacturer": { "name": "Tesla", "slug": "tesla" },
+  "mpn": "1734412-02-X",
+  "mpn_slug": "1734412-02-x",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Universal Wall Connector",
+  "revision": "Family 1734412-02-X, 24 ft cable",
+  "aliases": [
+    "1734412-02-X",
+    "1734412-02-x",
+    "Universal Wall Connector",
+    "Tesla Universal Wall Connector"
+  ],
+  "related_mpns": [
+    {
+      "mpn": "1734412-03-X",
+      "note": "Same body, 13.1 ft (4 m) cable, listed on the 2023-12-12 datasheet.",
+      "status": "verified_family"
+    },
+    {
+      "mpn": "1734412-03-D",
+      "note": "Specific revision named on the Tesla tall pedestal installation sheet supplied with this project.",
+      "status": "verified"
+    },
+    {
+      "mpn": "1734412-XX-X",
+      "note": "Install manual family identifier. Tesla documentation states the style and pedigree characters do not change form, fit, or function.",
+      "status": "verified_family"
+    }
+  ],
+  "category": "ev-charger",
+  "summary": "Hardwired Level 2 AC charger with a curved white faceplate, charcoal rear housing, and a holstered NACS handle. This catalog entry covers the 24 ft cable family. The seed mesh models the body envelope and a representative cable stow.",
+  "unofficial": true,
+  "trademark_disclaimer": "Tesla, Wall Connector, and NACS are trademarks of Tesla, Inc. This record is unofficial and is not endorsed by Tesla. The procedural submission includes no Tesla logos, wordmarks, or product photographs. The home twin submission keeps a face wordmark texture from its source study and discloses that on the submission record.",
+  "spec_dimensions": {
+    "notes": "Body envelope from the Universal Wall Connector datasheet dated 2023-12-12. The install manual lists the same envelope as 345 mm x 155 mm x 150 mm.",
+    "envelope_mm": { "width": 154.94, "height": 345.44, "depth": 149.86 },
+    "items": [
+      { "name": "Height", "in": 13.6, "mm": 345.44, "status": "verified", "axis": "height" },
+      { "name": "Width", "in": 6.1, "mm": 154.94, "status": "verified", "axis": "width" },
+      { "name": "Depth", "in": 5.9, "mm": 149.86, "status": "verified", "axis": "depth" },
+      { "name": "Wire box bracket height", "in": 9.8, "mm": 248.92, "status": "verified", "axis": "other" },
+      { "name": "Wire box bracket width", "in": 4.7, "mm": 119.38, "status": "verified", "axis": "other" },
+      { "name": "Wire box bracket depth", "in": 3.5, "mm": 88.9, "status": "verified", "axis": "other" },
+      { "name": "Cable length, this family", "in": 288.0, "mm": 7315.2, "status": "verified", "axis": "other" }
+    ]
+  },
+  "variants": [
+    { "mpn": "1734412-02-X", "cable": "24 ft (7.3 m)", "status": "verified_family" },
+    { "mpn": "1734412-03-X", "cable": "13.1 ft (4 m)", "status": "verified_family" }
+  ],
+  "mounting_points": [
+    {
+      "name": "wall_mount_plane",
+      "notes": "Rear face of the housing mounts to the wall or wire box. Exact hole coordinates are not published on the datasheet and are omitted."
+    }
+  ],
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "Tesla Universal Wall Connector datasheet, 2023-12-12",
+      "Tesla Energy Library datasheet URL",
+      "Tesla Universal Wall Connector install manual",
+      "Tesla charging product guides, which state that NACS CAD was removed from tesla.com on 2024-09-30 and moved into SAE J3400",
+      "TraceParts",
+      "3D ContentCentral",
+      "CADENAS PARTcommunity",
+      "BIMobject",
+      "GrabCAD"
+    ],
+    "notes": "No official Tesla CAD, STEP, IGES, GLB, or USDZ file for the Universal Wall Connector housing was found. Tesla published NACS connector CAD separately and later pointed those files to SAE J3400. Community models on GrabCAD and similar sites are not manufacturer verified and are not redistributed here.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Universal Wall Connector datasheet",
+      "url": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/What-to-Expect/uwc_datasheet.pdf",
+      "date": "2023-12-12",
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Project copy is dated 2023-12-12 and lists 13.6 in x 6.1 in x 5.9 in, part families 1734412-02-X and 1734412-03-X. The public Energy Library URL currently serves a 2023-09-28 revision with the same mechanical envelope."
+    },
+    {
+      "title": "Universal Wall Connector Manual",
+      "url": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/uwc_install.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "install_manual",
+      "notes": "Applies to part number 1734412-XX-X. Lists Height 13.6 in (345 mm), Width 6.1 in (155 mm), Depth 5.9 in (150 mm)."
+    },
+    {
+      "title": "Installing Tall Pedestal, Tesla Universal Wall Connector",
+      "url": "https://github.com/zachpippin/agent-wiki",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "install_sheet",
+      "notes": "Project reference sheet names Universal Wall Connector Gen 3 1734412-03-D. The sheet itself is not redistributed."
+    }
+  ],
+  "accuracy_notes": "The body envelope is fitted to the datasheet. Face curvature, rear slope, handle, and cable stow are interpreted from the datasheet drawings. The cable is a short representative stow, not the full 24 ft length. A later revision may replace this mesh with a traced model.",
+  "submissions": ["zach-pippin-home-twin-v1", "agent-wiki-procedural-v1"]
+}

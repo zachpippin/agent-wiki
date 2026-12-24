@@ -1,0 +1,463 @@
+{
+  "formula": "docs/SCORING.md",
+  "parts": {
+    "tesla/1734412-02-x": {
+      "best": "agent-wiki-procedural-v1",
+      "submissions": [
+        {
+          "id": "agent-wiki-procedural-v1",
+          "part_id": "tesla/1734412-02-x",
+          "source_tier": "community",
+          "automated_score": 97.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.75,
+          "components": {
+            "dimension_accuracy": 100.0,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 268.99073272943497,
+                "y": 394.4731205701828,
+                "z": 149.85999464988708,
+                "sorted": [
+                  149.85999464988708,
+                  268.99073272943497,
+                  394.4731205701828
+                ]
+              },
+              "body_relative_error": 0.0,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 3.5568318026567173e-06
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 0.3944731205701828
+            },
+            "validity": {
+              "triangles": 34148,
+              "vertices": 18542,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 34148,
+              "glb_bytes": 769272
+            },
+            "provenance": {
+              "sources": 2
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 769272,
+              "sha256": "528596fd56d501fc70ac0dd1ef28fa6abab04435836825d48238e4f768009f02"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 1707484,
+              "sha256": "efafc3532bff528811b9737b01e75980618c2e84dbf44599dcad06f18e6df22c"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 1383556,
+              "sha256": "972f7a4d6907c719447d6303b917911e97a2d0f79afd655fcabfedbe136ad62c"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1579254,
+              "sha256": "e0c7401a41975e516d7ef8bdfcb84892b32bbd1be451c7cead4d5862209c563a"
+            },
+            "generator": "scripts/generate_wall_connector.py"
+          }
+        },
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "tesla/1734412-02-x",
+          "source_tier": "community",
+          "automated_score": 96.89,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.66,
+          "components": {
+            "dimension_accuracy": 99.67,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 439.4249895396225,
+                "y": 627.2420841707565,
+                "z": 149.8723363406955,
+                "sorted": [
+                  149.8723363406955,
+                  439.4249895396225,
+                  627.2420841707565
+                ]
+              },
+              "body_relative_error": 0.0002136248626865691,
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 0.000285055454501309
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 0.6272420841707564
+            },
+            "validity": {
+              "triangles": 41737,
+              "vertices": 24738,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 41737,
+              "glb_bytes": 1902948
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 1902948,
+              "sha256": "ab979bd11f3a739f98260bf53e0c118d5ec5de1bd0cdfeeef477ac4f70d9a795"
+            },
+            "glb_full": {
+              "path": "model.full.glb",
+              "exists": true,
+              "bytes": 6696288,
+              "sha256": "da283e76878cf5c88e5f89809fbeee57c40d349b4abf034567b3f0ee3f9c5653"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 2086934,
+              "sha256": "956fa2b22d6b5aaf49149c31bf2a0b0273040544469de188fc0c89271fbda8a7"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 1769354,
+              "sha256": "38fb2e6e46e6d04bc94dfafe7828be04b42cbd8bd4d8654ec3046f9ae436cc32"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 152332,
+              "sha256": "d47b6dee83abc9ffd36d4e94ec757b2cf9778215d7b4acf456698115dcddc28a"
+            },
+            "preview_back": {
+              "path": "preview-back.png",
+              "exists": true,
+              "bytes": 165837,
+              "sha256": "46374717660b84848d8b5f9c3433b96005ab3c22b15cba8c4a5edab68fefc2d7"
+            },
+            "generator": "scripts/decimate_glb.py"
+          }
+        }
+      ]
+    },
+    "ufixed/uevst-05": {
+      "best": "agent-wiki-procedural-v1",
+      "submissions": [
+        {
+          "id": "agent-wiki-procedural-v1",
+          "part_id": "ufixed/uevst-05",
+          "source_tier": "community",
+          "automated_score": 94.0,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 70.5,
+          "components": {
+            "dimension_accuracy": 99.99,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 80.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 279.3999910354614,
+                "y": 1202.690047910437,
+                "z": 327.40599662065506,
+                "sorted": [
+                  279.3999910354614,
+                  327.40599662065506,
+                  1202.690047910437
+                ]
+              },
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 4.099780100985242e-06
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.202690047910437
+            },
+            "validity": {
+              "triangles": 60,
+              "vertices": 120,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 60,
+              "glb_bytes": 5500
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 5500,
+              "sha256": "8f3ffba41252c9ae4549e1e6ae45885514550aed1d8348010f67106c13214b21"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 3084,
+              "sha256": "8d9ec3ea1406dfc5e7424d091175c7363956440572493d508f0c9b92c9d9d90f"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 5285,
+              "sha256": "08bd18b553a355a2236f6d662fd3bff7cf8c2a21783c1d46e05354219b55ed39"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 1554557,
+              "sha256": "1150c442bdc618f051dbb514f5b8ee81cb838f61ad3d536e16f3550ea8d7327f"
+            },
+            "generator": "scripts/generate_pedestal.py"
+          }
+        },
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "ufixed/uevst-05",
+          "source_tier": "community",
+          "automated_score": 93.98,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 70.49,
+          "components": {
+            "dimension_accuracy": 99.95,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 80.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 279.4,
+                "y": 1022.3499999999999,
+                "z": 283.71800193786623,
+                "sorted": [
+                  279.4,
+                  283.71800193786623,
+                  1022.3499999999999
+                ]
+              },
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 3.7454485431520736e-05
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.0223499999999999
+            },
+            "validity": {
+              "triangles": 476,
+              "vertices": 808,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 476,
+              "glb_bytes": 48176
+            },
+            "provenance": {
+              "sources": 1
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 48176,
+              "sha256": "b4d956fc35c5898a52a690834f25af9af7382ab768e8c7c4cad90ebc1bc70bc2"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 23884,
+              "sha256": "9abf9a1df571451635bac1a9fe76edb44e26bf7e574d6726da877eca3e44d53c"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 35121,
+              "sha256": "e9ab0f04536a00846e854cc9398056861715e4f98bbbbb7ec97d36ce96164419"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 13962,
+              "sha256": "55a2752f4ecdf159ef0c0518dfca15f70a60582861220c4f8342474d34b1c388"
+            },
+            "preview_back": {
+              "path": "preview-back.png",
+              "exists": true,
+              "bytes": 12549,
+              "sha256": "630f55725482b67f810c4bbf906ed94aab87a30448b768ccb834db36083e7f65"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "assemblies": {
+    "assembly/tesla-uwc-on-ufixed-uevst-05": {
+      "best": "zach-pippin-home-twin-v1",
+      "submissions": [
+        {
+          "id": "zach-pippin-home-twin-v1",
+          "part_id": "assembly/tesla-uwc-on-ufixed-uevst-05",
+          "source_tier": "community",
+          "automated_score": 96.94,
+          "vote_count": 0,
+          "vote_score": 0.0,
+          "rank_score": 72.71,
+          "components": {
+            "dimension_accuracy": 99.83,
+            "scale_unit_sanity": 100.0,
+            "mesh_validity": 80.0,
+            "budget": 100.0,
+            "provenance": 100.0,
+            "metadata": 100.0
+          },
+          "details": {
+            "dimensions": {
+              "measured_extents_mm": {
+                "x": 439.4249895396225,
+                "y": 1022.3499876447022,
+                "z": 283.71799850907917,
+                "sorted": [
+                  283.71799850907917,
+                  439.4249895396225,
+                  1022.3499876447022
+                ]
+              },
+              "ground_truth": "declared_submission_box",
+              "mean_relative_error": 0.00013228635505343258
+            },
+            "units": {
+              "units_guess": "m",
+              "longest_edge": 1.0223499876447022
+            },
+            "validity": {
+              "triangles": 42213,
+              "vertices": 25546,
+              "watertight": false,
+              "winding_consistent": true,
+              "volume": null
+            },
+            "budget": {
+              "triangles": 42213,
+              "glb_bytes": 1944508
+            },
+            "provenance": {
+              "sources": 2
+            },
+            "metadata": {
+              "fields_present": 7,
+              "mesh_axes": true
+            }
+          },
+          "files": {
+            "glb": {
+              "path": "model.glb",
+              "exists": true,
+              "bytes": 1944508,
+              "sha256": "c6e1dee5deb04577693996871e3d6f699fa3edc3f5cf5303cc5bb523e3f9c354"
+            },
+            "glb_full": {
+              "path": "model.full.glb",
+              "exists": true,
+              "bytes": 6744252,
+              "sha256": "997093e5abc7f05360ba7cd702643f968f30c1e0c2348dbcf72fdff28bf1755a"
+            },
+            "stl": {
+              "path": "model.stl",
+              "exists": true,
+              "bytes": 2110734,
+              "sha256": "708e73f513c43a7fad9a10a696aa652a4ed66af9198e909829de26e75657083e"
+            },
+            "usdz": {
+              "path": "model.usdz",
+              "exists": true,
+              "bytes": 1796829,
+              "sha256": "ae3b89d6bb4228352d9c68ac0da30bcad26f1fab8b907560ba39ba807989184a"
+            },
+            "preview": {
+              "path": "preview.png",
+              "exists": true,
+              "bytes": 85776,
+              "sha256": "60cd27586e9d4601d8042839fbe0cc2fee4ed32b62ed59a7b5626851687b7f23"
+            },
+            "preview_back": {
+              "path": "preview-back.png",
+              "exists": true,
+              "bytes": 47367,
+              "sha256": "32d68c9804c0ee37552f52786acc3f068f47cb49cf58147ab35f0c0dad773040"
+            },
+            "generator": "scripts/decimate_glb.py"
+          }
+        }
+      ]
+    }
+  }
+}
