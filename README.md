@@ -9,7 +9,8 @@ The site name lives in `config/site.json`.
 - `catalog/parts/<manufacturer>/<mpn>/` holds the part record and one folder per submission.
 - `catalog/assemblies/<slug>/` holds manufacturer-defined kits or bundles. Personal installs are not catalog records.
 - `schema/` holds the JSON schemas.
-- `scripts/validate.py` checks manifests and mesh scale.
+- `scripts/validate.py` checks manifests, mesh scale, and the published quality bar.
+- Draft parts stay in `catalog/` and are omitted from the public site until they graduate.
 - `scripts/score.py` publishes the open score.
 - `scripts/fetch_votes.py` reads +1 reactions from each submission vote issue.
 - `scripts/open_vote_issues.py` opens a vote issue after a submission is merged.

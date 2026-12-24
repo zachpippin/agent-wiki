@@ -1,5 +1,6 @@
 {
   "id": "raspberry-pi/raspberry-pi-compute-module-5",
+  "status": "draft",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"

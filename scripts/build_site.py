@@ -8,7 +8,7 @@ import json
 import shutil
 from pathlib import Path
 
-from awlib import ROOT, SITE, file_record, iter_assemblies, iter_parts, load_json, load_submission, part_url, submission_dir
+from awlib import ROOT, SITE, file_record, iter_assemblies, iter_published_parts, load_json, load_submission, part_url, submission_dir
 from score import main as score_main
 
 DIST = ROOT / "dist"
@@ -483,7 +483,7 @@ def main():
                 write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>", f"/docs/{doc.stem.lower()}"))
                 copy_file(doc, DIST / "docs" / f"{doc.stem.lower()}.md")
 
-    parts = list(iter_parts())
+    parts = list(iter_published_parts())
     assemblies = list(iter_assemblies())
     scores = load_json(SCORES)
 

@@ -1,5 +1,6 @@
 {
   "id": "tesla/1841000-x1-y",
+  "status": "draft",
   "manufacturer": {
     "name": "Tesla",
     "slug": "tesla"

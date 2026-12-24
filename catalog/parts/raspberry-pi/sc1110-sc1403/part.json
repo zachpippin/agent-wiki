@@ -1,5 +1,6 @@
 {
   "id": "raspberry-pi/sc1110-sc1403",
+  "status": "draft",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"

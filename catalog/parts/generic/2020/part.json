@@ -1,5 +1,6 @@
 {
   "id": "generic/2020",
+  "status": "draft",
   "manufacturer": {
     "name": "Generic (2020)",
     "slug": "generic"

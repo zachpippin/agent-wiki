@@ -1,5 +1,6 @@
 {
   "id": "reolink/video-doorbell-2nd-gen",
+  "status": "draft",
   "manufacturer": {
     "name": "Reolink",
     "slug": "reolink"

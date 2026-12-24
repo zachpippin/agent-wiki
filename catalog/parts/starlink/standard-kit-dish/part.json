@@ -1,5 +1,6 @@
 {
   "id": "starlink/standard-kit-dish",
+  "status": "draft",
   "manufacturer": {
     "name": "Starlink",
     "slug": "starlink"

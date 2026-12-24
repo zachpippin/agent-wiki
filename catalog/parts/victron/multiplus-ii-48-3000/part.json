@@ -1,5 +1,6 @@
 {
   "id": "victron/multiplus-ii-48-3000",
+  "status": "draft",
   "manufacturer": {
     "name": "Victron Energy",
     "slug": "victron"

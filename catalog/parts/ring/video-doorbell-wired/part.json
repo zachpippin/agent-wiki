@@ -1,5 +1,6 @@
 {
   "id": "ring/video-doorbell-wired",
+  "status": "draft",
   "manufacturer": {
     "name": "Ring",
     "slug": "ring"

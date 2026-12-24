@@ -1,5 +1,6 @@
 {
   "id": "tesla/1807000-xx-y",
+  "status": "published",
   "manufacturer": {
     "name": "Tesla",
     "slug": "tesla"

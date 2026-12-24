@@ -1,5 +1,6 @@
 {
   "id": "ge/powermark-gold-load-center",
+  "status": "draft",
   "manufacturer": {
     "name": "GE (ABB)",
     "slug": "ge"

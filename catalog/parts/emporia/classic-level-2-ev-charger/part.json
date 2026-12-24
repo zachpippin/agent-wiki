@@ -1,5 +1,6 @@
 {
   "id": "emporia/classic-level-2-ev-charger",
+  "status": "draft",
   "manufacturer": {
     "name": "Emporia",
     "slug": "emporia"

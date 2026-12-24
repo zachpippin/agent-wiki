@@ -1,5 +1,6 @@
 {
   "id": "ubiquiti/udm-pro",
+  "status": "draft",
   "manufacturer": {
     "name": "Ubiquiti",
     "slug": "ubiquiti"

@@ -1,5 +1,6 @@
 {
   "id": "amazon/echo-dot-5th-gen",
+  "status": "draft",
   "manufacturer": {
     "name": "Amazon",
     "slug": "amazon"
