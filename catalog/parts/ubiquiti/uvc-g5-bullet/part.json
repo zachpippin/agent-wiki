@@ -1,5 +1,6 @@
 {
   "id": "ubiquiti/uvc-g5-bullet",
+  "status": "draft",
   "manufacturer": {
     "name": "Ubiquiti",
     "slug": "ubiquiti"

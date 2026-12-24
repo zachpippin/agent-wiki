@@ -10,7 +10,7 @@ from pathlib import Path
 import jsonschema
 import trimesh
 
-from awlib import ROOT, iter_assemblies, iter_parts, load_json, load_submission, submission_dir
+from awlib import ROOT, is_published, iter_assemblies, iter_parts, load_json, load_submission, submission_dir
 from score import bbox_mm, load_mesh
 
 PART_SCHEMA = load_json(ROOT / "schema" / "part.schema.json")
@@ -42,6 +42,47 @@ def check_declared_box(label, declared, mesh, tolerance, errors):
             f"{label}: declared axis {target:.2f} mm not found in mesh extents "
             f"{[round(v, 2) for v in measured['sorted']]} within {tolerance} mm",
         )
+
+
+def material_colors(mesh_or_scene):
+    colors = set()
+    geoms = []
+    if isinstance(mesh_or_scene, trimesh.Scene):
+        geoms = list(mesh_or_scene.geometry.values())
+    else:
+        geoms = [mesh_or_scene]
+    for geom in geoms:
+        visual = getattr(geom, "visual", None)
+        material = getattr(visual, "material", None) if visual is not None else None
+        if material is None:
+            continue
+        color = getattr(material, "baseColorFactor", None)
+        if color is None:
+            color = getattr(material, "main_color", None)
+        if color is None:
+            continue
+        colors.add(tuple(int(round(float(channel))) for channel in list(color)[:3]))
+    return colors
+
+
+def submission_clears_quality_bar(glb_path: Path) -> tuple[bool, str]:
+    loaded = trimesh.load(glb_path, force="scene")
+    if isinstance(loaded, trimesh.Scene):
+        geoms = list(loaded.geometry.values())
+        faces = sum(len(geom.faces) for geom in geoms)
+        colors = material_colors(loaded)
+        objects = len(geoms)
+    else:
+        faces = len(loaded.faces)
+        colors = material_colors(loaded)
+        objects = 1
+    if faces < 400:
+        return False, f"{faces} faces is below the 400 face floor"
+    if len(colors) < 2 and objects < 3:
+        return False, "needs at least 2 material colors or 3 mesh objects"
+    if faces <= 24 and objects == 1:
+        return False, "plain box meshes cannot be published"
+    return True, "clears the published quality bar"
 
 
 def check_body_envelope(part, submission, mesh, errors):
@@ -95,6 +136,10 @@ def main():
         expected_id = f"{part['manufacturer']['slug']}/{part['mpn_slug']}"
         if part.get("id") != expected_id:
             fail(errors, f"{part_dir}: id {part.get('id')} does not match path {expected_id}")
+        if part.get("status") not in {"draft", "published"}:
+            fail(errors, f"{part.get('id')}: status must be draft or published")
+        cleared = False
+        quality_notes = []
         for submission_id in part.get("submissions") or []:
             submission = load_submission(part_dir, submission_id)
             try:
@@ -131,6 +176,15 @@ def main():
                     f"{part['id']}/{submission_id}: longest edge {longest:.4f} is not a meter-scale model",
                 )
             check_body_envelope(part, submission, mesh, errors)
+            ok, note = submission_clears_quality_bar(glb)
+            quality_notes.append(f"{submission_id}: {note}")
+            if ok:
+                cleared = True
+        if is_published(part) and not cleared:
+            fail(
+                errors,
+                f"{part['id']}: published part does not clear the quality bar ({'; '.join(quality_notes)})",
+            )
     for assembly_dir, assembly in iter_assemblies():
         try:
             jsonschema.validate(assembly, ASSEMBLY_SCHEMA)

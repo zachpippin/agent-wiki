@@ -1,5 +1,6 @@
 {
   "id": "ubiquiti/u6plus",
+  "status": "draft",
   "manufacturer": {
     "name": "Ubiquiti",
     "slug": "ubiquiti"

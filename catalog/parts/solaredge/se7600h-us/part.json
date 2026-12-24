@@ -1,5 +1,6 @@
 {
   "id": "solaredge/se7600h-us",
+  "status": "draft",
   "manufacturer": {
     "name": "SolarEdge",
     "slug": "solaredge"

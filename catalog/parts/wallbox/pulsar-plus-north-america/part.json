@@ -1,5 +1,6 @@
 {
   "id": "wallbox/pulsar-plus-north-america",
+  "status": "draft",
   "manufacturer": {
     "name": "Wallbox",
     "slug": "wallbox"

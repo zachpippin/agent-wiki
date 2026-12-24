@@ -1,5 +1,6 @@
 {
   "id": "enphase/iqbattery-5p-1p-na",
+  "status": "draft",
   "manufacturer": {
     "name": "Enphase",
     "slug": "enphase"

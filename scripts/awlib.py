@@ -26,6 +26,14 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def part_status(part: dict) -> str:
+    return part.get("status") or "draft"
+
+
+def is_published(part: dict) -> bool:
+    return part_status(part) == "published"
+
+
 def iter_parts():
     if not CATALOG.exists():
         return
@@ -36,6 +44,12 @@ def iter_parts():
             part_file = part_dir / "part.json"
             if part_file.exists():
                 yield part_dir, load_json(part_file)
+
+
+def iter_published_parts():
+    for part_dir, part in iter_parts():
+        if is_published(part):
+            yield part_dir, part
 
 
 def iter_assemblies():

@@ -339,6 +339,7 @@ def main():
         confidence = "low confidence" if low else dim_status
         part = {
             "id": part_id,
+            "status": "draft",
             "manufacturer": {"name": row["manufacturer"], "slug": mfr_slug},
             "mpn": mpn,
             "mpn_slug": mpn_slug,

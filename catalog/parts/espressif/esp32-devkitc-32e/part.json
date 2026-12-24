@@ -1,5 +1,6 @@
 {
   "id": "espressif/esp32-devkitc-32e",
+  "status": "draft",
   "manufacturer": {
     "name": "Espressif",
     "slug": "espressif"

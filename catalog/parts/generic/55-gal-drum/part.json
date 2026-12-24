@@ -1,5 +1,6 @@
 {
   "id": "generic/55-gal-drum",
+  "status": "draft",
   "manufacturer": {
     "name": "Generic (drum standard)",
     "slug": "generic"

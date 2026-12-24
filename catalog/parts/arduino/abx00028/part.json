@@ -1,5 +1,6 @@
 {
   "id": "arduino/abx00028",
+  "status": "draft",
   "manufacturer": {
     "name": "Arduino",
     "slug": "arduino"

@@ -1,5 +1,6 @@
 {
   "id": "beagleboard/beaglebone-black",
+  "status": "draft",
   "manufacturer": {
     "name": "BeagleBoard.org",
     "slug": "beagleboard"

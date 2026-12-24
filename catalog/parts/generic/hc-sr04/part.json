@@ -1,5 +1,6 @@
 {
   "id": "generic/hc-sr04",
+  "status": "draft",
   "manufacturer": {
     "name": "Generic (HC-SR04)",
     "slug": "generic"

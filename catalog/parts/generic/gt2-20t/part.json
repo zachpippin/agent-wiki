@@ -1,5 +1,6 @@
 {
   "id": "generic/gt2-20t",
+  "status": "draft",
   "manufacturer": {
     "name": "Generic (GT2)",
     "slug": "generic"

@@ -1,5 +1,6 @@
 {
   "id": "iso/iso-4762-m3",
+  "status": "draft",
   "manufacturer": {
     "name": "ISO (standard)",
     "slug": "iso"

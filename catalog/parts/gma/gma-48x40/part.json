@@ -1,5 +1,6 @@
 {
   "id": "gma/gma-48x40",
+  "status": "draft",
   "manufacturer": {
     "name": "GMA (standard)",
     "slug": "gma"

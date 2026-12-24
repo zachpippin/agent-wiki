@@ -1,5 +1,6 @@
 {
   "id": "nvidia/945-13766-0000-000",
+  "status": "draft",
   "manufacturer": {
     "name": "NVIDIA",
     "slug": "nvidia"

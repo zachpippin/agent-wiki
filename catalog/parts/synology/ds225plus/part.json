@@ -1,5 +1,6 @@
 {
   "id": "synology/ds225plus",
+  "status": "draft",
   "manufacturer": {
     "name": "Synology",
     "slug": "synology"

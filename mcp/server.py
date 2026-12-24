@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from awlib import iter_assemblies, iter_parts, load_json  # noqa: E402
+from awlib import iter_assemblies, iter_published_parts, load_json  # noqa: E402
 
 SCORES = ROOT / "catalog" / "scores.json"
 
@@ -23,7 +23,7 @@ SCORES = ROOT / "catalog" / "scores.json"
 def catalog():
     scores = load_json(SCORES) if SCORES.exists() else {"parts": {}, "assemblies": {}}
     parts = []
-    for _, part in iter_parts():
+    for _, part in iter_published_parts():
         rec = dict(part)
         rec["best_submission"] = (scores.get("parts") or {}).get(part["id"], {}).get("best")
         rec["scoreboard"] = (scores.get("parts") or {}).get(part["id"])

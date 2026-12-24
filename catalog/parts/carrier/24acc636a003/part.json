@@ -1,5 +1,6 @@
 {
   "id": "carrier/24acc636a003",
+  "status": "draft",
   "manufacturer": {
     "name": "Carrier",
     "slug": "carrier"
