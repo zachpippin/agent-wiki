@@ -1,0 +1,13 @@
+{
+  "parts": [
+    {
+      "id": "skf/608-2z",
+      "manufacturer": "SKF",
+      "part_number": "608-2Z",
+      "model_name": "608-2Z deep groove ball bearing",
+      "points": 40,
+      "reason": "Beat the current best with a higher-detail scan.",
+      "current_best": "agent-wiki-procedural-v1"
+    }
+  ]
+}
