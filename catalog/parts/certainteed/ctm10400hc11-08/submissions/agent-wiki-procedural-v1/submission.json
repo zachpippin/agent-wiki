@@ -9,25 +9,25 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: panel.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch3.py"
   },
   "bounding_box_mm": {
     "width": 1133.0,
     "height": 1721.0,
-    "depth": 30.0
+    "depth": 34.3
   },
   "dimension_tolerance_mm": 8.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm."
     }
   ],
-  "accuracy_notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm. Measured mesh box is 1133.0 x 1721.0 x 30.0 mm. Confidence: verified.",
+  "accuracy_notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm. Measured mesh box is 1133.0 x 1721.0 x 34.3 mm. Confidence: verified.",
   "vote_issue": 32,
   "optimize_hook": "scripts/optimize.py"
 }

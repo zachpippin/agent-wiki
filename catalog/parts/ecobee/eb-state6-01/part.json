@@ -1,6 +1,6 @@
 {
   "id": "ecobee/eb-state6-01",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "ecobee",
     "slug": "ecobee"
@@ -17,7 +17,7 @@
     "Smart Thermostat Premium"
   ],
   "category": "thermostat",
-  "summary": "Smart Thermostat Premium from ecobee. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "ecobee Smart Thermostat Premium, 103.89 x 103.89 x 25.9 mm, with a zinc rim, glass face, occupancy sensor, and speaker grille. The trim plate is omitted. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "ecobee and Smart Thermostat Premium are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

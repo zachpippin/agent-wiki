@@ -1,6 +1,6 @@
 {
   "id": "tesla/1841000-x1-y",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Tesla",
     "slug": "tesla"
@@ -17,7 +17,7 @@
     "Backup Gateway 3"
   ],
   "category": "energy-gateway",
-  "summary": "Backup Gateway 3 from Tesla. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Tesla Backup Gateway 3 outdoor cabinet, 411 x 660 x 149 mm, with a hinged door, latch, status LED, and bottom conduit entries. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Tesla and Backup Gateway 3 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
