@@ -1,0 +1,134 @@
+{
+  "id": "tesla/1807000-xx-y",
+  "manufacturer": {
+    "name": "Tesla",
+    "slug": "tesla"
+  },
+  "mpn": "1807000-xx-y",
+  "mpn_slug": "1807000-xx-y",
+  "mpn_status": "verified_family",
+  "part_family": {
+    "pattern": "1807000-xx-y",
+    "status": "verified_family",
+    "style_wildcard": "xx",
+    "pedigree_wildcard": "y",
+    "notes": "Tesla publishes the Powerwall 3 Expansion identity as the pattern 1807000-xx-y.",
+    "source_url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/Gateway/3/en-us/GUID-C06DFDA3-BC93-4688-A1B0-76955B93EDF9.html"
+  },
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Powerwall 3 Expansion",
+  "revision": "Family 1807000-xx-y",
+  "aliases": [
+    "1807000-xx-y",
+    "1807000-XX-Y",
+    "Powerwall 3 Expansion",
+    "Powerwall 3 DC Expansion"
+  ],
+  "related_mpns": [
+    {
+      "mpn": "1807000-10-B",
+      "note": "Known Expansion variant supplied with the seed. Not confirmed on a public Tesla page in this pass.",
+      "status": "unverified"
+    },
+    {
+      "mpn": "1807000-20-B",
+      "note": "Seen on distributor listings as a US Expansion module. Not confirmed on a Tesla primary page in this pass.",
+      "status": "unverified"
+    }
+  ],
+  "category": "battery",
+  "summary": "DC expansion battery for Powerwall 3, with a glass front and side port covers. Catalog meshes omit the Tesla emblem.",
+  "unofficial": true,
+  "trademark_disclaimer": "Tesla and Powerwall are trademarks of Tesla, Inc. This record is unofficial and is not endorsed by Tesla. Catalog meshes do not include the Tesla emblem.",
+  "mesh_convention": {
+    "units": "m",
+    "up_axis": "Y",
+    "notes": "The home twin Expansion faces -Z with the back at Z = 0. The procedural submission uses the same origin convention."
+  },
+  "spec_dimensions": {
+    "notes": "Energy Library and later datasheets list the Expansion at 1105 x 609 x 168 mm.",
+    "envelope_mm": {
+      "width": 609.6,
+      "height": 1104.9,
+      "depth": 167.6
+    },
+    "items": [
+      {
+        "name": "Height",
+        "in": 43.5,
+        "mm": 1105,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Width",
+        "in": 24.0,
+        "mm": 609,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Depth",
+        "in": 6.6,
+        "mm": 168,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "mpn": "1807000-xx-y",
+      "status": "verified_family"
+    },
+    {
+      "mpn": "1807000-10-B",
+      "status": "unverified"
+    }
+  ],
+  "mounting_points": [
+    {
+      "name": "back_mount_plane",
+      "notes": "Back face is the mounting plane. Hole coordinates are omitted."
+    }
+  ],
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "Tesla Powerwall 3 datasheet",
+      "Tesla Energy Library Powerwall 3 specifications",
+      "TraceParts",
+      "3D ContentCentral",
+      "CADENAS PARTcommunity",
+      "BIMobject",
+      "GrabCAD"
+    ],
+    "notes": "No official Tesla CAD, STEP, GLB, or USDZ file for this enclosure was found in this pass.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Powerwall 3 Expansion Specifications",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/Gateway/3/en-us/GUID-C06DFDA3-BC93-4688-A1B0-76955B93EDF9.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Model Number 1807000-xx-y."
+    },
+    {
+      "title": "Powerwall 3 Datasheet, Energy Library",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-us/Powerwall-3-Datasheet.pdf",
+      "date": "2025",
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Expansion dimensions 1105 x 609 x 168 mm."
+    }
+  ],
+  "accuracy_notes": "Side port covers are simple blocks. The expansion harness is omitted. Logos are omitted.",
+  "submissions": [
+    "zach-pippin-home-twin-v1",
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "tesla/1707000-xx-y",
+  "manufacturer": {
+    "name": "Tesla",
+    "slug": "tesla"
+  },
+  "mpn": "1707000-xx-y",
+  "mpn_slug": "1707000-xx-y",
+  "mpn_status": "verified_family",
+  "part_family": {
+    "pattern": "1707000-xx-y",
+    "status": "verified_family",
+    "style_wildcard": "xx",
+    "pedigree_wildcard": "y",
+    "notes": "Tesla publishes the Powerwall 3 identity as the pattern 1707000-xx-y. Style and pedigree characters do not change form, fit, or function.",
+    "source_url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/BackupGateway/2/en-au/GUID-168E141F-1B5E-4582-8115-32C1E63E344A.html"
+  },
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Powerwall 3",
+  "revision": "Family 1707000-xx-y",
+  "aliases": [
+    "1707000-xx-y",
+    "1707000-XX-Y",
+    "Powerwall 3",
+    "Tesla Powerwall 3"
+  ],
+  "related_mpns": [
+    {
+      "mpn": "1707000-xx-y",
+      "note": "Published Powerwall 3 part-number pattern.",
+      "status": "verified_family"
+    }
+  ],
+  "category": "battery",
+  "summary": "Wall or floor mounted home battery with a glass front cover, side expansion-port covers, and a side switch. Catalog meshes omit the Tesla emblem.",
+  "unofficial": true,
+  "trademark_disclaimer": "Tesla and Powerwall are trademarks of Tesla, Inc. This record is unofficial and is not endorsed by Tesla. Catalog meshes do not include the Tesla emblem.",
+  "mesh_convention": {
+    "units": "m",
+    "up_axis": "Y",
+    "notes": "Facing is recorded per submission. The home twin Powerwall faces -Z with the back at Z = 0. The procedural submission uses the same origin convention."
+  },
+  "spec_dimensions": {
+    "notes": "Energy Library lists 1105 x 609 x 193 mm with the glass front cover. The 2024 US datasheet lists the enclosure as 1099 x 609 x 193 mm.",
+    "envelope_mm": {
+      "width": 609.6,
+      "height": 1104.9,
+      "depth": 193.0
+    },
+    "items": [
+      {
+        "name": "Height with glass cover",
+        "in": 43.5,
+        "mm": 1105,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Width",
+        "in": 24.0,
+        "mm": 609,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Depth",
+        "in": 7.6,
+        "mm": 193,
+        "status": "verified",
+        "axis": "depth"
+      },
+      {
+        "name": "2024 US datasheet height",
+        "in": 43.25,
+        "mm": 1099,
+        "status": "verified",
+        "axis": "height"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "mpn": "1707000-xx-y",
+      "status": "verified_family"
+    }
+  ],
+  "mounting_points": [
+    {
+      "name": "back_mount_plane",
+      "notes": "Back face mounts to the wall bracket. Hole coordinates are omitted."
+    }
+  ],
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "Tesla Powerwall 3 datasheet",
+      "Tesla Energy Library Powerwall 3 specifications",
+      "TraceParts",
+      "3D ContentCentral",
+      "CADENAS PARTcommunity",
+      "BIMobject",
+      "GrabCAD"
+    ],
+    "notes": "No official Tesla CAD, STEP, GLB, or USDZ file for this enclosure was found in this pass.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Powerwall 3 Specifications",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/BackupGateway/2/en-au/GUID-168E141F-1B5E-4582-8115-32C1E63E344A.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Part Number 1707000-xx-y. Dimensions 1105 x 609 x 193 mm including the glass front cover."
+    },
+    {
+      "title": "Powerwall 3 Datasheet, North America",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/powerwall-3-datasheet-na-en.pdf",
+      "date": "2024",
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "2024 US datasheet lists 1099 x 609 x 193 mm."
+    },
+    {
+      "title": "Powerwall 3 Datasheet, Energy Library",
+      "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-us/Powerwall-3-Datasheet.pdf",
+      "date": "2025",
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Lists 1105 x 609 x 193 mm including the glass front cover."
+    }
+  ],
+  "accuracy_notes": "The modeled height of 1104.9 mm matches the Energy Library 1105 mm figure with the glass cover. The 2024 US datasheet lists the enclosure at 1099 mm. Side port covers and the switch are simple blocks. Conduit is omitted. Logos are omitted.",
+  "submissions": [
+    "zach-pippin-home-twin-v1",
+    "agent-wiki-procedural-v1"
+  ]
+}

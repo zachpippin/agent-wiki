@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-wiki.local/schema/submission.schema.json",
+  "title": "Agent Wiki model submission",
+  "type": "object",
+  "required": [
+    "id",
+    "part_id",
+    "version",
+    "author",
+    "license",
+    "source_tier",
+    "method",
+    "mesh",
+    "files",
+    "provenance",
+    "accuracy_notes"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9._-]+$" },
+    "part_id": { "type": "string" },
+    "version": { "type": "string" },
+    "author": { "type": "string" },
+    "license": {
+      "type": "object",
+      "required": ["spdx", "attribution"],
+      "properties": {
+        "spdx": { "type": "string" },
+        "attribution": { "type": "string" },
+        "url": { "type": "string" }
+      }
+    },
+    "source_tier": { "enum": ["manufacturer_verified", "community"] },
+    "method": { "type": "string" },
+    "mesh": {
+      "type": "object",
+      "required": ["units", "up_axis", "origin", "forward_axis"],
+      "properties": {
+        "units": { "enum": ["m", "mm", "in"] },
+        "up_axis": { "enum": ["Y", "Z"] },
+        "forward_axis": { "type": "string" },
+        "origin": { "type": "string" },
+        "scope": { "type": "string" }
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": ["glb", "preview"],
+      "additionalProperties": true,
+      "properties": {
+        "glb": { "type": "string" },
+        "stl": { "type": "string" },
+        "usdz": { "type": "string" },
+        "preview": { "type": "string" },
+        "generator": { "type": "string" }
+      }
+    },
+    "materials": { "type": "array" },
+    "mounting_points": { "type": "array" },
+    "body_object_names": { "type": "array", "items": { "type": "string" } },
+    "dimension_tolerance_mm": { "type": "number" },
+    "provenance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "url", "accessed", "kind"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string" },
+          "date": { "type": ["string", "null"] },
+          "accessed": { "type": "string" },
+          "kind": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "accuracy_notes": { "type": "string" },
+    "vote_issue": { "type": ["integer", "null"], "minimum": 1 },
+    "optimize_hook": { "type": "string" }
+  }
+}

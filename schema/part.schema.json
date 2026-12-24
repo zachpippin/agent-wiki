@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-wiki.local/schema/part.schema.json",
+  "title": "Agent Wiki part",
+  "type": "object",
+  "required": [
+    "id",
+    "manufacturer",
+    "mpn",
+    "mpn_slug",
+    "mpn_status",
+    "model_name",
+    "category",
+    "summary",
+    "unofficial",
+    "trademark_disclaimer",
+    "spec_dimensions",
+    "manufacturer_models",
+    "provenance",
+    "submissions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/[a-z0-9._-]+$"
+    },
+    "manufacturer": {
+      "type": "object",
+      "required": [
+        "name",
+        "slug"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      }
+    },
+    "mpn": {
+      "type": "string"
+    },
+    "mpn_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9._-]+$"
+    },
+    "mpn_status": {
+      "enum": [
+        "verified",
+        "verified_family",
+        "unverified"
+      ]
+    },
+    "gtin": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gtin_status": {
+      "enum": [
+        "verified",
+        "unverified",
+        "none_found"
+      ]
+    },
+    "model_name": {
+      "type": "string"
+    },
+    "revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_mpns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "mpn",
+          "note",
+          "status"
+        ],
+        "properties": {
+          "mpn": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "verified_family",
+              "unverified"
+            ]
+          }
+        }
+      }
+    },
+    "category": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "unofficial": {
+      "type": "boolean"
+    },
+    "trademark_disclaimer": {
+      "type": "string"
+    },
+    "spec_dimensions": {
+      "type": "object",
+      "required": [
+        "notes",
+        "items"
+      ],
+      "properties": {
+        "notes": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "mm",
+              "in",
+              "status"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "mm": {
+                "type": "number"
+              },
+              "in": {
+                "type": "number"
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "estimated",
+                  "approximate"
+                ]
+              },
+              "axis": {
+                "enum": [
+                  "width",
+                  "height",
+                  "depth",
+                  "other"
+                ]
+              }
+            }
+          }
+        },
+        "envelope_mm": {
+          "type": "object",
+          "properties": {
+            "width": {
+              "type": "number"
+            },
+            "height": {
+              "type": "number"
+            },
+            "depth": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    },
+    "variants": {
+      "type": "array"
+    },
+    "mounting_points": {
+      "type": "array"
+    },
+    "manufacturer_models": {
+      "type": "object",
+      "required": [
+        "status",
+        "searched_on",
+        "sources_checked",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "none_found",
+            "link_only",
+            "redistributed"
+          ]
+        },
+        "searched_on": {
+          "type": "string"
+        },
+        "sources_checked": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "models": {
+          "type": "array"
+        }
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "url",
+          "accessed",
+          "kind"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "accessed": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "accuracy_notes": {
+      "type": "string"
+    },
+    "submissions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "part_family": {
+      "type": "object",
+      "required": [
+        "pattern",
+        "status",
+        "notes"
+      ],
+      "properties": {
+        "pattern": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "verified_family",
+            "unverified"
+          ]
+        },
+        "style_wildcard": {
+          "type": "string"
+        },
+        "pedigree_wildcard": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      }
+    },
+    "mesh_convention": {
+      "type": "object",
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "up_axis": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "compatible_products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "note"],
+        "properties": {
+          "name": { "type": "string" },
+          "note": { "type": "string" },
+          "source_url": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "ufixed/uevst-05",
+  "manufacturer": { "name": "Ufixed", "slug": "ufixed" },
+  "mpn": "UEVST-05",
+  "mpn_slug": "uevst-05",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Weatherproof EV charging station pedestal with roof",
+  "revision": null,
+  "aliases": [
+    "UEVST-05",
+    "uevst-05",
+    "Ufixed pedestal with roof",
+    "EV Stand with Tesla Adapter"
+  ],
+  "related_mpns": [],
+  "category": "ev-fixture",
+  "summary": "Freestanding black pedestal with a square post, flat back panel, overhanging roof, and square base plate. The back panel is a generic mount surface for a wall connector.",
+  "unofficial": true,
+  "trademark_disclaimer": "Ufixed is a trademark of its owner. This record is an unofficial independent model made from the published dimension diagram. It is not endorsed by Ufixed. No Ufixed logos or product photographs are included.",
+  "spec_dimensions": {
+    "notes": "Primary dimensions come from the Ufixed dimension diagram supplied with this project. Thicknesses and panel width are not fully dimensioned on that sheet and are marked estimated.",
+    "envelope_mm": { "width": 279.4, "height": 1193.8, "depth": 182.118 },
+    "items": [
+      { "name": "Post section", "in": 4.0, "mm": 101.6, "status": "verified", "axis": "other" },
+      { "name": "Roof width", "in": 11.0, "mm": 279.4, "status": "verified", "axis": "width" },
+      { "name": "Roof depth", "in": 7.17, "mm": 182.118, "status": "verified", "axis": "depth" },
+      { "name": "Back panel height", "in": 16.5, "mm": 419.1, "status": "verified", "axis": "other" },
+      { "name": "Base plate", "in": 7.9, "mm": 200.66, "status": "verified", "axis": "other" },
+      { "name": "Height to hood", "in": 47.0, "mm": 1193.8, "status": "approximate", "axis": "height" },
+      { "name": "Panel joint callout", "in": 1.0, "mm": 25.4, "status": "verified", "axis": "other" },
+      { "name": "Back panel width", "in": 11.0, "mm": 279.4, "status": "estimated", "axis": "other" },
+      { "name": "Roof thickness", "in": 0.35, "mm": 8.89, "status": "estimated", "axis": "other" },
+      { "name": "Base plate thickness", "in": 0.18, "mm": 4.572, "status": "estimated", "axis": "other" }
+    ]
+  },
+  "variants": [
+    { "name": "Assembled pedestal with roof", "status": "verified" }
+  ],
+  "mounting_points": [
+    {
+      "name": "base_anchors",
+      "notes": "Base plate is intended for ground anchors. Hole coordinates are not published on the dimension diagram and are omitted."
+    },
+    {
+      "name": "charger_mount_panel",
+      "notes": "Charger mounts to the flat back panel. Hole pattern is not dimensioned on the source diagram and is omitted."
+    }
+  ],
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://ufixed.net/",
+      "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772",
+      "TraceParts",
+      "3D ContentCentral",
+      "CADENAS PARTcommunity",
+      "BIMobject",
+      "GrabCAD"
+    ],
+    "notes": "No official Ufixed CAD, STEP, IGES, GLB, or USDZ file for UEVST-05 was found on the manufacturer site or the checked CAD libraries.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Ufixed pedestal dimension diagram",
+      "url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "dimension_diagram",
+      "notes": "Project reference diagram labels 4 in post, 11 in by 7.17 in roof, 16.5 in back panel, 7.9 in base, about 47 in to the hood, and a 1 in callout. The diagram image is not redistributed."
+    },
+    {
+      "title": "Ufixed product page, freestanding EV charger pedestal with roof and cable holder",
+      "url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "manufacturer_page"
+    },
+    {
+      "title": "Amazon listing identifying manufacturer part number UEVST-05",
+      "url": "https://www.amazon.ca/Ufixed-Connector-Pedestal-Tesla-Adapter/dp/B0C9PYS16D",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "retail_listing",
+      "notes": "Used only to confirm the manufacturer part number UEVST-05. Retail claims are not copied into the catalog."
+    }
+  ],
+  "compatible_products": [
+    {
+      "name": "Wall-mounted EV connectors",
+      "note": "The flat back panel is a generic mount surface for a wall connector. The hole pattern is not published on the dimension diagram.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    },
+    {
+      "name": "Tesla Mobile Connector",
+      "note": "Named as compatible on the Ufixed product page.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    },
+    {
+      "name": "J1772 connectors",
+      "note": "Named as compatible on the Ufixed product page.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    }
+  ],
+  "accuracy_notes": "The diagram labels a 4 in post, 11 x 7.17 in roof, 16.5 in back panel, 7.9 in base plate, and about 47 in to the hood. The 47 in label is ambiguous. The home twin submission models overall height as 40.25 in and omits the base plate. The procedural submission follows the 47 in hood height and includes the base plate.",
+  "submissions": ["zach-pippin-home-twin-v1", "agent-wiki-procedural-v1"]
+}

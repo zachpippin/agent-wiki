@@ -1,0 +1,45 @@
+{
+  "id": "zach-pippin-home-twin-v1",
+  "part_id": "ufixed/uevst-05",
+  "version": "1.0.0",
+  "author": "Zach Pippin",
+  "author_note": "Home twin project, modeled with his Astra agent.",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Zach Pippin",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Traced from the manufacturer datasheet and dimension diagram.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "origin": "Center of the post bottom face. Y = 0 is the bottom of the post as modeled.",
+    "scope": "Post sections, joints, back panel, roof, and side cheeks. The base plate is not modeled."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "preview_back": "preview-back.png"
+  },
+  "materials": [
+    { "name": "powder_black", "finish": "black stand finish" }
+  ],
+  "bounding_box_mm": { "width": 279.4, "height": 1022.3, "depth": 283.7 },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "Ufixed pedestal dimension diagram",
+      "url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "dimension_diagram"
+    }
+  ],
+  "accuracy_notes": "The modeled post is 4 in square, the back panel is 16.5 in tall, and the roof is 11 in wide, matching the Ufixed diagram. Overall modeled height is 40.25 in (1022.3 mm) from the post bottom to the roof top. The diagram's 47 in hood label is ambiguous and is not used for this mesh. The roughly 7.9 in base plate is not modeled. The post bottom is the modeled origin, not a footing surface. This submission is unofficial.",
+  "vote_issue": 11,
+  "optimize_hook": "scripts/optimize.py"
+}
