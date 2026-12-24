@@ -1,0 +1,76 @@
+{
+  "id": "samsung/rf29bb8600ql",
+  "manufacturer": {
+    "name": "Samsung",
+    "slug": "samsung"
+  },
+  "mpn": "RF29BB8600QL",
+  "mpn_slug": "rf29bb8600ql",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Bespoke 4-door French door refrigerator",
+  "revision": null,
+  "aliases": [
+    "RF29BB8600QL",
+    "Bespoke 4-door French door refrigerator"
+  ],
+  "category": "refrigerator",
+  "summary": "Bespoke 4-door French door refrigerator from Samsung. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Samsung and Bespoke 4-door French door refrigerator are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Samsung RF29BB8600QL envelope is estimated.",
+    "envelope_mm": {
+      "width": 908.0,
+      "height": 1778.0,
+      "depth": 730.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 908.0,
+        "in": 35.748,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1778.0,
+        "in": 70.0,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 730.0,
+        "in": 28.74,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://linqcdn.avbportal.com/documents/d6344c31-897d-4d74-a889-5e2b05342401.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Bespoke 4-door French door refrigerator dimension source",
+      "url": "https://linqcdn.avbportal.com/documents/d6344c31-897d-4d74-a889-5e2b05342401.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Samsung RF29BB8600QL envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Samsung RF29BB8600QL envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

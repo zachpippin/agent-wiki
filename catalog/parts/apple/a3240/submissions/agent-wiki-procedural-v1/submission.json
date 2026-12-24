@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "apple/a3240",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: panel.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 304.1,
+    "height": 11.3,
+    "depth": 215.0
+  },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "MacBook Air 13 in (M4, 2025) dimension source",
+      "url": "https://support.apple.com/en-us/122209",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Apple lists MacBook Air 13 M4 as 30.41 x 21.5 x 1.13 cm closed."
+    }
+  ],
+  "accuracy_notes": "Apple lists MacBook Air 13 M4 as 30.41 x 21.5 x 1.13 cm closed. Measured mesh box is 304.1 x 11.3 x 215.0 mm. Confidence: verified.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

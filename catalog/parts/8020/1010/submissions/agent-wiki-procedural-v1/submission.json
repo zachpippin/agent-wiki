@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "8020/1010",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method A. Shape class: extrusion.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 25.4,
+    "height": 25.4,
+    "depth": 1000.0
+  },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "Series 10 1.00 x 1.00 in T-slotted profile (1010) dimension source",
+      "url": "https://airinc.net/wp-content/uploads/2021/09/1010-Profile.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length."
+    }
+  ],
+  "accuracy_notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length. Measured mesh box is 25.4 x 25.4 x 1000.0 mm. Confidence: verified.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

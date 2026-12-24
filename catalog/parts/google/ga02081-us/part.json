@@ -1,0 +1,76 @@
+{
+  "id": "google/ga02081-us",
+  "manufacturer": {
+    "name": "Google",
+    "slug": "google"
+  },
+  "mpn": "GA02081-US",
+  "mpn_slug": "ga02081-us",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Nest Thermostat",
+  "revision": null,
+  "aliases": [
+    "GA02081-US",
+    "Nest Thermostat"
+  ],
+  "category": "thermostat",
+  "summary": "Nest Thermostat from Google. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Google and Nest Thermostat are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Nest Thermostat envelope is approximate.",
+    "envelope_mm": {
+      "width": 84.0,
+      "height": 84.0,
+      "depth": 22.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 84.0,
+        "in": 3.307,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 84.0,
+        "in": 3.307,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 22.0,
+        "in": 0.866,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://store.google.com/product/nest_thermostat_specs?hl=en-US"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Nest Thermostat dimension source",
+      "url": "https://store.google.com/product/nest_thermostat_specs?hl=en-US",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Nest Thermostat envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Nest Thermostat envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

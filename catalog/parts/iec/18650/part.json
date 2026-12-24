@@ -1,0 +1,82 @@
+{
+  "id": "iec/18650",
+  "manufacturer": {
+    "name": "IEC (standard)",
+    "slug": "iec"
+  },
+  "mpn": "18650",
+  "mpn_slug": "18650",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "18650 lithium-ion cell",
+  "revision": null,
+  "aliases": [
+    "18650",
+    "18650 lithium-ion cell"
+  ],
+  "category": "battery-cell",
+  "summary": "18650 lithium-ion cell from IEC (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "IEC (standard) and 18650 lithium-ion cell are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "18650 format is about 18.4 mm diameter and 65.0 mm long.",
+    "envelope_mm": {
+      "width": 18.4,
+      "height": 65.0,
+      "depth": 18.4
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 18.4,
+        "in": 0.724,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 65.0,
+        "in": 2.559,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 18.4,
+        "in": 0.724,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://batteries.fyi/lithium-ion/18650/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "18650 lithium-ion cell dimension source",
+      "url": "https://batteries.fyi/lithium-ion/18650/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "18650 format is about 18.4 mm diameter and 65.0 mm long."
+    }
+  ],
+  "accuracy_notes": "18650 format is about 18.4 mm diameter and 65.0 mm long.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "18650",
+    "status": "verified_family",
+    "notes": "18650",
+    "source_url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+  }
+}

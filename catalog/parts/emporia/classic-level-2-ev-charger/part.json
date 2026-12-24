@@ -1,0 +1,76 @@
+{
+  "id": "emporia/classic-level-2-ev-charger",
+  "manufacturer": {
+    "name": "Emporia",
+    "slug": "emporia"
+  },
+  "mpn": "Classic Level 2 EV Charger",
+  "mpn_slug": "classic-level-2-ev-charger",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Classic Level 2 EV Charger",
+  "revision": null,
+  "aliases": [
+    "Classic Level 2 EV Charger",
+    "Classic Level 2 EV Charger"
+  ],
+  "category": "ev-charging",
+  "summary": "Classic Level 2 EV Charger from Emporia. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Emporia and Classic Level 2 EV Charger are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Emporia charger envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 180.0,
+      "height": 280.0,
+      "depth": 80.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 280.0,
+        "in": 11.024,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 80.0,
+        "in": 3.15,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.emporiaenergy.com/assets/downloads/Emporia-Product-Dims-Weights-091126.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Classic Level 2 EV Charger dimension source",
+      "url": "https://www.emporiaenergy.com/assets/downloads/Emporia-Product-Dims-Weights-091126.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Emporia charger envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Emporia charger envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

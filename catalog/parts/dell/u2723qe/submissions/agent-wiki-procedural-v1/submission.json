@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "dell/u2723qe",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 611.44,
+    "height": 385.18,
+    "depth": 185.0
+  },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "UltraSharp 27 4K USB-C Hub Monitor dimension source",
+      "url": "https://wcctv.co.za/wp-content/uploads/2024/01/Dell-U2723QE.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm."
+    }
+  ],
+  "accuracy_notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm. Measured mesh box is 611.44 x 385.18 x 185.0 mm. Confidence: verified.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

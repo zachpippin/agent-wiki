@@ -1,0 +1,83 @@
+{
+  "id": "raspberry-pi/sc0510",
+  "manufacturer": {
+    "name": "Raspberry Pi",
+    "slug": "raspberry-pi"
+  },
+  "mpn": "SC0510",
+  "mpn_slug": "sc0510",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Raspberry Pi Zero 2 W",
+  "revision": null,
+  "aliases": [
+    "SC0510",
+    "Raspberry Pi Zero 2 W"
+  ],
+  "category": "dev-board",
+  "summary": "Raspberry Pi Zero 2 W from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Zero 2 W are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Pi Zero 2 W envelope is approximate.",
+    "envelope_mm": {
+      "width": 65.0,
+      "height": 5.0,
+      "depth": 30.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 65.0,
+        "in": 2.559,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 5.0,
+        "in": 0.197,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://pip.raspberrypi.com/categories/584-raspberry-pi-zero-2-w",
+      "https://pip.raspberrypi.com/categories/584-raspberry-pi-zero-2-w"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Raspberry Pi Zero 2 W dimension source",
+      "url": "https://pip.raspberrypi.com/categories/584-raspberry-pi-zero-2-w",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Pi Zero 2 W envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Pi Zero 2 W envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "SC0510",
+    "status": "verified_family",
+    "notes": "SC0510",
+    "source_url": "https://pip.raspberrypi.com/categories/584-raspberry-pi-zero-2-w"
+  }
+}

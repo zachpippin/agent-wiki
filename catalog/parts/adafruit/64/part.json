@@ -1,0 +1,84 @@
+{
+  "id": "adafruit/64",
+  "manufacturer": {
+    "name": "Adafruit",
+    "slug": "adafruit"
+  },
+  "mpn": "64",
+  "mpn_slug": "64",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Half-size breadboard, 400 tie points",
+  "revision": null,
+  "aliases": [
+    "64",
+    "Half-size breadboard, 400 tie points"
+  ],
+  "category": "prototyping",
+  "summary": "Half-size breadboard, 400 tie points from Adafruit. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Adafruit and Half-size breadboard, 400 tie points are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh.",
+    "envelope_mm": {
+      "width": 85.0,
+      "height": 9.7,
+      "depth": 55.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 85.0,
+        "in": 3.346,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 9.7,
+        "in": 0.382,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 55.0,
+        "in": 2.165,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "redistributed",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://github.com/adafruit/Adafruit_CAD_Parts",
+      "https://www.robofactory.co.za/accessories/172-400-tp-solderless-breadboard-half-size.html"
+    ],
+    "notes": "Adafruit CAD Parts publishes this STEP under the MIT license. The catalog redistributes a GLB conversion with the MIT notice.",
+    "models": [
+      {
+        "name": "64 Halfsize Breadboard.step",
+        "url": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/64%20Halfsize%20Breadboard",
+        "license": "MIT",
+        "format": "STEP"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Half-size breadboard, 400 tie points dimension source",
+      "url": "https://www.robofactory.co.za/accessories/172-400-tp-solderless-breadboard-half-size.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh."
+    }
+  ],
+  "accuracy_notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh.",
+  "submissions": [
+    "adafruit-cad-mit-v1"
+  ]
+}

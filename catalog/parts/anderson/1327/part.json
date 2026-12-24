@@ -1,0 +1,76 @@
+{
+  "id": "anderson/1327",
+  "manufacturer": {
+    "name": "Anderson Power Products",
+    "slug": "anderson"
+  },
+  "mpn": "1327",
+  "mpn_slug": "1327",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Powerpole 15/45 housing",
+  "revision": null,
+  "aliases": [
+    "1327",
+    "Powerpole 15/45 housing"
+  ],
+  "category": "connector",
+  "summary": "Powerpole 15/45 housing from Anderson Power Products. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Anderson Power Products and Powerpole 15/45 housing are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Anderson 1327 housing envelope is approximate.",
+    "envelope_mm": {
+      "width": 24.0,
+      "height": 8.0,
+      "depth": 8.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 24.0,
+        "in": 0.945,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 8.0,
+        "in": 0.315,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 8.0,
+        "in": 0.315,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.andersonpower.com/product/powerpole-15-45-standard-housings-black-bk/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Powerpole 15/45 housing dimension source",
+      "url": "https://www.andersonpower.com/product/powerpole-15-45-standard-housings-black-bk/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Anderson 1327 housing envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Anderson 1327 housing envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

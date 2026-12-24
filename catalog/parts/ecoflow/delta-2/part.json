@@ -1,0 +1,76 @@
+{
+  "id": "ecoflow/delta-2",
+  "manufacturer": {
+    "name": "EcoFlow",
+    "slug": "ecoflow"
+  },
+  "mpn": "DELTA 2",
+  "mpn_slug": "delta-2",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "DELTA 2",
+  "revision": null,
+  "aliases": [
+    "DELTA 2",
+    "DELTA 2"
+  ],
+  "category": "portable-power",
+  "summary": "DELTA 2 from EcoFlow. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "EcoFlow and DELTA 2 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "EcoFlow DELTA 2 envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 400.0,
+      "height": 280.0,
+      "depth": 210.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 400.0,
+        "in": 15.748,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 280.0,
+        "in": 11.024,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 210.0,
+        "in": 8.268,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/0620/7881/2369/files/EcoFlow_DELTA_2-User_Manual_V1.0_EN__1670906569129_1680248088198.pdf?v=1680361698"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "DELTA 2 dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/0620/7881/2369/files/EcoFlow_DELTA_2-User_Manual_V1.0_EN__1670906569129_1680248088198.pdf?v=1680361698",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "EcoFlow DELTA 2 envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "EcoFlow DELTA 2 envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

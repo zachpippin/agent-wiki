@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "ge/powermark-gold-load-center",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method C. Shape class: box.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 360.0,
+    "height": 500.0,
+    "depth": 110.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "PowerMark Gold load center dimension source",
+      "url": "https://www.homedepot.com/catalog/pdfImages/ec/ec78b85f-424d-4fb1-b0d1-6c656c16eb92.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown."
+    }
+  ],
+  "accuracy_notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown. Method C: low confidence first version. Measured mesh box is 360.0 x 500.0 x 110.0 mm. Confidence: low confidence.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

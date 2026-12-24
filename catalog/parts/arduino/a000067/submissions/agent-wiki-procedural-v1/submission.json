@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "arduino/a000067",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: board.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 101.6,
+    "height": 14.0,
+    "depth": 53.3
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Mega 2560 Rev3 dimension source",
+      "url": "https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Mega 2560 envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Mega 2560 envelope is approximate. Measured mesh box is 101.6 x 14.0 x 53.3 mm. Confidence: approximate.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

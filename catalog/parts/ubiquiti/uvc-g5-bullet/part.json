@@ -1,0 +1,76 @@
+{
+  "id": "ubiquiti/uvc-g5-bullet",
+  "manufacturer": {
+    "name": "Ubiquiti",
+    "slug": "ubiquiti"
+  },
+  "mpn": "UVC-G5-Bullet",
+  "mpn_slug": "uvc-g5-bullet",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "UniFi G5 Bullet",
+  "revision": null,
+  "aliases": [
+    "UVC-G5-Bullet",
+    "UniFi G5 Bullet"
+  ],
+  "category": "camera",
+  "summary": "UniFi G5 Bullet from Ubiquiti. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Ubiquiti and UniFi G5 Bullet are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "UniFi G5 Bullet envelope is approximate.",
+    "envelope_mm": {
+      "width": 75.0,
+      "height": 75.0,
+      "depth": 160.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 75.0,
+        "in": 2.953,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 75.0,
+        "in": 2.953,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 160.0,
+        "in": 6.299,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://techspecs.ui.com/unifi/cameras-nvrs/uvc-g5-bullet"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "UniFi G5 Bullet dimension source",
+      "url": "https://techspecs.ui.com/unifi/cameras-nvrs/uvc-g5-bullet",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "UniFi G5 Bullet envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "UniFi G5 Bullet envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

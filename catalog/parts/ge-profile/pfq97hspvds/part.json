@@ -1,0 +1,76 @@
+{
+  "id": "ge-profile/pfq97hspvds",
+  "manufacturer": {
+    "name": "GE Profile",
+    "slug": "ge-profile"
+  },
+  "mpn": "PFQ97HSPVDS",
+  "mpn_slug": "pfq97hspvds",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "UltraFast Combo washer/dryer, 4.8 cu ft",
+  "revision": null,
+  "aliases": [
+    "PFQ97HSPVDS",
+    "UltraFast Combo washer/dryer, 4.8 cu ft"
+  ],
+  "category": "laundry",
+  "summary": "UltraFast Combo washer/dryer, 4.8 cu ft from GE Profile. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GE Profile and UltraFast Combo washer/dryer, 4.8 cu ft are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GE Profile PFQ97HSPVDS envelope is approximate. MPN is unverified.",
+    "envelope_mm": {
+      "width": 686.0,
+      "height": 984.0,
+      "depth": 796.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 686.0,
+        "in": 27.008,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 984.0,
+        "in": 38.74,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 796.0,
+        "in": 31.339,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.geappliances.com/content/pdfs/GE-Profile-PFQ97HSPVDS-Quick-Specs.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "UltraFast Combo washer/dryer, 4.8 cu ft dimension source",
+      "url": "https://www.geappliances.com/content/pdfs/GE-Profile-PFQ97HSPVDS-Quick-Specs.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "GE Profile PFQ97HSPVDS envelope is approximate. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "GE Profile PFQ97HSPVDS envelope is approximate. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

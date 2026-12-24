@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "iso/iso-4762-m3",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: screw.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 5.5,
+    "height": 23.0,
+    "depth": 5.5
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Socket head cap screw M3 (ISO 4762) dimension source",
+      "url": "https://mechsize.com/datasheets/iso-4762.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length."
+    }
+  ],
+  "accuracy_notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length. Measured mesh box is 5.5 x 23.0 x 5.5 mm. Confidence: approximate.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

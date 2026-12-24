@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "carrier/24acc636a003",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 740.0,
+    "height": 800.0,
+    "depth": 740.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Performance 16 condenser, 3 ton dimension source",
+      "url": "https://www.partstown.com/modelManual/CRR-24ACC6-10PD-English_spm.pdf?v=1676509094127",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Carrier 24ACC636A003 envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Carrier 24ACC636A003 envelope is estimated. Measured mesh box is 740.0 x 800.0 x 740.0 mm. Confidence: estimated.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

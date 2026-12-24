@@ -1,0 +1,76 @@
+{
+  "id": "amazon/echo-dot-5th-gen",
+  "manufacturer": {
+    "name": "Amazon",
+    "slug": "amazon"
+  },
+  "mpn": "Echo Dot (5th Gen)",
+  "mpn_slug": "echo-dot-5th-gen",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Echo Dot (5th Gen)",
+  "revision": null,
+  "aliases": [
+    "Echo Dot (5th Gen)",
+    "Echo Dot (5th Gen)"
+  ],
+  "category": "speaker",
+  "summary": "Echo Dot (5th Gen) from Amazon. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Amazon and Echo Dot (5th Gen) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Echo Dot 5th gen envelope is approximate. MPN is unverified.",
+    "envelope_mm": {
+      "width": 100.0,
+      "height": 89.0,
+      "depth": 100.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 100.0,
+        "in": 3.937,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 89.0,
+        "in": 3.504,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 100.0,
+        "in": 3.937,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://aepop.mybigcommerce.com/echo-dot-5th-gen/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Echo Dot (5th Gen) dimension source",
+      "url": "https://aepop.mybigcommerce.com/echo-dot-5th-gen/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Echo Dot 5th gen envelope is approximate. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Echo Dot 5th gen envelope is approximate. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "molex/43025",
+  "manufacturer": {
+    "name": "Molex",
+    "slug": "molex"
+  },
+  "mpn": "43025",
+  "mpn_slug": "43025",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Micro-Fit 3.0 receptacle housing series",
+  "revision": null,
+  "aliases": [
+    "43025",
+    "Micro-Fit 3.0 receptacle housing series"
+  ],
+  "category": "connector",
+  "summary": "Micro-Fit 3.0 receptacle housing series from Molex. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Molex and Micro-Fit 3.0 receptacle housing series are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size.",
+    "envelope_mm": {
+      "width": 12.0,
+      "height": 10.0,
+      "depth": 8.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 12.0,
+        "in": 0.472,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 10.0,
+        "in": 0.394,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 8.0,
+        "in": 0.315,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.digikey.com/en/models/12180553",
+      "https://www.mouser.com/datasheet/2/276/3/0430250800_CRIMP_HOUSINGS-2876900.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Micro-Fit 3.0 receptacle housing series dimension source",
+      "url": "https://www.mouser.com/datasheet/2/276/3/0430250800_CRIMP_HOUSINGS-2876900.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size."
+    }
+  ],
+  "accuracy_notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "43025",
+    "status": "verified_family",
+    "notes": "43025 (series)",
+    "source_url": "https://www.molex.com/en-us/products/series-chart/43025"
+  }
+}

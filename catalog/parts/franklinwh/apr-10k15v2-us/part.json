@@ -1,0 +1,76 @@
+{
+  "id": "franklinwh/apr-10k15v2-us",
+  "manufacturer": {
+    "name": "FranklinWH",
+    "slug": "franklinwh"
+  },
+  "mpn": "APR-10K15V2-US",
+  "mpn_slug": "apr-10k15v2-us",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "aPower 2",
+  "revision": null,
+  "aliases": [
+    "APR-10K15V2-US",
+    "aPower 2"
+  ],
+  "category": "home-battery",
+  "summary": "aPower 2 from FranklinWH. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "FranklinWH and aPower 2 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "FranklinWH aPower 2 envelope is estimated pending the datasheet check.",
+    "envelope_mm": {
+      "width": 600.0,
+      "height": 800.0,
+      "depth": 200.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 600.0,
+        "in": 23.622,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 800.0,
+        "in": 31.496,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 200.0,
+        "in": 7.874,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.franklinwh.com/document/apower-2-datasheet"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "aPower 2 dimension source",
+      "url": "https://www.franklinwh.com/document/apower-2-datasheet",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "FranklinWH aPower 2 envelope is estimated pending the datasheet check."
+    }
+  ],
+  "accuracy_notes": "FranklinWH aPower 2 envelope is estimated pending the datasheet check.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

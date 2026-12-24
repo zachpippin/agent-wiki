@@ -1,0 +1,84 @@
+{
+  "id": "raspberry-pi/raspberry-pi-compute-module-5",
+  "manufacturer": {
+    "name": "Raspberry Pi",
+    "slug": "raspberry-pi"
+  },
+  "mpn": "Raspberry Pi Compute Module 5",
+  "mpn_slug": "raspberry-pi-compute-module-5",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Raspberry Pi Compute Module 5",
+  "revision": null,
+  "aliases": [
+    "Raspberry Pi Compute Module 5",
+    "Raspberry Pi Compute Module 5"
+  ],
+  "category": "compute-module",
+  "summary": "Raspberry Pi Compute Module 5 from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Compute Module 5 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Raspberry Pi lists Compute Module 5 as 55 x 40 x 4.7 mm.",
+    "envelope_mm": {
+      "width": 55.0,
+      "height": 4.7,
+      "depth": 40.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 55.0,
+        "in": 2.165,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 4.7,
+        "in": 0.185,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 40.0,
+        "in": 1.575,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://rpltd.co/cm5-design-files",
+      "https://rpltd.co/cm5-design-files"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "Raspberry Pi Compute Module 5",
+        "url": "https://rpltd.co/cm5-design-files",
+        "license": "Same Raspberry Pi STEP caveat; link only.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Raspberry Pi Compute Module 5 dimension source",
+      "url": "https://rpltd.co/cm5-design-files",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Raspberry Pi lists Compute Module 5 as 55 x 40 x 4.7 mm."
+    }
+  ],
+  "accuracy_notes": "Raspberry Pi lists Compute Module 5 as 55 x 40 x 4.7 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

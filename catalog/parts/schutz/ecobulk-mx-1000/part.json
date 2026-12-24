@@ -1,0 +1,76 @@
+{
+  "id": "schutz/ecobulk-mx-1000",
+  "manufacturer": {
+    "name": "Schutz",
+    "slug": "schutz"
+  },
+  "mpn": "ECOBULK MX 1000",
+  "mpn_slug": "ecobulk-mx-1000",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "ECOBULK MX 1000 IBC",
+  "revision": null,
+  "aliases": [
+    "ECOBULK MX 1000",
+    "ECOBULK MX 1000 IBC"
+  ],
+  "category": "standard-logistics",
+  "summary": "ECOBULK MX 1000 IBC from Schutz. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Schutz and ECOBULK MX 1000 IBC are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified.",
+    "envelope_mm": {
+      "width": 1200.0,
+      "height": 1160.0,
+      "depth": 1000.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1200.0,
+        "in": 47.244,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1160.0,
+        "in": 45.669,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 1000.0,
+        "in": 39.37,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.enviroflow.nl/en/kennisbank/ibc-afmetingen/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "ECOBULK MX 1000 IBC dimension source",
+      "url": "https://www.enviroflow.nl/en/kennisbank/ibc-afmetingen/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified."
+    }
+  ],
+  "accuracy_notes": "Standard IBC tote envelope is about 1200 x 1000 x 1160 mm. Confirm against the Schutz sheet before treating as verified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

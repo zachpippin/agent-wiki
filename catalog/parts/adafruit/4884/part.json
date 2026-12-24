@@ -1,0 +1,84 @@
+{
+  "id": "adafruit/4884",
+  "manufacturer": {
+    "name": "Adafruit",
+    "slug": "adafruit"
+  },
+  "mpn": "4884",
+  "mpn_slug": "4884",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Feather RP2040",
+  "revision": null,
+  "aliases": [
+    "4884",
+    "Feather RP2040"
+  ],
+  "category": "dev-board",
+  "summary": "Feather RP2040 from Adafruit. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Adafruit and Feather RP2040 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry.",
+    "envelope_mm": {
+      "width": 50.8,
+      "height": 7.0,
+      "depth": 22.8
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 50.8,
+        "in": 2.0,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 7.0,
+        "in": 0.276,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 22.8,
+        "in": 0.898,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "redistributed",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://github.com/adafruit/Adafruit_CAD_Parts",
+      "https://learn.adafruit.com/adafruit-feather-rp2040-pico"
+    ],
+    "notes": "Adafruit CAD Parts publishes this STEP under the MIT license. The catalog redistributes a GLB conversion with the MIT notice.",
+    "models": [
+      {
+        "name": "4884 Feather RP2040.step",
+        "url": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/4884%20Feather%20RP2040",
+        "license": "MIT",
+        "format": "STEP"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Feather RP2040 dimension source",
+      "url": "https://learn.adafruit.com/adafruit-feather-rp2040-pico",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry."
+    }
+  ],
+  "accuracy_notes": "Adafruit lists Feather RP2040 as 50.8 x 22.8 x 7 mm without headers. The redistributed CAD mesh is the catalog geometry.",
+  "submissions": [
+    "adafruit-cad-mit-v1"
+  ]
+}

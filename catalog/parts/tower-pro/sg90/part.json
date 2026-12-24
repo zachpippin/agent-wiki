@@ -1,0 +1,76 @@
+{
+  "id": "tower-pro/sg90",
+  "manufacturer": {
+    "name": "Tower Pro",
+    "slug": "tower-pro"
+  },
+  "mpn": "SG90",
+  "mpn_slug": "sg90",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "SG90 micro servo",
+  "revision": null,
+  "aliases": [
+    "SG90",
+    "SG90 micro servo"
+  ],
+  "category": "servo",
+  "summary": "SG90 micro servo from Tower Pro. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Tower Pro and SG90 micro servo are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "SG90 envelope is approximate.",
+    "envelope_mm": {
+      "width": 22.8,
+      "height": 22.5,
+      "depth": 12.2
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 22.8,
+        "in": 0.898,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 22.5,
+        "in": 0.886,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 12.2,
+        "in": 0.48,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/0870/0021/9940/files/SG90-datasheet.pdf?v=1766286808"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "SG90 micro servo dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/0870/0021/9940/files/SG90-datasheet.pdf?v=1766286808",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "SG90 envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "SG90 envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

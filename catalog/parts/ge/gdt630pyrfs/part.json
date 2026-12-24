@@ -1,0 +1,76 @@
+{
+  "id": "ge/gdt630pyrfs",
+  "manufacturer": {
+    "name": "GE",
+    "slug": "ge"
+  },
+  "mpn": "GDT630PYRFS",
+  "mpn_slug": "gdt630pyrfs",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Top control dishwasher, 24 in",
+  "revision": null,
+  "aliases": [
+    "GDT630PYRFS",
+    "Top control dishwasher, 24 in"
+  ],
+  "category": "dishwasher",
+  "summary": "Top control dishwasher, 24 in from GE. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GE and Top control dishwasher, 24 in are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GE GDT630PYRFS envelope is estimated.",
+    "envelope_mm": {
+      "width": 598.0,
+      "height": 845.0,
+      "depth": 620.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 598.0,
+        "in": 23.543,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 845.0,
+        "in": 33.268,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 620.0,
+        "in": 24.409,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://d1y6ucal9je0uy.cloudfront.net/specificationpdf/GDT630PYRFS.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Top control dishwasher, 24 in dimension source",
+      "url": "https://d1y6ucal9je0uy.cloudfront.net/specificationpdf/GDT630PYRFS.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "GE GDT630PYRFS envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "GE GDT630PYRFS envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

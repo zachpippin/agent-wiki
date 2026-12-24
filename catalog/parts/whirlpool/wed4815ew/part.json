@@ -1,0 +1,76 @@
+{
+  "id": "whirlpool/wed4815ew",
+  "manufacturer": {
+    "name": "Whirlpool",
+    "slug": "whirlpool"
+  },
+  "mpn": "WED4815EW",
+  "mpn_slug": "wed4815ew",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Electric dryer, 7.0 cu ft",
+  "revision": null,
+  "aliases": [
+    "WED4815EW",
+    "Electric dryer, 7.0 cu ft"
+  ],
+  "category": "laundry",
+  "summary": "Electric dryer, 7.0 cu ft from Whirlpool. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Whirlpool and Electric dryer, 7.0 cu ft are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Whirlpool WED4815EW envelope is estimated.",
+    "envelope_mm": {
+      "width": 686.0,
+      "height": 1100.0,
+      "depth": 743.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 686.0,
+        "in": 27.008,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1100.0,
+        "in": 43.307,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 743.0,
+        "in": 29.252,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://assets.coastappliances.com/product-assets/whirlpool/washers-and-dryers/YWED4815EW/YWED4815EW-spec.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Electric dryer, 7.0 cu ft dimension source",
+      "url": "https://assets.coastappliances.com/product-assets/whirlpool/washers-and-dryers/YWED4815EW/YWED4815EW-spec.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Whirlpool WED4815EW envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Whirlpool WED4815EW envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

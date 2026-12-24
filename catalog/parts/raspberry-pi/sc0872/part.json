@@ -1,0 +1,84 @@
+{
+  "id": "raspberry-pi/sc0872",
+  "manufacturer": {
+    "name": "Raspberry Pi",
+    "slug": "raspberry-pi"
+  },
+  "mpn": "SC0872",
+  "mpn_slug": "sc0872",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Raspberry Pi Camera Module 3 (standard)",
+  "revision": null,
+  "aliases": [
+    "SC0872",
+    "Raspberry Pi Camera Module 3 (standard)"
+  ],
+  "category": "camera-module",
+  "summary": "Raspberry Pi Camera Module 3 (standard) from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Camera Module 3 (standard) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Raspberry Pi documentation lists Camera Module 3 at about 25 x 24 x 11.5 mm.",
+    "envelope_mm": {
+      "width": 25.0,
+      "height": 24.0,
+      "depth": 11.5
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 25.0,
+        "in": 0.984,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 24.0,
+        "in": 0.945,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 11.5,
+        "in": 0.453,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://pip.raspberrypi.com/categories/1207-design-files",
+      "https://pip.raspberrypi.com/categories/1207-design-files"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "Raspberry Pi Camera Module 3 (standard)",
+        "url": "https://pip.raspberrypi.com/categories/1207-design-files",
+        "license": "Same Raspberry Pi STEP caveat; link only.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Raspberry Pi Camera Module 3 (standard) dimension source",
+      "url": "https://pip.raspberrypi.com/categories/1207-design-files",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Raspberry Pi documentation lists Camera Module 3 at about 25 x 24 x 11.5 mm."
+    }
+  ],
+  "accuracy_notes": "Raspberry Pi documentation lists Camera Module 3 at about 25 x 24 x 11.5 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

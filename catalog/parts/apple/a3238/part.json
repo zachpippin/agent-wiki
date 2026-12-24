@@ -1,0 +1,76 @@
+{
+  "id": "apple/a3238",
+  "manufacturer": {
+    "name": "Apple",
+    "slug": "apple"
+  },
+  "mpn": "A3238",
+  "mpn_slug": "a3238",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Mac mini (2024, M4)",
+  "revision": null,
+  "aliases": [
+    "A3238",
+    "Mac mini (2024, M4)"
+  ],
+  "category": "mini-pc",
+  "summary": "Mac mini (2024, M4) from Apple. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Apple and Mac mini (2024, M4) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in.",
+    "envelope_mm": {
+      "width": 127.0,
+      "height": 50.0,
+      "depth": 127.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 127.0,
+        "in": 5.0,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 50.0,
+        "in": 1.969,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 127.0,
+        "in": 5.0,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.apple.com/mac-mini/specs/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Mac mini (2024, M4) dimension source",
+      "url": "https://www.apple.com/mac-mini/specs/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in."
+    }
+  ],
+  "accuracy_notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

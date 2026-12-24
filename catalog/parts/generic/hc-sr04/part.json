@@ -1,0 +1,76 @@
+{
+  "id": "generic/hc-sr04",
+  "manufacturer": {
+    "name": "Generic (HC-SR04)",
+    "slug": "generic"
+  },
+  "mpn": "HC-SR04",
+  "mpn_slug": "hc-sr04",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "HC-SR04 ultrasonic distance sensor",
+  "revision": null,
+  "aliases": [
+    "HC-SR04",
+    "HC-SR04 ultrasonic distance sensor"
+  ],
+  "category": "sensor",
+  "summary": "HC-SR04 ultrasonic distance sensor from Generic (HC-SR04). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Generic (HC-SR04) and HC-SR04 ultrasonic distance sensor are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "HC-SR04 envelope is approximate.",
+    "envelope_mm": {
+      "width": 45.0,
+      "height": 20.0,
+      "depth": 15.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 45.0,
+        "in": 1.772,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 20.0,
+        "in": 0.787,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 15.0,
+        "in": 0.591,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://handsontec.com/dataspecs/sensor/SR-04-Ultrasonic.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "HC-SR04 ultrasonic distance sensor dimension source",
+      "url": "https://handsontec.com/dataspecs/sensor/SR-04-Ultrasonic.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "HC-SR04 envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "HC-SR04 envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

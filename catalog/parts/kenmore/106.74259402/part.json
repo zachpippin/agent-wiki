@@ -1,0 +1,76 @@
+{
+  "id": "kenmore/106.74259402",
+  "manufacturer": {
+    "name": "Kenmore",
+    "slug": "kenmore"
+  },
+  "mpn": "106.74259402",
+  "mpn_slug": "106.74259402",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Coldspot top freezer refrigerator",
+  "revision": null,
+  "aliases": [
+    "106.74259402",
+    "Coldspot top freezer refrigerator"
+  ],
+  "category": "refrigerator",
+  "summary": "Coldspot top freezer refrigerator from Kenmore. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Kenmore and Coldspot top freezer refrigerator are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Kenmore 106.74259402 envelope is estimated. Low confidence.",
+    "envelope_mm": {
+      "width": 760.0,
+      "height": 1680.0,
+      "depth": 800.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 760.0,
+        "in": 29.921,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1680.0,
+        "in": 66.142,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 800.0,
+        "in": 31.496,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.searspartsdirect.com/manual/15vj0lhx3e-000582/kenmore-10674259402-top-mount-refrigerator-parts"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Coldspot top freezer refrigerator dimension source",
+      "url": "https://www.searspartsdirect.com/manual/15vj0lhx3e-000582/kenmore-10674259402-top-mount-refrigerator-parts",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Kenmore 106.74259402 envelope is estimated. Low confidence."
+    }
+  ],
+  "accuracy_notes": "Kenmore 106.74259402 envelope is estimated. Low confidence. Method C: low confidence first version.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

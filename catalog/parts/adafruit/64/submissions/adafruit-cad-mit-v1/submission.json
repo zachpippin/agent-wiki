@@ -1,0 +1,46 @@
+{
+  "id": "adafruit-cad-mit-v1",
+  "part_id": "adafruit/64",
+  "version": "1.0.0",
+  "author": "Adafruit Industries",
+  "license": {
+    "spdx": "MIT",
+    "attribution": "Adafruit Industries",
+    "url": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/main/LICENSE"
+  },
+  "source_tier": "manufacturer_verified",
+  "method": "Converted from the MIT Adafruit CAD Parts STEP file. Logos and silkscreen are not relied on.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "Adafruit_CAD_Parts STEP converted with cascadio"
+  },
+  "bounding_box_mm": {
+    "width": 85.0,
+    "height": 55.0,
+    "depth": 9.7
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Half-size breadboard, 400 tie points dimension source",
+      "url": "https://www.robofactory.co.za/accessories/172-400-tp-solderless-breadboard-half-size.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh."
+    }
+  ],
+  "accuracy_notes": "Half-size breadboard envelope comes from the Adafruit CAD mesh. Measured mesh box is 85.0 x 55.0 x 9.7 mm. Confidence: approximate.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "square-d/qo140m200pc",
+  "manufacturer": {
+    "name": "Square D (Schneider Electric)",
+    "slug": "square-d"
+  },
+  "mpn": "QO140M200PC",
+  "mpn_slug": "qo140m200pc",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "QO 200 A load center",
+  "revision": null,
+  "aliases": [
+    "QO140M200PC",
+    "QO 200 A load center"
+  ],
+  "category": "electrical-panel",
+  "summary": "QO 200 A load center from Square D (Schneider Electric). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Square D (Schneider Electric) and QO 200 A load center are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Square D QO140M200PC envelope is estimated.",
+    "envelope_mm": {
+      "width": 390.0,
+      "height": 500.0,
+      "depth": 120.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 390.0,
+        "in": 15.354,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 500.0,
+        "in": 19.685,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 120.0,
+        "in": 4.724,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.se.com/us/en/work/support/resources-and-tools/cad-drawings/",
+      "https://images.salsify.com/image/upload/s--WsdIEzUC--/3192e68facb2b3c024ca1e777acc63b5b88e9f73.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "QO 200 A load center dimension source",
+      "url": "https://images.salsify.com/image/upload/s--WsdIEzUC--/3192e68facb2b3c024ca1e777acc63b5b88e9f73.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Square D QO140M200PC envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Square D QO140M200PC envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

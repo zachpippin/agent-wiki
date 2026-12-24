@@ -1,0 +1,77 @@
+{
+  "id": "generac/7043-g0070430",
+  "manufacturer": {
+    "name": "Generac",
+    "slug": "generac"
+  },
+  "mpn": "7043 (G0070430)",
+  "mpn_slug": "7043-g0070430",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Guardian 22 kW standby generator",
+  "revision": null,
+  "aliases": [
+    "7043 (G0070430)",
+    "Guardian 22 kW standby generator"
+  ],
+  "category": "standby-generator",
+  "summary": "Guardian 22 kW standby generator from Generac. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Generac and Guardian 22 kW standby generator are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Generac 7043 envelope is estimated pending the spec sheet check.",
+    "envelope_mm": {
+      "width": 1220.0,
+      "height": 700.0,
+      "depth": 640.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1220.0,
+        "in": 48.031,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 700.0,
+        "in": 27.559,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 640.0,
+        "in": 25.197,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.generac.com/industrial/tools-resources/engineering-resources/bim-documents/",
+      "https://www.generac.com/residential-products/standby-generators/gaseous/22kw-standby-generator-with-whole-house-switch-wifi-enabled-7043/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Guardian 22 kW standby generator dimension source",
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/22kw-standby-generator-with-whole-house-switch-wifi-enabled-7043/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Generac 7043 envelope is estimated pending the spec sheet check."
+    }
+  ],
+  "accuracy_notes": "Generac 7043 envelope is estimated pending the spec sheet check.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

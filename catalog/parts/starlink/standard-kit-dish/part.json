@@ -1,0 +1,76 @@
+{
+  "id": "starlink/standard-kit-dish",
+  "manufacturer": {
+    "name": "Starlink",
+    "slug": "starlink"
+  },
+  "mpn": "Standard kit dish",
+  "mpn_slug": "standard-kit-dish",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Standard kit dish",
+  "revision": null,
+  "aliases": [
+    "Standard kit dish",
+    "Standard kit dish"
+  ],
+  "category": "satellite-internet",
+  "summary": "Standard kit dish from Starlink. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Starlink and Standard kit dish are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Starlink dish envelope is estimated. Generation is not recorded. MPN is unverified.",
+    "envelope_mm": {
+      "width": 500.0,
+      "height": 300.0,
+      "depth": 40.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 500.0,
+        "in": 19.685,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 300.0,
+        "in": 11.811,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 40.0,
+        "in": 1.575,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://brdy.com/wp-content/uploads/BRDY-Starlink-Standard-Kit-V4-Specifications.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Standard kit dish dimension source",
+      "url": "https://brdy.com/wp-content/uploads/BRDY-Starlink-Standard-Kit-V4-Specifications.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Starlink dish envelope is estimated. Generation is not recorded. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Starlink dish envelope is estimated. Generation is not recorded. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

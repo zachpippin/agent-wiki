@@ -1,0 +1,82 @@
+{
+  "id": "tesla/1841000-x1-y",
+  "manufacturer": {
+    "name": "Tesla",
+    "slug": "tesla"
+  },
+  "mpn": "1841000-x1-y",
+  "mpn_slug": "1841000-x1-y",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Backup Gateway 3",
+  "revision": null,
+  "aliases": [
+    "1841000-x1-y",
+    "Backup Gateway 3"
+  ],
+  "category": "energy-gateway",
+  "summary": "Backup Gateway 3 from Tesla. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Tesla and Backup Gateway 3 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Tesla Gateway 3 datasheet lists 660 x 411 x 149 mm.",
+    "envelope_mm": {
+      "width": 411.0,
+      "height": 660.0,
+      "depth": 149.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 411.0,
+        "in": 16.181,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 660.0,
+        "in": 25.984,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 149.0,
+        "in": 5.866,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/0740/6501/9155/files/Gateway-3-Datasheet.pdf?v=1775654629"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Backup Gateway 3 dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/0740/6501/9155/files/Gateway-3-Datasheet.pdf?v=1775654629",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Tesla Gateway 3 datasheet lists 660 x 411 x 149 mm."
+    }
+  ],
+  "accuracy_notes": "Tesla Gateway 3 datasheet lists 660 x 411 x 149 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "1841000-x1-y",
+    "status": "verified_family",
+    "notes": "1841000-x1-y",
+    "source_url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/Gateway/3/en-us/GUID-B5A9B55D-F8AF-4F12-8A2B-CAD5CD5729FE.html"
+  }
+}

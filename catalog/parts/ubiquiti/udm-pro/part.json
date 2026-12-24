@@ -1,0 +1,76 @@
+{
+  "id": "ubiquiti/udm-pro",
+  "manufacturer": {
+    "name": "Ubiquiti",
+    "slug": "ubiquiti"
+  },
+  "mpn": "UDM-Pro",
+  "mpn_slug": "udm-pro",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "UniFi Dream Machine Pro",
+  "revision": null,
+  "aliases": [
+    "UDM-Pro",
+    "UniFi Dream Machine Pro"
+  ],
+  "category": "network-gateway",
+  "summary": "UniFi Dream Machine Pro from Ubiquiti. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Ubiquiti and UniFi Dream Machine Pro are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "UDM-Pro is a 1U rack gateway. Envelope is approximate.",
+    "envelope_mm": {
+      "width": 442.0,
+      "height": 44.0,
+      "depth": 285.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 442.0,
+        "in": 17.402,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 44.0,
+        "in": 1.732,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 285.0,
+        "in": 11.22,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "UniFi Dream Machine Pro dimension source",
+      "url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "UDM-Pro is a 1U rack gateway. Envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "UDM-Pro is a 1U rack gateway. Envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "a-o-smith/hptu-50n",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: cylinder.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 560.0,
+    "height": 1600.0,
+    "depth": 560.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Voltex hybrid heat pump water heater, 50 gal dimension source",
+      "url": "http://waterheatertimer.org/pdf/AO-smith-heat-pump-spec-sheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "A. O. Smith HPTU-50N envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "A. O. Smith HPTU-50N envelope is estimated. Measured mesh box is 560.0 x 1600.0 x 560.0 mm. Confidence: estimated.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

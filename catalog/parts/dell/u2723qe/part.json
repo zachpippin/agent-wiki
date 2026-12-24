@@ -1,0 +1,76 @@
+{
+  "id": "dell/u2723qe",
+  "manufacturer": {
+    "name": "Dell",
+    "slug": "dell"
+  },
+  "mpn": "U2723QE",
+  "mpn_slug": "u2723qe",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "UltraSharp 27 4K USB-C Hub Monitor",
+  "revision": null,
+  "aliases": [
+    "U2723QE",
+    "UltraSharp 27 4K USB-C Hub Monitor"
+  ],
+  "category": "monitor",
+  "summary": "UltraSharp 27 4K USB-C Hub Monitor from Dell. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Dell and UltraSharp 27 4K USB-C Hub Monitor are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm.",
+    "envelope_mm": {
+      "width": 611.44,
+      "height": 385.18,
+      "depth": 185.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 611.44,
+        "in": 24.072,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 385.18,
+        "in": 15.165,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 185.0,
+        "in": 7.283,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://wcctv.co.za/wp-content/uploads/2024/01/Dell-U2723QE.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "UltraSharp 27 4K USB-C Hub Monitor dimension source",
+      "url": "https://wcctv.co.za/wp-content/uploads/2024/01/Dell-U2723QE.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm."
+    }
+  ],
+  "accuracy_notes": "Dell U2723QE with stand compressed is 611.44 x 385.18 x 185.00 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

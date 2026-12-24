@@ -1,0 +1,76 @@
+{
+  "id": "arduino/abx00028",
+  "manufacturer": {
+    "name": "Arduino",
+    "slug": "arduino"
+  },
+  "mpn": "ABX00028",
+  "mpn_slug": "abx00028",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Nano Every",
+  "revision": null,
+  "aliases": [
+    "ABX00028",
+    "Nano Every"
+  ],
+  "category": "dev-board",
+  "summary": "Nano Every from Arduino. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Arduino and Nano Every are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Nano Every envelope is approximate.",
+    "envelope_mm": {
+      "width": 45.0,
+      "height": 7.0,
+      "depth": 18.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 45.0,
+        "in": 1.772,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 7.0,
+        "in": 0.276,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 18.0,
+        "in": 0.709,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.alldatasheet.net/datasheet-pdf/pdf/1695600/ARDUINO/ABX00028.html"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Nano Every dimension source",
+      "url": "https://www.alldatasheet.net/datasheet-pdf/pdf/1695600/ARDUINO/ABX00028.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Nano Every envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Nano Every envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

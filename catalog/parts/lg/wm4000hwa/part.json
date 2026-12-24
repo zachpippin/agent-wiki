@@ -1,0 +1,76 @@
+{
+  "id": "lg/wm4000hwa",
+  "manufacturer": {
+    "name": "LG",
+    "slug": "lg"
+  },
+  "mpn": "WM4000HWA",
+  "mpn_slug": "wm4000hwa",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Front load washer, 4.5 cu ft",
+  "revision": null,
+  "aliases": [
+    "WM4000HWA",
+    "Front load washer, 4.5 cu ft"
+  ],
+  "category": "laundry",
+  "summary": "Front load washer, 4.5 cu ft from LG. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "LG and Front load washer, 4.5 cu ft are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "LG WM4000HWA envelope is approximate.",
+    "envelope_mm": {
+      "width": 686.0,
+      "height": 984.0,
+      "depth": 796.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 686.0,
+        "in": 27.008,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 984.0,
+        "in": 38.74,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 796.0,
+        "in": 31.339,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.lg.com/us/business/download/resources/CT00021979/WM4000H_A_LG_Pro_Builder_Spec_Sheet_093025%5B20251010_214127%5D.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Front load washer, 4.5 cu ft dimension source",
+      "url": "https://www.lg.com/us/business/download/resources/CT00021979/WM4000H_A_LG_Pro_Builder_Spec_Sheet_093025%5B20251010_214127%5D.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "LG WM4000HWA envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "LG WM4000HWA envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ge/jp328sk2ss",
+  "manufacturer": {
+    "name": "GE",
+    "slug": "ge"
+  },
+  "mpn": "JP328SK2SS",
+  "mpn_slug": "jp328sk2ss",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "30 in electric coil cooktop",
+  "revision": null,
+  "aliases": [
+    "JP328SK2SS",
+    "30 in electric coil cooktop"
+  ],
+  "category": "cooking",
+  "summary": "30 in electric coil cooktop from GE. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GE and 30 in electric coil cooktop are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GE JP328SK2SS cooktop envelope is estimated.",
+    "envelope_mm": {
+      "width": 762.0,
+      "height": 80.0,
+      "depth": 533.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 762.0,
+        "in": 30.0,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 80.0,
+        "in": 3.15,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 533.0,
+        "in": 20.984,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://linqcdn.avbportal.com/documents/8f78a18e-d850-402d-9cb6-853ea271e948.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "30 in electric coil cooktop dimension source",
+      "url": "https://linqcdn.avbportal.com/documents/8f78a18e-d850-402d-9cb6-853ea271e948.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "GE JP328SK2SS cooktop envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "GE JP328SK2SS cooktop envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

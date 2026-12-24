@@ -1,0 +1,76 @@
+{
+  "id": "arduino/a000067",
+  "manufacturer": {
+    "name": "Arduino",
+    "slug": "arduino"
+  },
+  "mpn": "A000067",
+  "mpn_slug": "a000067",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Mega 2560 Rev3",
+  "revision": null,
+  "aliases": [
+    "A000067",
+    "Mega 2560 Rev3"
+  ],
+  "category": "dev-board",
+  "summary": "Mega 2560 Rev3 from Arduino. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Arduino and Mega 2560 Rev3 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Mega 2560 envelope is approximate.",
+    "envelope_mm": {
+      "width": 101.6,
+      "height": 14.0,
+      "depth": 53.3
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 101.6,
+        "in": 4.0,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 14.0,
+        "in": 0.551,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 53.3,
+        "in": 2.098,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Mega 2560 Rev3 dimension source",
+      "url": "https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Mega 2560 envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Mega 2560 envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

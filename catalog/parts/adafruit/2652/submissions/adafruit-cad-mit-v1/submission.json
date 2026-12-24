@@ -1,0 +1,46 @@
+{
+  "id": "adafruit-cad-mit-v1",
+  "part_id": "adafruit/2652",
+  "version": "1.0.0",
+  "author": "Adafruit Industries",
+  "license": {
+    "spdx": "MIT",
+    "attribution": "Adafruit Industries",
+    "url": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/main/LICENSE"
+  },
+  "source_tier": "manufacturer_verified",
+  "method": "Converted from the MIT Adafruit CAD Parts STEP file. Logos and silkscreen are not relied on.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "Adafruit_CAD_Parts STEP converted with cascadio"
+  },
+  "bounding_box_mm": {
+    "width": 17.78,
+    "height": 19.05,
+    "depth": 2.97
+  },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "BME280 breakout dimension source",
+      "url": "https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout/downloads",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission."
+    }
+  ],
+  "accuracy_notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission. Measured mesh box is 17.78 x 19.05 x 2.97 mm. Confidence: verified.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

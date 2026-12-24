@@ -1,0 +1,76 @@
+{
+  "id": "qcells/q.peak-duo-blk-ml-g10plus",
+  "manufacturer": {
+    "name": "Qcells",
+    "slug": "qcells"
+  },
+  "mpn": "Q.PEAK DUO BLK ML-G10+",
+  "mpn_slug": "q.peak-duo-blk-ml-g10plus",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Q.PEAK DUO BLK ML-G10+",
+  "revision": null,
+  "aliases": [
+    "Q.PEAK DUO BLK ML-G10+",
+    "Q.PEAK DUO BLK ML-G10+"
+  ],
+  "category": "solar-panel",
+  "summary": "Q.PEAK DUO BLK ML-G10+ from Qcells. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Qcells and Q.PEAK DUO BLK ML-G10+ are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Qcells ML-G10+ envelope is approximate. MPN is an unverified series.",
+    "envelope_mm": {
+      "width": 1134.0,
+      "height": 1722.0,
+      "depth": 30.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1134.0,
+        "in": 44.646,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1722.0,
+        "in": 67.795,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://enphase.com/download/qcells-qpeak-duo-data-sheet"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Q.PEAK DUO BLK ML-G10+ dimension source",
+      "url": "https://enphase.com/download/qcells-qpeak-duo-data-sheet",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Qcells ML-G10+ envelope is approximate. MPN is an unverified series."
+    }
+  ],
+  "accuracy_notes": "Qcells ML-G10+ envelope is approximate. MPN is an unverified series.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

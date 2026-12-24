@@ -1,0 +1,76 @@
+{
+  "id": "epal/epal-1",
+  "manufacturer": {
+    "name": "EPAL",
+    "slug": "epal"
+  },
+  "mpn": "EPAL 1",
+  "mpn_slug": "epal-1",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Euro pallet EPAL 1 (1200 x 800 x 144 mm)",
+  "revision": null,
+  "aliases": [
+    "EPAL 1",
+    "Euro pallet EPAL 1 (1200 x 800 x 144 mm)"
+  ],
+  "category": "standard-logistics",
+  "summary": "Euro pallet EPAL 1 (1200 x 800 x 144 mm) from EPAL. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "EPAL and Euro pallet EPAL 1 (1200 x 800 x 144 mm) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "EPAL 1 is 1200 x 800 x 144 mm.",
+    "envelope_mm": {
+      "width": 1200.0,
+      "height": 144.0,
+      "depth": 800.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1200.0,
+        "in": 47.244,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 144.0,
+        "in": 5.669,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 800.0,
+        "in": 31.496,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.sizemarker.com/dimensions/euro-pallet-dimensions"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Euro pallet EPAL 1 (1200 x 800 x 144 mm) dimension source",
+      "url": "https://www.sizemarker.com/dimensions/euro-pallet-dimensions",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "EPAL 1 is 1200 x 800 x 144 mm."
+    }
+  ],
+  "accuracy_notes": "EPAL 1 is 1200 x 800 x 144 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "enphase/iqbattery-5p-1p-na",
+  "manufacturer": {
+    "name": "Enphase",
+    "slug": "enphase"
+  },
+  "mpn": "IQBATTERY-5P-1P-NA",
+  "mpn_slug": "iqbattery-5p-1p-na",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "IQ Battery 5P",
+  "revision": null,
+  "aliases": [
+    "IQBATTERY-5P-1P-NA",
+    "IQ Battery 5P"
+  ],
+  "category": "home-battery",
+  "summary": "IQ Battery 5P from Enphase. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Enphase and IQ Battery 5P are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Enphase IQ Battery 5P envelope is estimated pending the drawing check.",
+    "envelope_mm": {
+      "width": 550.0,
+      "height": 700.0,
+      "depth": 180.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 550.0,
+        "in": 21.654,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 700.0,
+        "in": 27.559,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://enphase.com/media/20450"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "IQ Battery 5P dimension source",
+      "url": "https://enphase.com/media/20450",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Enphase IQ Battery 5P envelope is estimated pending the drawing check."
+    }
+  ],
+  "accuracy_notes": "Enphase IQ Battery 5P envelope is estimated pending the drawing check.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ge/powermark-gold-load-center",
+  "manufacturer": {
+    "name": "GE (ABB)",
+    "slug": "ge"
+  },
+  "mpn": "PowerMark Gold load center",
+  "mpn_slug": "powermark-gold-load-center",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "PowerMark Gold load center",
+  "revision": null,
+  "aliases": [
+    "PowerMark Gold load center",
+    "PowerMark Gold load center"
+  ],
+  "category": "electrical-panel",
+  "summary": "PowerMark Gold load center from GE (ABB). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GE (ABB) and PowerMark Gold load center are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown.",
+    "envelope_mm": {
+      "width": 360.0,
+      "height": 500.0,
+      "depth": 110.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 360.0,
+        "in": 14.173,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 500.0,
+        "in": 19.685,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 110.0,
+        "in": 4.331,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.homedepot.com/catalog/pdfImages/ec/ec78b85f-424d-4fb1-b0d1-6c656c16eb92.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "PowerMark Gold load center dimension source",
+      "url": "https://www.homedepot.com/catalog/pdfImages/ec/ec78b85f-424d-4fb1-b0d1-6c656c16eb92.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown."
+    }
+  ],
+  "accuracy_notes": "GE PowerMark Gold envelope is estimated. Exact model is unknown. Method C: low confidence first version.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

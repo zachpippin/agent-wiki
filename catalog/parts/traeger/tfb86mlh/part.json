@@ -1,0 +1,82 @@
+{
+  "id": "traeger/tfb86mlh",
+  "manufacturer": {
+    "name": "Traeger",
+    "slug": "traeger"
+  },
+  "mpn": "TFB86MLH",
+  "mpn_slug": "tfb86mlh",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Woodridge pellet grill",
+  "revision": null,
+  "aliases": [
+    "TFB86MLH",
+    "Woodridge pellet grill"
+  ],
+  "category": "grill",
+  "summary": "Woodridge pellet grill from Traeger. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Traeger and Woodridge pellet grill are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Traeger Woodridge envelope is estimated. Low confidence. Family MPN.",
+    "envelope_mm": {
+      "width": 1200.0,
+      "height": 1200.0,
+      "depth": 600.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1200.0,
+        "in": 47.244,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1200.0,
+        "in": 47.244,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 600.0,
+        "in": 23.622,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://support.traeger.com/hc/en-us/articles/34496035981467-Woodridge-Support-Guide"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Woodridge pellet grill dimension source",
+      "url": "https://support.traeger.com/hc/en-us/articles/34496035981467-Woodridge-Support-Guide",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Traeger Woodridge envelope is estimated. Low confidence. Family MPN."
+    }
+  ],
+  "accuracy_notes": "Traeger Woodridge envelope is estimated. Low confidence. Family MPN. Method C: low confidence first version.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "TFB86MLH",
+    "status": "verified_family",
+    "notes": "TFB86MLH",
+    "source_url": "https://www.theapplianceadvantage.com/product/traeger-woodridge-black-freestanding-pellet-grill-tfb86mlh-1703803"
+  }
+}
