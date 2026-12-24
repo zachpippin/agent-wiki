@@ -1,6 +1,6 @@
 {
   "id": "8020/1010",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "80/20",
     "slug": "8020"
@@ -17,7 +17,7 @@
     "Series 10 1.00 x 1.00 in T-slotted profile (1010)"
   ],
   "category": "extrusion-profile",
-  "summary": "Series 10 1.00 x 1.00 in T-slotted profile (1010) from 80/20. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "80/20 1010 T-slot profile, 25.4 mm square, with four open T-slots, center bore, and align grooves. This mesh is a 1000 mm sample length.",
   "unofficial": true,
   "trademark_disclaimer": "80/20 and Series 10 1.00 x 1.00 in T-slotted profile (1010) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -78,7 +78,7 @@
       "notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length."
     }
   ],
-  "accuracy_notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length.",
+  "accuracy_notes": "80/20 1010 T-slot profile, 25.4 mm square, with four open T-slots, center bore, and align grooves. This mesh is a 1000 mm sample length.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]

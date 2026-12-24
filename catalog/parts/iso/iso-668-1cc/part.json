@@ -1,6 +1,6 @@
 {
   "id": "iso/iso-668-1cc",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "ISO (standard)",
     "slug": "iso"
@@ -17,7 +17,7 @@
     "20 ft dry shipping container"
   ],
   "category": "standard-logistics",
-  "summary": "20 ft dry shipping container from ISO (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "ISO 668 1CC 20 ft dry container, 6058 x 2438 x 2591 mm, with corrugated sides, corner castings, and rear doors. No carrier logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "ISO (standard) and 20 ft dry shipping container are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -70,7 +70,7 @@
       "notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm."
     }
   ],
-  "accuracy_notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm.",
+  "accuracy_notes": "ISO 668 1CC 20 ft dry container, 6058 x 2438 x 2591 mm, with corrugated sides, corner castings, and rear doors. No carrier logo is modeled.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ],

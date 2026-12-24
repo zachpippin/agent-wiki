@@ -9,20 +9,20 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: pallet.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch1.py"
   },
   "bounding_box_mm": {
     "width": 1219.0,
@@ -40,7 +40,7 @@
       "notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate."
     }
   ],
-  "accuracy_notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate. Measured mesh box is 1219.0 x 140.0 x 1016.0 mm. Confidence: approximate.",
+  "accuracy_notes": "GMA 48 x 40 in pallet with deck boards, three stringers, and bottom boards. Height is the catalog 140 mm record.",
   "vote_issue": 55,
   "optimize_hook": "scripts/optimize.py"
 }

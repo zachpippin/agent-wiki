@@ -9,20 +9,20 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch1.py"
   },
   "bounding_box_mm": {
     "width": 6058.0,
@@ -40,7 +40,7 @@
       "notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm."
     }
   ],
-  "accuracy_notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm. Measured mesh box is 6058.0 x 2591.0 x 2438.0 mm. Confidence: verified.",
+  "accuracy_notes": "ISO 668 1CC 20 ft dry container, 6058 x 2438 x 2591 mm, with corrugated sides, corner castings, and rear doors. No carrier logo is modeled.",
   "vote_issue": 63,
   "optimize_hook": "scripts/optimize.py"
 }

@@ -1,6 +1,6 @@
 {
   "id": "skf/608-2z",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "SKF",
     "slug": "skf"
@@ -17,7 +17,7 @@
     "608-2Z deep groove ball bearing"
   ],
   "category": "bearing",
-  "summary": "608-2Z deep groove ball bearing from SKF. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Shielded 608-2Z bearing with 22 mm outer diameter, 8 mm bore, 7 mm width, races, balls, and both shields. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "SKF and 608-2Z deep groove ball bearing are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -70,7 +70,7 @@
       "notes": "SKF 608-2Z is 22 mm outside diameter, 8 mm bore, and 7 mm wide. The bore is omitted in this first mesh."
     }
   ],
-  "accuracy_notes": "SKF 608-2Z is 22 mm outside diameter, 8 mm bore, and 7 mm wide. The bore is omitted in this first mesh.",
+  "accuracy_notes": "Shielded 608-2Z bearing with 22 mm outer diameter, 8 mm bore, 7 mm width, races, balls, and both shields. No logo is modeled.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]

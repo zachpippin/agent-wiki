@@ -33,7 +33,7 @@ def main():
     meshes = [obj for obj in bpy.context.scene.objects if obj.type == "MESH"]
     mins, maxs = world_bbox(meshes)
     center = (mins + maxs) * 0.5
-    extent = max((maxs - mins).length, 0.2)
+    extent = max((maxs - mins).length, 0.01)
 
     scene = bpy.context.scene
     scene.render.engine = "BLENDER_EEVEE"
@@ -50,6 +50,8 @@ def main():
 
     cam_data = bpy.data.cameras.new("cam")
     cam_data.lens = 50
+    cam_data.clip_start = max(extent * 0.01, 0.0001)
+    cam_data.clip_end = max(extent * 20.0, 10.0)
     cam = bpy.data.objects.new("cam", cam_data)
     bpy.context.collection.objects.link(cam)
     scene.camera = cam
@@ -57,8 +59,8 @@ def main():
     cam.rotation_euler = (center - cam.location).to_track_quat("-Z", "Y").to_euler()
 
     light = bpy.data.lights.new("key", "AREA")
-    light.energy = 250
-    light.size = 2.0
+    light.energy = max(40.0, 250.0 * extent)
+    light.size = max(extent, 0.05)
     light_obj = bpy.data.objects.new("key", light)
     bpy.context.collection.objects.link(light_obj)
     light_obj.location = center + Vector((extent, -extent, extent))
