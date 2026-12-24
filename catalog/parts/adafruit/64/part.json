@@ -16,7 +16,7 @@
     "Half-size breadboard, 400 tie points"
   ],
   "category": "prototyping",
-  "summary": "Half-size breadboard, 400 tie points from Adafruit. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Half-size breadboard, 400 tie points from Adafruit. The catalog mesh is a conversion of the MIT Adafruit CAD Parts STEP file.",
   "unofficial": true,
   "trademark_disclaimer": "Adafruit and Half-size breadboard, 400 tie points are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

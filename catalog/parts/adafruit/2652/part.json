@@ -16,7 +16,7 @@
     "BME280 breakout"
   ],
   "category": "sensor",
-  "summary": "BME280 breakout from Adafruit. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "BME280 breakout from Adafruit. The catalog mesh is a conversion of the MIT Adafruit CAD Parts STEP file.",
   "unofficial": true,
   "trademark_disclaimer": "Adafruit and BME280 breakout are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
