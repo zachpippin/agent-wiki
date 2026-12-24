@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -39,13 +40,22 @@ def github_request(method: str, url: str, token: str, body: dict | None = None):
             "Content-Type": "application/json",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            payload = json.loads(resp.read().decode() or "null")
-            link = resp.headers.get("Link") or ""
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode()
-        raise RuntimeError(f"{method} {url} failed: {exc.code} {detail}") from exc
+    last_error = None
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                payload = json.loads(resp.read().decode() or "null")
+                link = resp.headers.get("Link") or ""
+            break
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode()
+            last_error = RuntimeError(f"{method} {url} failed: {exc.code} {detail}")
+            if exc.code == 403 and "secondary rate limit" in detail and attempt < 5:
+                time.sleep(30 * (attempt + 1))
+                continue
+            raise last_error from exc
+    else:
+        raise last_error
     next_url = None
     for part in link.split(","):
         if 'rel="next"' in part:
@@ -158,6 +168,7 @@ def main():
             write_vote_issue(part_dir, submission_id, number)
             by_title[title] = number
             opened.append(f"{key}: opened #{number}")
+            time.sleep(2)
     for line in skipped + reused + opened:
         print(line)
     print(f"skipped {len(skipped)}, reused {len(reused)}, opened {len(opened)}")
