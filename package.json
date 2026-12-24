@@ -6,7 +6,7 @@
   "scripts": {
     "validate": "python3 scripts/validate.py",
     "score": "python3 scripts/score.py",
-    "build": "python3 scripts/build_site.py",
+    "build": "python3 scripts/build_site.py && rm -rf public && mkdir -p public && cp -a dist/. public/",
     "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
   }
 }

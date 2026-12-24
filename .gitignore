@@ -1,6 +1,7 @@
 uploads/
 node_modules/
 dist/
+public/
 .venv/
 __pycache__/
 *.pyc
