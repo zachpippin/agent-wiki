@@ -1,6 +1,6 @@
 {
   "id": "epal/epal-1",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "EPAL",
     "slug": "epal"
@@ -17,7 +17,7 @@
     "Euro pallet EPAL 1 (1200 x 800 x 144 mm)"
   ],
   "category": "standard-logistics",
-  "summary": "Euro pallet EPAL 1 (1200 x 800 x 144 mm) from EPAL. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "EPAL 1 pallet built from the standard deck boards, stringers, blocks, and bottom boards. Overall size 1200 x 800 x 144 mm. No EPAL mark is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "EPAL and Euro pallet EPAL 1 (1200 x 800 x 144 mm) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -70,7 +70,7 @@
       "notes": "EPAL 1 is 1200 x 800 x 144 mm."
     }
   ],
-  "accuracy_notes": "EPAL 1 is 1200 x 800 x 144 mm.",
+  "accuracy_notes": "EPAL 1 pallet built from the standard deck boards, stringers, blocks, and bottom boards. Overall size 1200 x 800 x 144 mm. No EPAL mark is modeled.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]

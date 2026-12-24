@@ -9,20 +9,20 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method A. Shape class: extrusion.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch1.py"
   },
   "bounding_box_mm": {
     "width": 25.4,
@@ -40,7 +40,7 @@
       "notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length."
     }
   ],
-  "accuracy_notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length. Measured mesh box is 25.4 x 25.4 x 1000.0 mm. Confidence: verified.",
+  "accuracy_notes": "80/20 1010 T-slot profile, 25.4 mm square, with four open T-slots, center bore, and align grooves. This mesh is a 1000 mm sample length.",
   "vote_issue": 13,
   "optimize_hook": "scripts/optimize.py"
 }

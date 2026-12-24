@@ -8,16 +8,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "8020/1010",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 13,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/13",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -26,31 +26,31 @@
             "dimensions": {
               "measured_extents_mm": {
                 "x": 25.39999969303608,
-                "y": 25.39999969303608,
+                "y": 25.400043465197086,
                 "z": 1000.0,
                 "sorted": [
                   25.39999969303608,
-                  25.39999969303608,
+                  25.400043465197086,
                   1000.0
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 8.056795778797276e-09
+              "mean_relative_error": 5.744378084898621e-07
             },
             "units": {
               "units_guess": "m",
               "longest_edge": 1.0
             },
             "validity": {
-              "triangles": 12,
-              "vertices": 8,
-              "watertight": true,
+              "triangles": 2284,
+              "vertices": 4148,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 0.0006451599844062329
+              "volume": null
             },
             "budget": {
-              "triangles": 12,
-              "glb_bytes": 980
+              "triangles": 2284,
+              "glb_bytes": 148660
             },
             "provenance": {
               "sources": 1
@@ -64,28 +64,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 980,
-              "sha256": "10fda1fe588bbfa69b97e7aca8da413af08b3b9f593995ea5501ad19c79b87a1"
+              "bytes": 148660,
+              "sha256": "0823ae22d43d703caa12e82d7a51e0957a02ac78d5c1a6b12b4c86e3db63845e"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 684,
-              "sha256": "080e3b988d7c376c78fb9576c17102427297c1aaf6523b12efa2c91a6f646e35"
+              "bytes": 114284,
+              "sha256": "ca1deb261ca8372bc2e2631bb8a4c1d82d08265fdab2b5619aef70e0e3b601c4"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 806,
-              "sha256": "9da3cad2e8d862646d99328659e58b76cbd0e533b57d5f94d2d1bafc2dc477bc"
+              "bytes": 183544,
+              "sha256": "fa31844ac54ca7eab748ea6c5b39d3200b8a21896b523857d6acc6e54f15721b"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 4872,
-              "sha256": "0ccc35aba03c9ac95b59bb3a3ebdee32440b6c7f69deb734f03003091627e85b"
+              "bytes": 1179415,
+              "sha256": "6c052c876c0046ccef3e7b17f90891c5e956d899a3c4cd1c001e57dd17724c9f"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]
@@ -2589,16 +2589,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "epal/epal-1",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 42,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/42",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -2623,15 +2623,15 @@
               "longest_edge": 1.2000000476837158
             },
             "validity": {
-              "triangles": 24,
-              "vertices": 16,
-              "watertight": true,
+              "triangles": 880,
+              "vertices": 1920,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 0.06220799428367568
+              "volume": null
             },
             "budget": {
-              "triangles": 24,
-              "glb_bytes": 1232
+              "triangles": 880,
+              "glb_bytes": 75832
             },
             "provenance": {
               "sources": 1
@@ -2645,28 +2645,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1232,
-              "sha256": "3ee6ec47450a9a4cd7866b2f1c8d108e784a75930e5d1ba2535c90ce75d7eee3"
+              "bytes": 75832,
+              "sha256": "4e8ea51084edaf5ce4b022b07683ec24da38a90d88897c10e514a19cbcf071af"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 1284,
-              "sha256": "2d21a8dcf86d4aa3191029d7af98cf281ba8e806a21dc38388f62bfa4ab58d6e"
+              "bytes": 44084,
+              "sha256": "e6cbcb0fb36075c734f3be46bfcbf39d73f14680405f326083e4d95457c0a113"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 1241,
-              "sha256": "eece67441d64545aaf5d0a76f68f407a5c2ad84f9d5ca1b388115e3a5005c666"
+              "bytes": 80712,
+              "sha256": "227de309f03ee4143df629f1abd2fd802ea682b96da726bd03400f5b4713f0a7"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 4267,
-              "sha256": "44a1d33335cb3a188e48dce91874083e56b87aa9f17151261999db25faa8b545"
+              "bytes": 1244816,
+              "sha256": "15f991b66544b63d7a7fb7e7429752c65e02944850fcd5a9b6602e5c6185569e"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]
@@ -3746,16 +3746,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "gma/gma-48x40",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 55,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/55",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -3780,15 +3780,15 @@
               "longest_edge": 1.218999981880188
             },
             "validity": {
-              "triangles": 24,
-              "vertices": 16,
-              "watertight": true,
+              "triangles": 572,
+              "vertices": 1248,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 0.07802575919906123
+              "volume": null
             },
             "budget": {
-              "triangles": 24,
-              "glb_bytes": 1232
+              "triangles": 572,
+              "glb_bytes": 49576
             },
             "provenance": {
               "sources": 1
@@ -3802,28 +3802,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 1232,
-              "sha256": "cd7bc0ca94b0ce3fad1b3f58b8ac8a173ec3b094f1cbd82f41d56491bd33817e"
+              "bytes": 49576,
+              "sha256": "8d6e0ce527552d9634021b7d70ce78bb7d4804f8a9d40a1c9d199dca7976a62c"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 1284,
-              "sha256": "646a93e96d92e138b9927f474e53e3dc5eb84f5b71e791661e8a13f664767e7a"
+              "bytes": 28684,
+              "sha256": "37d1e5a30e79810e63db7b1bd0072d04b6a9d4cb74823fe9d59f9625a28be27c"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 1241,
-              "sha256": "e07178e68771429d23720514dc2a8c56f8f383c6e151c9e7cb8dfd23d834a0b2"
+              "bytes": 52068,
+              "sha256": "c43442e9766e5f7c424512bfa993cbde90118831ecaeed6a63f5cb420df643bf"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 4337,
-              "sha256": "f02b08daddd902fa8c2006557c11ac648e50d4f44646f0db55bc19bf38daa4fe"
+              "bytes": 1270268,
+              "sha256": "3169a2bb2981b755f8a06f90beea5f1ffb530ac3a9be0bac87e7b2791ac0e474"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]
@@ -4369,16 +4369,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "iso/iso-668-1cc",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 63,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/63",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -4403,15 +4403,15 @@
               "longest_edge": 6.058000087738037
             },
             "validity": {
-              "triangles": 12,
-              "vertices": 8,
-              "watertight": true,
+              "triangles": 38352,
+              "vertices": 28408,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 38.267526932558404
+              "volume": null
             },
             "budget": {
-              "triangles": 12,
-              "glb_bytes": 992
+              "triangles": 38352,
+              "glb_bytes": 1157072
             },
             "provenance": {
               "sources": 1
@@ -4425,28 +4425,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 992,
-              "sha256": "3b359c747fc152fee8ec95ff84e1f32a29435899d219319bee4d1ba3e48dcb54"
+              "bytes": 1157072,
+              "sha256": "476cbfe4474ec7900c6ca4ab92fbe9fb3a5e06d79db86bf769f4477b5d862cfc"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 684,
-              "sha256": "ae89621f83153221625f38f32915a205008b03e24634f81b4d573d739ef119d7"
+              "bytes": 1917684,
+              "sha256": "fd9d958233dd875f81a2064cc67e5596640e1d2c1ff98c4e93748c2acbf00b54"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 806,
-              "sha256": "b64c09ff2addd56dec0f70bfb411311cc3f05b2ccc8e06710dc5d364b672831f"
+              "bytes": 1820170,
+              "sha256": "b3c076a8389d65446303357b711712a3e139bb2ce919493559ccc4f9ab2a4da2"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 4355,
-              "sha256": "4edaed4eefd3cebde2b5290e759c240aaa855a7129d5fe1d9bbe992d79e87a93"
+              "bytes": 1225016,
+              "sha256": "0a6ea6ec47707feba8d889ccc217c4688f99b8f4d6dbbbbd6dbac15f7211bf5e"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]
@@ -5259,16 +5259,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "phoenix-contact/1207650",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 73,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/73",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -5276,32 +5276,32 @@
           "details": {
             "dimensions": {
               "measured_extents_mm": {
-                "x": 35.00000014901161,
-                "y": 7.499999832361937,
-                "z": 500.0,
+                "x": 500.0,
+                "y": 7.500000298023224,
+                "z": 35.00000014901161,
                 "sorted": [
-                  7.499999832361937,
+                  7.500000298023224,
                   35.00000014901161,
                   500.0
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 8.8697388058617e-09
+              "mean_relative_error": 1.4664634825691343e-08
             },
             "units": {
               "units_guess": "m",
               "longest_edge": 0.5
             },
             "validity": {
-              "triangles": 12,
-              "vertices": 8,
-              "watertight": true,
+              "triangles": 2768,
+              "vertices": 4459,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 0.00013124999762512742
+              "volume": null
             },
             "budget": {
-              "triangles": 12,
-              "glb_bytes": 980
+              "triangles": 2768,
+              "glb_bytes": 162064
             },
             "provenance": {
               "sources": 1
@@ -5315,28 +5315,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 980,
-              "sha256": "c3841ba0e47823f1604226c8f1dc62c182e206c4b2ae5b7a16171a1553bad5dd"
+              "bytes": 162064,
+              "sha256": "3ef03fc522aadfc201e876772e4a65311ff657ade3bae760e1e8cc9ddcb5e103"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 684,
-              "sha256": "9ff15f0bab3bd47895ebc81414ecd630e65d718d12c38dc74c04bdb6b1e46016"
+              "bytes": 138484,
+              "sha256": "6f3eae2906a8c7c19f6132db67eaf553855204e43e8e663c377bab6255615b65"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 806,
-              "sha256": "299eb96d1906d8839d5afc568f2c283a111270408b60e5a18023cff206797c50"
+              "bytes": 203298,
+              "sha256": "2168e9a63580f399bc4885729bd2ba7aa207a8baeb767f22a3898700e8b8a8a6"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 5082,
-              "sha256": "d38f7af1ab0ffaccaa05399c90d05dbc19854abf9ab5a56aac4f49417916a59a"
+              "bytes": 1203778,
+              "sha256": "49798aa20b4ce0e9bbd6b395c89f74259c3da7b2908c12bd25a65dd83276b314"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]
@@ -7128,16 +7128,16 @@
           "id": "agent-wiki-procedural-v1",
           "part_id": "skf/608-2z",
           "source_tier": "community",
-          "automated_score": 97.0,
+          "automated_score": 94.0,
           "vote_issue": 96,
           "vote_url": "https://github.com/zachpippin/agent-wiki/issues/96",
           "vote_count": 0,
           "vote_score": 0.0,
-          "rank_score": 72.75,
+          "rank_score": 70.5,
           "components": {
             "dimension_accuracy": 100.0,
             "scale_unit_sanity": 100.0,
-            "mesh_validity": 100.0,
+            "mesh_validity": 80.0,
             "budget": 100.0,
             "provenance": 80.0,
             "metadata": 100.0
@@ -7146,31 +7146,31 @@
             "dimensions": {
               "measured_extents_mm": {
                 "x": 21.99999988079071,
-                "y": 7.000000216066838,
+                "y": 7.000000216066837,
                 "z": 21.99999988079071,
                 "sorted": [
-                  7.000000216066838,
+                  7.000000216066837,
                   21.99999988079071,
                   21.99999988079071
                 ]
               },
               "ground_truth": "declared_submission_box",
-              "mean_relative_error": 1.3901299770753823e-08
+              "mean_relative_error": 1.390129972845961e-08
             },
             "units": {
               "units_guess": "m",
               "longest_edge": 0.02199999988079071
             },
             "validity": {
-              "triangles": 128,
-              "vertices": 66,
-              "watertight": true,
+              "triangles": 10296,
+              "vertices": 7733,
+              "watertight": false,
               "winding_consistent": true,
-              "volume": 2.64386417730682e-06
+              "volume": null
             },
             "budget": {
-              "triangles": 128,
-              "glb_bytes": 3152
+              "triangles": 10296,
+              "glb_bytes": 316368
             },
             "provenance": {
               "sources": 1
@@ -7184,28 +7184,28 @@
             "glb": {
               "path": "model.glb",
               "exists": true,
-              "bytes": 3152,
-              "sha256": "ebfd0ad46a8dbbe9ed0f9f32dee571938f87ec0a45b987627b7f0590cc7a5e1e"
+              "bytes": 316368,
+              "sha256": "9885d9d2a333b4bb5a2ffa93f2dc58ee11b4cedc516ddbff985fc173a6d6c571"
             },
             "stl": {
               "path": "model.stl",
               "exists": true,
-              "bytes": 6484,
-              "sha256": "ce202558215c75df90aa9ceec7bbcc5c93ee49b3fcaef9dea7f1215a07970457"
+              "bytes": 514884,
+              "sha256": "32e3972be6af6f1014b9af2b108fd64112de2f50a1a338dffced98e974151161"
             },
             "usdz": {
               "path": "model.usdz",
               "exists": true,
-              "bytes": 4403,
-              "sha256": "7f495aa41c554e55cd295f7dc7996d183c2226c117a66fc23f8a35859e38a505"
+              "bytes": 468688,
+              "sha256": "6e9512b29e77f1a93ab03e2610e4429e3a930ada110e108f3a72802ed8f41b19"
             },
             "preview": {
               "path": "preview.png",
               "exists": true,
-              "bytes": 11993,
-              "sha256": "f634bec63f3264c31a19eb4e2072df287e53ed4a5baf2122df542f4541ca529e"
+              "bytes": 997147,
+              "sha256": "842ad3b131608659af951c1867bcc656c5dfb21880982f34bdd768cf43317b9f"
             },
-            "generator": "scripts/generate_top100.py"
+            "generator": "scripts/model_wave1_batch1.py"
           }
         }
       ]

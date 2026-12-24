@@ -9,20 +9,20 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: cylinder.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch1.py"
   },
   "bounding_box_mm": {
     "width": 22.0,
@@ -40,7 +40,7 @@
       "notes": "SKF 608-2Z is 22 mm outside diameter, 8 mm bore, and 7 mm wide. The bore is omitted in this first mesh."
     }
   ],
-  "accuracy_notes": "SKF 608-2Z is 22 mm outside diameter, 8 mm bore, and 7 mm wide. The bore is omitted in this first mesh. Measured mesh box is 22.0 x 7.0 x 22.0 mm. Confidence: verified.",
+  "accuracy_notes": "Shielded 608-2Z bearing with 22 mm outer diameter, 8 mm bore, 7 mm width, races, balls, and both shields. No logo is modeled.",
   "vote_issue": 96,
   "optimize_hook": "scripts/optimize.py"
 }

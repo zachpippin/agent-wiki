@@ -1,6 +1,6 @@
 {
   "id": "gma/gma-48x40",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "GMA (standard)",
     "slug": "gma"
@@ -17,7 +17,7 @@
     "North American 48 x 40 in pallet"
   ],
   "category": "standard-logistics",
-  "summary": "North American 48 x 40 in pallet from GMA (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "GMA 48 x 40 in pallet with deck boards, three stringers, and bottom boards. Height is the catalog 140 mm record.",
   "unofficial": true,
   "trademark_disclaimer": "GMA (standard) and North American 48 x 40 in pallet are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -70,7 +70,7 @@
       "notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate."
     }
   ],
-  "accuracy_notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate.",
+  "accuracy_notes": "GMA 48 x 40 in pallet with deck boards, three stringers, and bottom boards. Height is the catalog 140 mm record.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]

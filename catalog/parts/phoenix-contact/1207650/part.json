@@ -1,6 +1,6 @@
 {
   "id": "phoenix-contact/1207650",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Phoenix Contact",
     "slug": "phoenix-contact"
@@ -17,7 +17,7 @@
     "NS 35/7.5 perforated DIN rail, 500 mm"
   ],
   "category": "din-rail",
-  "summary": "NS 35/7.5 perforated DIN rail, 500 mm from Phoenix Contact. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Perforated NS 35/7.5 DIN rail, 500 mm long, with the EN 60715 hat profile and 15 x 6.2 mm slots on 25 mm pitch.",
   "unofficial": true,
   "trademark_disclaimer": "Phoenix Contact and NS 35/7.5 perforated DIN rail, 500 mm are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
@@ -71,7 +71,7 @@
       "notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long."
     }
   ],
-  "accuracy_notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long.",
+  "accuracy_notes": "Perforated NS 35/7.5 DIN rail, 500 mm long, with the EN 60715 hat profile and 15 x 6.2 mm slots on 25 mm pitch.",
   "submissions": [
     "agent-wiki-procedural-v1"
   ]

@@ -9,20 +9,20 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: extrusion.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch1.py"
   },
   "bounding_box_mm": {
     "width": 35.0,
@@ -40,7 +40,7 @@
       "notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long."
     }
   ],
-  "accuracy_notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long. Measured mesh box is 35.0 x 7.5 x 500.0 mm. Confidence: verified.",
+  "accuracy_notes": "Perforated NS 35/7.5 DIN rail, 500 mm long, with the EN 60715 hat profile and 15 x 6.2 mm slots on 25 mm pitch.",
   "vote_issue": 73,
   "optimize_hook": "scripts/optimize.py"
 }
