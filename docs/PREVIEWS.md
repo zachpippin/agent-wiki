@@ -25,3 +25,12 @@ Before and after catalog previews for rebuilt published parts. These files are c
 - Apple Mac mini M4: [before](previews/apple-a3238-before.png), [after](previews/apple-a3238-after.png)
 - ecobee Smart Thermostat Premium: [before](previews/ecobee-eb-state6-01-before.png), [after](previews/ecobee-eb-state6-01-after.png)
 - CertainTeed Solstice 400 W: [before](previews/certainteed-ctm10400hc11-08-before.png), [after](previews/certainteed-ctm10400hc11-08-after.png)
+
+## Wave 1 batch 4
+
+- Raspberry Pi 5: [before](previews/raspberry-pi-sc1110-sc1403-before.png), [after](previews/raspberry-pi-sc1110-sc1403-after.png)
+- Raspberry Pi Pico: [before](previews/raspberry-pi-sc0915-before.png), [after](previews/raspberry-pi-sc0915-after.png)
+- Raspberry Pi Pico 2: [before](previews/raspberry-pi-sc1631-before.png), [after](previews/raspberry-pi-sc1631-after.png)
+- Raspberry Pi Zero 2 W: [before](previews/raspberry-pi-sc0510-before.png), [after](previews/raspberry-pi-sc0510-after.png)
+- Raspberry Pi Camera Module 3: [before](previews/raspberry-pi-sc0872-before.png), [after](previews/raspberry-pi-sc0872-after.png)
+- Raspberry Pi Compute Module 5: [before](previews/raspberry-pi-compute-module-5-before.png), [after](previews/raspberry-pi-compute-module-5-after.png)

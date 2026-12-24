@@ -1,6 +1,6 @@
 {
   "id": "raspberry-pi/sc0872",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"
@@ -17,7 +17,7 @@
     "Raspberry Pi Camera Module 3 (standard)"
   ],
   "category": "camera-module",
-  "summary": "Raspberry Pi Camera Module 3 (standard) from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Raspberry Pi Camera Module 3, about 25 x 24 x 11.5 mm, with a square board, lens barrel, glass lens, and flex connector. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Camera Module 3 (standard) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

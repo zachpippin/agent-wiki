@@ -1,6 +1,6 @@
 {
   "id": "raspberry-pi/sc1110-sc1403",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"
@@ -17,7 +17,7 @@
     "Raspberry Pi 5"
   ],
   "category": "dev-board",
-  "summary": "Raspberry Pi 5 from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Raspberry Pi 5 board, 85 x 56 mm, with GPIO header, USB 3 and USB 2 stacks, Ethernet, dual HDMI, USB-C, CSI and DSI connectors, and SoC package. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Raspberry Pi and Raspberry Pi 5 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

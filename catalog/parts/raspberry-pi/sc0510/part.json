@@ -1,6 +1,6 @@
 {
   "id": "raspberry-pi/sc0510",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"
@@ -17,7 +17,7 @@
     "Raspberry Pi Zero 2 W"
   ],
   "category": "dev-board",
-  "summary": "Raspberry Pi Zero 2 W from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Raspberry Pi Zero 2 W board, 65 x 30 mm, with mini HDMI, dual micro USB, wireless shield, CSI connector, and unpopulated GPIO holes. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Zero 2 W are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

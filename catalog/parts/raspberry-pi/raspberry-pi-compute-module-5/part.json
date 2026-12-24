@@ -1,6 +1,6 @@
 {
   "id": "raspberry-pi/raspberry-pi-compute-module-5",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Raspberry Pi",
     "slug": "raspberry-pi"
@@ -17,7 +17,7 @@
     "Raspberry Pi Compute Module 5"
   ],
   "category": "compute-module",
-  "summary": "Raspberry Pi Compute Module 5 from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Raspberry Pi Compute Module 5, 55 x 40 x 4.7 mm, with dual board-to-board connector rows, mounting holes, and underside packages. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Raspberry Pi and Raspberry Pi Compute Module 5 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
