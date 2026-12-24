@@ -1,0 +1,76 @@
+{
+  "id": "apple/a3256",
+  "manufacturer": {
+    "name": "Apple",
+    "slug": "apple"
+  },
+  "mpn": "A3256",
+  "mpn_slug": "a3256",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "iPhone 17 Pro",
+  "revision": null,
+  "aliases": [
+    "A3256",
+    "iPhone 17 Pro"
+  ],
+  "category": "phone",
+  "summary": "iPhone 17 Pro from Apple. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Apple and iPhone 17 Pro are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Apple lists iPhone 17 Pro as 150.0 x 71.9 x 8.75 mm. Camera plateau is omitted.",
+    "envelope_mm": {
+      "width": 71.9,
+      "height": 150.0,
+      "depth": 8.75
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 71.9,
+        "in": 2.831,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 150.0,
+        "in": 5.906,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 8.75,
+        "in": 0.344,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://support.apple.com/en-us/125090"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "iPhone 17 Pro dimension source",
+      "url": "https://support.apple.com/en-us/125090",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Apple lists iPhone 17 Pro as 150.0 x 71.9 x 8.75 mm. Camera plateau is omitted."
+    }
+  ],
+  "accuracy_notes": "Apple lists iPhone 17 Pro as 150.0 x 71.9 x 8.75 mm. Camera plateau is omitted.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

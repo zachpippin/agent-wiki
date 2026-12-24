@@ -1,0 +1,84 @@
+{
+  "id": "8020/1010",
+  "manufacturer": {
+    "name": "80/20",
+    "slug": "8020"
+  },
+  "mpn": "1010",
+  "mpn_slug": "1010",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Series 10 1.00 x 1.00 in T-slotted profile (1010)",
+  "revision": null,
+  "aliases": [
+    "1010",
+    "Series 10 1.00 x 1.00 in T-slotted profile (1010)"
+  ],
+  "category": "extrusion-profile",
+  "summary": "Series 10 1.00 x 1.00 in T-slotted profile (1010) from 80/20. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "80/20 and Series 10 1.00 x 1.00 in T-slotted profile (1010) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length.",
+    "envelope_mm": {
+      "width": 25.4,
+      "height": 25.4,
+      "depth": 1000.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 25.4,
+        "in": 1.0,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 25.4,
+        "in": 1.0,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 1000.0,
+        "in": 39.37,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://8020.net/cad-library",
+      "https://airinc.net/wp-content/uploads/2021/09/1010-Profile.pdf"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "Series 10 1.00 x 1.00 in T-slotted profile (1010)",
+        "url": "https://8020.net/cad-library",
+        "license": "Terms not checked; link only until reviewed.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Series 10 1.00 x 1.00 in T-slotted profile (1010) dimension source",
+      "url": "https://airinc.net/wp-content/uploads/2021/09/1010-Profile.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length."
+    }
+  ],
+  "accuracy_notes": "80/20 1010 is a 1.00 x 1.00 in profile. This mesh is a 1000 mm sample length, not a sold cut length.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

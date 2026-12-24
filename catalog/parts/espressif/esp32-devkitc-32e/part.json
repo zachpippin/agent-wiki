@@ -1,0 +1,76 @@
+{
+  "id": "espressif/esp32-devkitc-32e",
+  "manufacturer": {
+    "name": "Espressif",
+    "slug": "espressif"
+  },
+  "mpn": "ESP32-DevKitC-32E",
+  "mpn_slug": "esp32-devkitc-32e",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "ESP32-DevKitC V4",
+  "revision": null,
+  "aliases": [
+    "ESP32-DevKitC-32E",
+    "ESP32-DevKitC V4"
+  ],
+  "category": "dev-board",
+  "summary": "ESP32-DevKitC V4 from Espressif. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Espressif and ESP32-DevKitC V4 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "ESP32-DevKitC envelope is approximate pending a dimensioned outline check.",
+    "envelope_mm": {
+      "width": 54.3,
+      "height": 12.0,
+      "depth": 27.9
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 54.3,
+        "in": 2.138,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 12.0,
+        "in": 0.472,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 27.9,
+        "in": 1.098,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "ESP32-DevKitC V4 dimension source",
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "ESP32-DevKitC envelope is approximate pending a dimensioned outline check."
+    }
+  ],
+  "accuracy_notes": "ESP32-DevKitC envelope is approximate pending a dimensioned outline check.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

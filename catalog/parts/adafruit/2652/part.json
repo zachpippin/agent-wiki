@@ -1,0 +1,84 @@
+{
+  "id": "adafruit/2652",
+  "manufacturer": {
+    "name": "Adafruit",
+    "slug": "adafruit"
+  },
+  "mpn": "2652",
+  "mpn_slug": "2652",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "BME280 breakout",
+  "revision": null,
+  "aliases": [
+    "2652",
+    "BME280 breakout"
+  ],
+  "category": "sensor",
+  "summary": "BME280 breakout from Adafruit. The catalog mesh is a conversion of the MIT Adafruit CAD Parts STEP file.",
+  "unofficial": true,
+  "trademark_disclaimer": "Adafruit and BME280 breakout are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission.",
+    "envelope_mm": {
+      "width": 25.2,
+      "height": 4.6,
+      "depth": 18.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 25.2,
+        "in": 0.992,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 4.6,
+        "in": 0.181,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 18.0,
+        "in": 0.709,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "redistributed",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://github.com/adafruit/Adafruit_CAD_Parts",
+      "https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout/downloads"
+    ],
+    "notes": "Adafruit CAD Parts publishes this STEP under the MIT license. The catalog redistributes a GLB conversion with the MIT notice.",
+    "models": [
+      {
+        "name": "Adafruit BME280.step",
+        "url": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/2652%20Adafruit%20BME280",
+        "license": "MIT",
+        "format": "STEP"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "BME280 breakout dimension source",
+      "url": "https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout/downloads",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission."
+    }
+  ],
+  "accuracy_notes": "Adafruit lists product 2652 as 25.2 x 18.0 x 4.6 mm. The CAD file in Adafruit_CAD_Parts measures smaller and is noted on the submission.",
+  "submissions": [
+    "adafruit-cad-mit-v1"
+  ]
+}

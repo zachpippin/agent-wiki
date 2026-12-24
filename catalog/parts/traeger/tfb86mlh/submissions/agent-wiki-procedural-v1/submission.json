@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "traeger/tfb86mlh",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method C. Shape class: box.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 1200.0,
+    "height": 1200.0,
+    "depth": 600.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Woodridge pellet grill dimension source",
+      "url": "https://support.traeger.com/hc/en-us/articles/34496035981467-Woodridge-Support-Guide",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Traeger Woodridge envelope is estimated. Low confidence. Family MPN."
+    }
+  ],
+  "accuracy_notes": "Traeger Woodridge envelope is estimated. Low confidence. Family MPN. Method C: low confidence first version. Measured mesh box is 1200.0 x 1200.0 x 600.0 mm. Confidence: low confidence.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

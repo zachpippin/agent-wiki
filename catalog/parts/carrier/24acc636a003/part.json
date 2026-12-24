@@ -1,0 +1,76 @@
+{
+  "id": "carrier/24acc636a003",
+  "manufacturer": {
+    "name": "Carrier",
+    "slug": "carrier"
+  },
+  "mpn": "24ACC636A003",
+  "mpn_slug": "24acc636a003",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Performance 16 condenser, 3 ton",
+  "revision": null,
+  "aliases": [
+    "24ACC636A003",
+    "Performance 16 condenser, 3 ton"
+  ],
+  "category": "hvac",
+  "summary": "Performance 16 condenser, 3 ton from Carrier. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Carrier and Performance 16 condenser, 3 ton are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Carrier 24ACC636A003 envelope is estimated.",
+    "envelope_mm": {
+      "width": 740.0,
+      "height": 800.0,
+      "depth": 740.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 740.0,
+        "in": 29.134,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 800.0,
+        "in": 31.496,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 740.0,
+        "in": 29.134,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.partstown.com/modelManual/CRR-24ACC6-10PD-English_spm.pdf?v=1676509094127"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Performance 16 condenser, 3 ton dimension source",
+      "url": "https://www.partstown.com/modelManual/CRR-24ACC6-10PD-English_spm.pdf?v=1676509094127",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Carrier 24ACC636A003 envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Carrier 24ACC636A003 envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

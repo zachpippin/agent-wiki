@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "iec/18650",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: cylinder.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 18.4,
+    "height": 65.0,
+    "depth": 18.4
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "18650 lithium-ion cell dimension source",
+      "url": "https://batteries.fyi/lithium-ion/18650/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "18650 format is about 18.4 mm diameter and 65.0 mm long."
+    }
+  ],
+  "accuracy_notes": "18650 format is about 18.4 mm diameter and 65.0 mm long. Measured mesh box is 18.4 x 65.0 x 18.4 mm. Confidence: approximate.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "beagleboard/beaglebone-black",
+  "manufacturer": {
+    "name": "BeagleBoard.org",
+    "slug": "beagleboard"
+  },
+  "mpn": "BeagleBone Black",
+  "mpn_slug": "beaglebone-black",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "BeagleBone Black",
+  "revision": null,
+  "aliases": [
+    "BeagleBone Black",
+    "BeagleBone Black"
+  ],
+  "category": "dev-board",
+  "summary": "BeagleBone Black from BeagleBoard.org. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "BeagleBoard.org and BeagleBone Black are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "BeagleBone Black envelope is approximate. MPN is unverified.",
+    "envelope_mm": {
+      "width": 86.4,
+      "height": 18.0,
+      "depth": 53.3
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 86.4,
+        "in": 3.402,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 18.0,
+        "in": 0.709,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 53.3,
+        "in": 2.098,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://docs.beagleboard.org/boards/beaglebone/black/ch09.html",
+      "https://docs.beagleboard.org/boards/beaglebone/black/ch09.html"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "BeagleBone Black dimension source",
+      "url": "https://docs.beagleboard.org/boards/beaglebone/black/ch09.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "BeagleBone Black envelope is approximate. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "BeagleBone Black envelope is approximate. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

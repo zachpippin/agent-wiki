@@ -1,0 +1,77 @@
+{
+  "id": "nvidia/945-13766-0000-000",
+  "manufacturer": {
+    "name": "NVIDIA",
+    "slug": "nvidia"
+  },
+  "mpn": "945-13766-0000-000",
+  "mpn_slug": "945-13766-0000-000",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Jetson Orin Nano Super Developer Kit",
+  "revision": null,
+  "aliases": [
+    "945-13766-0000-000",
+    "Jetson Orin Nano Super Developer Kit"
+  ],
+  "category": "dev-kit",
+  "summary": "Jetson Orin Nano Super Developer Kit from NVIDIA. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "NVIDIA and Jetson Orin Nano Super Developer Kit are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Jetson Orin Nano developer kit envelope is estimated.",
+    "envelope_mm": {
+      "width": 100.0,
+      "height": 29.0,
+      "depth": 79.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 100.0,
+        "in": 3.937,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 29.0,
+        "in": 1.142,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 79.0,
+        "in": 3.11,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_specification_sp.pdf",
+      "https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_specification_sp.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Jetson Orin Nano Super Developer Kit dimension source",
+      "url": "https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_specification_sp.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Jetson Orin Nano developer kit envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Jetson Orin Nano developer kit envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

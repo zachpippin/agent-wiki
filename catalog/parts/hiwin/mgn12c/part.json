@@ -1,0 +1,84 @@
+{
+  "id": "hiwin/mgn12c",
+  "manufacturer": {
+    "name": "HIWIN",
+    "slug": "hiwin"
+  },
+  "mpn": "MGN12C",
+  "mpn_slug": "mgn12c",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "MGN12 miniature linear guide block",
+  "revision": null,
+  "aliases": [
+    "MGN12C",
+    "MGN12 miniature linear guide block"
+  ],
+  "category": "linear-motion",
+  "summary": "MGN12 miniature linear guide block from HIWIN. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "HIWIN and MGN12 miniature linear guide block are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted.",
+    "envelope_mm": {
+      "width": 27.0,
+      "height": 13.0,
+      "depth": 34.7
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 27.0,
+        "in": 1.063,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 13.0,
+        "in": 0.512,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 34.7,
+        "in": 1.366,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.traceparts.com/en/product/h%25C4%25B1w%25C4%25B1n-technologies-corp-mgn12c?Product=90-07042020-029715",
+      "https://c.cdnmp.net/712781591/content/HIWIN/Patine%20MGN.pdf"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "MGN12 miniature linear guide block",
+        "url": "https://www.traceparts.com/en/product/h%25C4%25B1w%25C4%25B1n-technologies-corp-mgn12c?Product=90-07042020-029715",
+        "license": "TraceParts download terms apply; link only until reviewed.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "MGN12 miniature linear guide block dimension source",
+      "url": "https://c.cdnmp.net/712781591/content/HIWIN/Patine%20MGN.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted."
+    }
+  ],
+  "accuracy_notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

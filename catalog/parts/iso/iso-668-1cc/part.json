@@ -1,0 +1,82 @@
+{
+  "id": "iso/iso-668-1cc",
+  "manufacturer": {
+    "name": "ISO (standard)",
+    "slug": "iso"
+  },
+  "mpn": "ISO 668 1CC",
+  "mpn_slug": "iso-668-1cc",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "20 ft dry shipping container",
+  "revision": null,
+  "aliases": [
+    "ISO 668 1CC",
+    "20 ft dry shipping container"
+  ],
+  "category": "standard-logistics",
+  "summary": "20 ft dry shipping container from ISO (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "ISO (standard) and 20 ft dry shipping container are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm.",
+    "envelope_mm": {
+      "width": 6058.0,
+      "height": 2591.0,
+      "depth": 2438.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 6058.0,
+        "in": 238.504,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 2591.0,
+        "in": 102.008,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 2438.0,
+        "in": 95.984,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.sizemarker.com/dimensions/20ft-container-dimensions"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "20 ft dry shipping container dimension source",
+      "url": "https://www.sizemarker.com/dimensions/20ft-container-dimensions",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm."
+    }
+  ],
+  "accuracy_notes": "ISO 668 20 ft container external envelope is about 6058 x 2438 x 2591 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "ISO 668 1CC",
+    "status": "verified_family",
+    "notes": "ISO 668 1CC",
+    "source_url": "https://en.wikipedia.org/wiki/ISO_668"
+  }
+}

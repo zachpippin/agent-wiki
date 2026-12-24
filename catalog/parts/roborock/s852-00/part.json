@@ -1,0 +1,76 @@
+{
+  "id": "roborock/s852-00",
+  "manufacturer": {
+    "name": "Roborock",
+    "slug": "roborock"
+  },
+  "mpn": "S852-00",
+  "mpn_slug": "s852-00",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "S8",
+  "revision": null,
+  "aliases": [
+    "S852-00",
+    "S8"
+  ],
+  "category": "robot-vacuum",
+  "summary": "S8 from Roborock. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Roborock and S8 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Roborock S8 envelope is approximate.",
+    "envelope_mm": {
+      "width": 350.0,
+      "height": 97.0,
+      "depth": 350.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 350.0,
+        "in": 13.78,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 97.0,
+        "in": 3.819,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 350.0,
+        "in": 13.78,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://icecat.us/rest/product-pdf?productId=110493658&lang=us"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "S8 dimension source",
+      "url": "https://icecat.us/rest/product-pdf?productId=110493658&lang=us",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Roborock S8 envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Roborock S8 envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

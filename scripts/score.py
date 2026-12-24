@@ -131,9 +131,9 @@ def dimension_score(part: dict, mesh, manufacturer_mesh=None, submission=None) -
 
 def unit_score(mesh) -> tuple[float, dict]:
     longest = float(max(mesh.extents))
-    # Catalog meshes are meters. A 0.05 m to 5 m longest edge is sane for the
-    # seed products and most appliances. Millimeter files land near 50 to 5000.
-    if 0.02 <= longest <= 8.0:
+    # Catalog meshes are meters. Small maker parts can be under 20 mm.
+    # Millimeter files land near 50 to 5000.
+    if 0.004 <= longest <= 8.0:
         return 100.0, {"units_guess": "m", "longest_edge": longest}
     if 20.0 <= longest <= 8000.0:
         return 35.0, {"units_guess": "mm_or_wrong_scale", "longest_edge": longest}

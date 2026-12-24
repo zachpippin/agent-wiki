@@ -1,0 +1,76 @@
+{
+  "id": "pololu/2267",
+  "manufacturer": {
+    "name": "Pololu",
+    "slug": "pololu"
+  },
+  "mpn": "2267",
+  "mpn_slug": "2267",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "NEMA 17 bipolar stepper, 42 x 38 mm",
+  "revision": null,
+  "aliases": [
+    "2267",
+    "NEMA 17 bipolar stepper, 42 x 38 mm"
+  ],
+  "category": "motor",
+  "summary": "NEMA 17 bipolar stepper, 42 x 38 mm from Pololu. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Pololu and NEMA 17 bipolar stepper, 42 x 38 mm are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Pololu 2267 body is 42.3 mm square and 38 mm long, plus a 24 mm shaft.",
+    "envelope_mm": {
+      "width": 42.3,
+      "height": 42.3,
+      "depth": 62.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 42.3,
+        "in": 1.665,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 42.3,
+        "in": 1.665,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 62.0,
+        "in": 2.441,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://pololu.com/product/2267/specs"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "NEMA 17 bipolar stepper, 42 x 38 mm dimension source",
+      "url": "https://pololu.com/product/2267/specs",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Pololu 2267 body is 42.3 mm square and 38 mm long, plus a 24 mm shaft."
+    }
+  ],
+  "accuracy_notes": "Pololu 2267 body is 42.3 mm square and 38 mm long, plus a 24 mm shaft.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

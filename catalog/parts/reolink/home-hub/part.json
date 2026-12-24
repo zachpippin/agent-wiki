@@ -1,0 +1,76 @@
+{
+  "id": "reolink/home-hub",
+  "manufacturer": {
+    "name": "Reolink",
+    "slug": "reolink"
+  },
+  "mpn": "Home Hub",
+  "mpn_slug": "home-hub",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Home Hub",
+  "revision": null,
+  "aliases": [
+    "Home Hub",
+    "Home Hub"
+  ],
+  "category": "camera-hub",
+  "summary": "Home Hub from Reolink. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Reolink and Home Hub are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Reolink Home Hub envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 100.0,
+      "height": 30.0,
+      "depth": 100.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 100.0,
+        "in": 3.937,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 100.0,
+        "in": 3.937,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/1615/5577/files/reolink-home-hub-1741682802408-reolink-home-hub.pdf?v=1742826173"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Home Hub dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/1615/5577/files/reolink-home-hub-1741682802408-reolink-home-hub.pdf?v=1742826173",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Reolink Home Hub envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Reolink Home Hub envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

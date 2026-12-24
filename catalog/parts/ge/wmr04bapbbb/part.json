@@ -1,0 +1,76 @@
+{
+  "id": "ge/wmr04bapbbb",
+  "manufacturer": {
+    "name": "GE",
+    "slug": "ge"
+  },
+  "mpn": "WMR04BAPBBB",
+  "mpn_slug": "wmr04bapbbb",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "4.4 cu ft compact refrigerator",
+  "revision": null,
+  "aliases": [
+    "WMR04BAPBBB",
+    "4.4 cu ft compact refrigerator"
+  ],
+  "category": "refrigerator",
+  "summary": "4.4 cu ft compact refrigerator from GE. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GE and 4.4 cu ft compact refrigerator are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GE WMR04BAPBBB envelope is estimated.",
+    "envelope_mm": {
+      "width": 480.0,
+      "height": 830.0,
+      "depth": 450.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 480.0,
+        "in": 18.898,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 830.0,
+        "in": 32.677,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 450.0,
+        "in": 17.717,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://products.geappliances.com/appliance/gea-specs/WMR04BAPBB/support"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "4.4 cu ft compact refrigerator dimension source",
+      "url": "https://products.geappliances.com/appliance/gea-specs/WMR04BAPBB/support",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "GE WMR04BAPBBB envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "GE WMR04BAPBBB envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

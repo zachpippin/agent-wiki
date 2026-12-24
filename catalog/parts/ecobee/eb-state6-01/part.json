@@ -1,0 +1,84 @@
+{
+  "id": "ecobee/eb-state6-01",
+  "manufacturer": {
+    "name": "ecobee",
+    "slug": "ecobee"
+  },
+  "mpn": "EB-STATE6-01",
+  "mpn_slug": "eb-state6-01",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Smart Thermostat Premium",
+  "revision": null,
+  "aliases": [
+    "EB-STATE6-01",
+    "Smart Thermostat Premium"
+  ],
+  "category": "thermostat",
+  "summary": "Smart Thermostat Premium from ecobee. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "ecobee and Smart Thermostat Premium are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted.",
+    "envelope_mm": {
+      "width": 103.89,
+      "height": 103.89,
+      "depth": 25.9
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 103.89,
+        "in": 4.09,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 103.89,
+        "in": 4.09,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 25.9,
+        "in": 1.02,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.bimobject.com/ja/ecobee/product/smart-thermostat-premium",
+      "https://cdn11.bigcommerce.com/s-tlmhs0wx2p/content/downloads/EB-STATE6-01%20Spec%20Sheet.pdf"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "Smart Thermostat Premium",
+        "url": "https://www.bimobject.com/ja/ecobee/product/smart-thermostat-premium",
+        "license": "BIMobject terms; link only unless redistribution allowed.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Smart Thermostat Premium dimension source",
+      "url": "https://cdn11.bigcommerce.com/s-tlmhs0wx2p/content/downloads/EB-STATE6-01%20Spec%20Sheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted."
+    }
+  ],
+  "accuracy_notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

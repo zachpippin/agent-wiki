@@ -1,0 +1,76 @@
+{
+  "id": "reolink/argus-4-pro",
+  "manufacturer": {
+    "name": "Reolink",
+    "slug": "reolink"
+  },
+  "mpn": "Argus 4 Pro",
+  "mpn_slug": "argus-4-pro",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Argus 4 Pro",
+  "revision": null,
+  "aliases": [
+    "Argus 4 Pro",
+    "Argus 4 Pro"
+  ],
+  "category": "camera",
+  "summary": "Argus 4 Pro from Reolink. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Reolink and Argus 4 Pro are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Reolink Argus 4 Pro envelope is estimated. Low confidence. MPN is unverified.",
+    "envelope_mm": {
+      "width": 120.0,
+      "height": 70.0,
+      "depth": 50.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 120.0,
+        "in": 4.724,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 70.0,
+        "in": 2.756,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 50.0,
+        "in": 1.969,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://manuals.plus/m/a453efeb1bb1dfc5cb478485d26bb11a44a92f7dd76ad435ecbf7ced36ece58b"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Argus 4 Pro dimension source",
+      "url": "https://manuals.plus/m/a453efeb1bb1dfc5cb478485d26bb11a44a92f7dd76ad435ecbf7ced36ece58b",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Reolink Argus 4 Pro envelope is estimated. Low confidence. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Reolink Argus 4 Pro envelope is estimated. Low confidence. MPN is unverified. Method C: low confidence first version.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

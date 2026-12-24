@@ -1,0 +1,83 @@
+{
+  "id": "eaton/br2040b200r",
+  "manufacturer": {
+    "name": "Eaton",
+    "slug": "eaton"
+  },
+  "mpn": "BR2040B200R",
+  "mpn_slug": "br2040b200r",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "BR 200 A load center",
+  "revision": null,
+  "aliases": [
+    "BR2040B200R",
+    "BR 200 A load center"
+  ],
+  "category": "electrical-panel",
+  "summary": "BR 200 A load center from Eaton. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Eaton and BR 200 A load center are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Eaton BR2040B200R envelope is estimated.",
+    "envelope_mm": {
+      "width": 390.0,
+      "height": 520.0,
+      "depth": 120.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 390.0,
+        "in": 15.354,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 520.0,
+        "in": 20.472,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 120.0,
+        "in": 4.724,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://knowledgehub.eaton.com/s/article/Where-can-I-find",
+      "https://www.eaton.com/us/en-us/skuPage.BR2040B200R.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "BR 200 A load center dimension source",
+      "url": "https://www.eaton.com/us/en-us/skuPage.BR2040B200R.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Eaton BR2040B200R envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Eaton BR2040B200R envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "BR2040B200R",
+    "status": "verified_family",
+    "notes": "BR2040B200R",
+    "source_url": "https://www.eaton.com/us/en-us/skuPage.BR2040B200R.pdf"
+  }
+}

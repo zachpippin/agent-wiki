@@ -1,0 +1,76 @@
+{
+  "id": "certainteed/ctm10400hc11-08",
+  "manufacturer": {
+    "name": "CertainTeed",
+    "slug": "certainteed"
+  },
+  "mpn": "CTM10400HC11-08",
+  "mpn_slug": "ctm10400hc11-08",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Solstice 400 W half-cell module",
+  "revision": null,
+  "aliases": [
+    "CTM10400HC11-08",
+    "Solstice 400 W half-cell module"
+  ],
+  "category": "solar-panel",
+  "summary": "Solstice 400 W half-cell module from CertainTeed. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "CertainTeed and Solstice 400 W half-cell module are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm.",
+    "envelope_mm": {
+      "width": 1133.0,
+      "height": 1721.0,
+      "depth": 30.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1133.0,
+        "in": 44.606,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1721.0,
+        "in": 67.756,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.enfsolar.com/pv/panel-datasheet/crystalline/62301"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Solstice 400 W half-cell module dimension source",
+      "url": "https://www.enfsolar.com/pv/panel-datasheet/crystalline/62301",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm."
+    }
+  ],
+  "accuracy_notes": "CertainTeed CTM10400HC11-08 datasheet lists 1721 x 1133 x 30 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

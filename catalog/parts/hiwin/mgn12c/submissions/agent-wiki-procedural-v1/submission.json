@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "hiwin/mgn12c",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method A. Shape class: block.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 27.0,
+    "height": 13.0,
+    "depth": 34.7
+  },
+  "dimension_tolerance_mm": 8.0,
+  "provenance": [
+    {
+      "title": "MGN12 miniature linear guide block dimension source",
+      "url": "https://c.cdnmp.net/712781591/content/HIWIN/Patine%20MGN.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted."
+    }
+  ],
+  "accuracy_notes": "HIWIN MGN12C block is 27 mm wide, 13 mm high, and 34.7 mm long. The rail is omitted. Measured mesh box is 27.0 x 13.0 x 34.7 mm. Confidence: verified.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

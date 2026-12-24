@@ -1,0 +1,76 @@
+{
+  "id": "rheem/xe40t10h45u1",
+  "manufacturer": {
+    "name": "Rheem",
+    "slug": "rheem"
+  },
+  "mpn": "XE40T10H45U1",
+  "mpn_slug": "xe40t10h45u1",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Performance Platinum hybrid heat pump water heater",
+  "revision": null,
+  "aliases": [
+    "XE40T10H45U1",
+    "Performance Platinum hybrid heat pump water heater"
+  ],
+  "category": "water-heater",
+  "summary": "Performance Platinum hybrid heat pump water heater from Rheem. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Rheem and Performance Platinum hybrid heat pump water heater are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Rheem XE40T10H45U1 envelope is estimated.",
+    "envelope_mm": {
+      "width": 560.0,
+      "height": 1600.0,
+      "depth": 560.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 560.0,
+        "in": 22.047,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1600.0,
+        "in": 62.992,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 560.0,
+        "in": 22.047,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/THD-PPEH5-30-REV-5-GEN-7-Hybrid30-amp_0702.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Performance Platinum hybrid heat pump water heater dimension source",
+      "url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/THD-PPEH5-30-REV-5-GEN-7-Hybrid30-amp_0702.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Rheem XE40T10H45U1 envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Rheem XE40T10H45U1 envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "molex/43025",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: block.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 12.0,
+    "height": 10.0,
+    "depth": 8.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Micro-Fit 3.0 receptacle housing series dimension source",
+      "url": "https://www.mouser.com/datasheet/2/276/3/0430250800_CRIMP_HOUSINGS-2876900.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size."
+    }
+  ],
+  "accuracy_notes": "Molex 43025 is a series key. This mesh is a representative housing, not one circuit size. Measured mesh box is 12.0 x 10.0 x 8.0 mm. Confidence: estimated.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

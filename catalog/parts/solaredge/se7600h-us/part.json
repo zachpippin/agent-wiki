@@ -1,0 +1,77 @@
+{
+  "id": "solaredge/se7600h-us",
+  "manufacturer": {
+    "name": "SolarEdge",
+    "slug": "solaredge"
+  },
+  "mpn": "SE7600H-US",
+  "mpn_slug": "se7600h-us",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Home Hub inverter",
+  "revision": null,
+  "aliases": [
+    "SE7600H-US",
+    "Home Hub inverter"
+  ],
+  "category": "inverter",
+  "summary": "Home Hub inverter from SolarEdge. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "SolarEdge and Home Hub inverter are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "SolarEdge Home Hub envelope is estimated.",
+    "envelope_mm": {
+      "width": 450.0,
+      "height": 550.0,
+      "depth": 180.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 450.0,
+        "in": 17.717,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 550.0,
+        "in": 21.654,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://sketchfab.com/3d-models/solaredge-home-hub-inverter-1ph-for-eu-10k-0c4e8a59930042f984aa025b94344854",
+      "https://ressupply.com/documents/solaredge/SE11400H-USSNBBL15_Inverter_Spec_Sheet.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Home Hub inverter dimension source",
+      "url": "https://ressupply.com/documents/solaredge/SE11400H-USSNBBL15_Inverter_Spec_Sheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "SolarEdge Home Hub envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "SolarEdge Home Hub envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

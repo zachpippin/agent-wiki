@@ -1,0 +1,76 @@
+{
+  "id": "rec/alpha-pure-rx",
+  "manufacturer": {
+    "name": "REC",
+    "slug": "rec"
+  },
+  "mpn": "Alpha Pure-RX",
+  "mpn_slug": "alpha-pure-rx",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Alpha Pure-RX",
+  "revision": null,
+  "aliases": [
+    "Alpha Pure-RX",
+    "Alpha Pure-RX"
+  ],
+  "category": "solar-panel",
+  "summary": "Alpha Pure-RX from REC. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "REC and Alpha Pure-RX are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "REC Alpha Pure-RX envelope is approximate. MPN is an unverified series.",
+    "envelope_mm": {
+      "width": 1134.0,
+      "height": 1762.0,
+      "depth": 30.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1134.0,
+        "in": 44.646,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1762.0,
+        "in": 69.37,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/2367/0343/files/REC_Alpha_Pure-RX_UL_DataSheet.pdf?v=1772645608"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Alpha Pure-RX dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/2367/0343/files/REC_Alpha_Pure-RX_UL_DataSheet.pdf?v=1772645608",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "REC Alpha Pure-RX envelope is approximate. MPN is an unverified series."
+    }
+  ],
+  "accuracy_notes": "REC Alpha Pure-RX envelope is approximate. MPN is an unverified series.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

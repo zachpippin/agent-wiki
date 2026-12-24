@@ -1,0 +1,76 @@
+{
+  "id": "rheem/81sv52d",
+  "manufacturer": {
+    "name": "Rheem",
+    "slug": "rheem"
+  },
+  "mpn": "81SV52D",
+  "mpn_slug": "81sv52d",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Rheemglas 50 gal electric water heater",
+  "revision": null,
+  "aliases": [
+    "81SV52D",
+    "Rheemglas 50 gal electric water heater"
+  ],
+  "category": "water-heater",
+  "summary": "Rheemglas 50 gal electric water heater from Rheem. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Rheem and Rheemglas 50 gal electric water heater are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Rheem 81SV52D envelope is approximate.",
+    "envelope_mm": {
+      "width": 560.0,
+      "height": 1400.0,
+      "depth": 560.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 560.0,
+        "in": 22.047,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 1400.0,
+        "in": 55.118,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 560.0,
+        "in": 22.047,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.waterheatermanuals.com/rheem/81v52d/specifications/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Rheemglas 50 gal electric water heater dimension source",
+      "url": "https://www.waterheatermanuals.com/rheem/81v52d/specifications/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Rheem 81SV52D envelope is approximate."
+    }
+  ],
+  "accuracy_notes": "Rheem 81SV52D envelope is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

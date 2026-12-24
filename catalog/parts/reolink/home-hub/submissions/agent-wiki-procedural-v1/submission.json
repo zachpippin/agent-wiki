@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "reolink/home-hub",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 100.0,
+    "height": 30.0,
+    "depth": 100.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "Home Hub dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/1615/5577/files/reolink-home-hub-1741682802408-reolink-home-hub.pdf?v=1742826173",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Reolink Home Hub envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Reolink Home Hub envelope is estimated. MPN is unverified. Measured mesh box is 100.0 x 30.0 x 100.0 mm. Confidence: estimated.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

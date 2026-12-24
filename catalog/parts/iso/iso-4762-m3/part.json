@@ -1,0 +1,83 @@
+{
+  "id": "iso/iso-4762-m3",
+  "manufacturer": {
+    "name": "ISO (standard)",
+    "slug": "iso"
+  },
+  "mpn": "ISO 4762 M3",
+  "mpn_slug": "iso-4762-m3",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Socket head cap screw M3 (ISO 4762)",
+  "revision": null,
+  "aliases": [
+    "ISO 4762 M3",
+    "Socket head cap screw M3 (ISO 4762)"
+  ],
+  "category": "fastener",
+  "summary": "Socket head cap screw M3 (ISO 4762) from ISO (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "ISO (standard) and Socket head cap screw M3 (ISO 4762) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length.",
+    "envelope_mm": {
+      "width": 5.5,
+      "height": 5.5,
+      "depth": 23.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 5.5,
+        "in": 0.217,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 5.5,
+        "in": 0.217,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 23.0,
+        "in": 0.906,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.mcmaster.com/cad-models/",
+      "https://mechsize.com/datasheets/iso-4762.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Socket head cap screw M3 (ISO 4762) dimension source",
+      "url": "https://mechsize.com/datasheets/iso-4762.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length."
+    }
+  ],
+  "accuracy_notes": "ISO 4762 M3 sample is modeled as a 20 mm screw with head. Length is a catalog sample, not a sold length.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "ISO 4762 M3",
+    "status": "verified_family",
+    "notes": "ISO 4762 M3",
+    "source_url": "https://www.roymech.co.uk/Useful_Tables/Screws/cap_screws.htm"
+  }
+}

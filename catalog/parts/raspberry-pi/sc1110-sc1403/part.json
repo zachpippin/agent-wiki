@@ -1,0 +1,90 @@
+{
+  "id": "raspberry-pi/sc1110-sc1403",
+  "manufacturer": {
+    "name": "Raspberry Pi",
+    "slug": "raspberry-pi"
+  },
+  "mpn": "SC1110-SC1403",
+  "mpn_slug": "sc1110-sc1403",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Raspberry Pi 5",
+  "revision": null,
+  "aliases": [
+    "SC1110-SC1403",
+    "Raspberry Pi 5"
+  ],
+  "category": "dev-board",
+  "summary": "Raspberry Pi 5 from Raspberry Pi. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Raspberry Pi and Raspberry Pi 5 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Board outline 85 x 56 mm is from the Raspberry Pi 5 mechanical drawing. Height 20 mm is estimated to include connectors.",
+    "envelope_mm": {
+      "width": 85.0,
+      "height": 56.0,
+      "depth": 20.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 85.0,
+        "in": 3.346,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 56.0,
+        "in": 2.205,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 20.0,
+        "in": 0.787,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "link_only",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5",
+      "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5"
+    ],
+    "notes": "An official or library model was found, but redistribution is not confirmed. The catalog links the source and publishes an original envelope mesh.",
+    "models": [
+      {
+        "name": "Raspberry Pi 5",
+        "url": "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5",
+        "license": "Raspberry Pi: mechanical drawings open; STEP files information only unless the file states a license. Link, do not redistribute.",
+        "format": "reference"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Raspberry Pi 5 dimension source",
+      "url": "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Board outline 85 x 56 mm is from the Raspberry Pi 5 mechanical drawing. Height 20 mm is estimated to include connectors."
+    }
+  ],
+  "accuracy_notes": "Board outline 85 x 56 mm is from the Raspberry Pi 5 mechanical drawing. Height 20 mm is estimated to include connectors.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "SC1110-SC1403",
+    "status": "verified_family",
+    "notes": "SC1110 to SC1113, SC1400 to SC1403 (by RAM); list on source page",
+    "source_url": "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5"
+  }
+}

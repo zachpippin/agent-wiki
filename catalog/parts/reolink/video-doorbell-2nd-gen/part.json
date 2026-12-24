@@ -1,0 +1,76 @@
+{
+  "id": "reolink/video-doorbell-2nd-gen",
+  "manufacturer": {
+    "name": "Reolink",
+    "slug": "reolink"
+  },
+  "mpn": "Video Doorbell (2nd Gen)",
+  "mpn_slug": "video-doorbell-2nd-gen",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Video Doorbell (2nd Gen)",
+  "revision": null,
+  "aliases": [
+    "Video Doorbell (2nd Gen)",
+    "Video Doorbell (2nd Gen)"
+  ],
+  "category": "doorbell",
+  "summary": "Video Doorbell (2nd Gen) from Reolink. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Reolink and Video Doorbell (2nd Gen) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Reolink Video Doorbell envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 50.0,
+      "height": 130.0,
+      "depth": 30.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 50.0,
+        "in": 1.969,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 130.0,
+        "in": 5.118,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 30.0,
+        "in": 1.181,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/1615/5577/files/reolink-video-doorbell-1741684213743-reolink-video-doorbell.pdf?v=1741965809"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Video Doorbell (2nd Gen) dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/1615/5577/files/reolink-video-doorbell-1741684213743-reolink-video-doorbell.pdf?v=1741965809",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Reolink Video Doorbell envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Reolink Video Doorbell envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

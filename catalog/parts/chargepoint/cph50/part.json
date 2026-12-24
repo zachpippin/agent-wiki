@@ -1,0 +1,82 @@
+{
+  "id": "chargepoint/cph50",
+  "manufacturer": {
+    "name": "ChargePoint",
+    "slug": "chargepoint"
+  },
+  "mpn": "CPH50",
+  "mpn_slug": "cph50",
+  "mpn_status": "verified_family",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Home Flex",
+  "revision": null,
+  "aliases": [
+    "CPH50",
+    "Home Flex"
+  ],
+  "category": "ev-charging",
+  "summary": "Home Flex from ChargePoint. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "ChargePoint and Home Flex are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "ChargePoint Home Flex envelope is estimated pending a datasheet check.",
+    "envelope_mm": {
+      "width": 180.0,
+      "height": 300.0,
+      "depth": 90.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 300.0,
+        "in": 11.811,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 90.0,
+        "in": 3.543,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.chargepoint.com/resources/chargepoint-home-flex-cph50-datasheet"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Home Flex dimension source",
+      "url": "https://www.chargepoint.com/resources/chargepoint-home-flex-cph50-datasheet",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "ChargePoint Home Flex envelope is estimated pending a datasheet check."
+    }
+  ],
+  "accuracy_notes": "ChargePoint Home Flex envelope is estimated pending a datasheet check.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ],
+  "part_family": {
+    "pattern": "CPH50",
+    "status": "verified_family",
+    "notes": "CPH50",
+    "source_url": "https://www.chargepoint.com/resources/chargepoint-home-flex-cph50-datasheet"
+  }
+}

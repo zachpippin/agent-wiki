@@ -1,0 +1,76 @@
+{
+  "id": "synology/ds225plus",
+  "manufacturer": {
+    "name": "Synology",
+    "slug": "synology"
+  },
+  "mpn": "DS225+",
+  "mpn_slug": "ds225plus",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "DiskStation DS225+",
+  "revision": null,
+  "aliases": [
+    "DS225+",
+    "DiskStation DS225+"
+  ],
+  "category": "nas",
+  "summary": "DiskStation DS225+ from Synology. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Synology and DiskStation DS225+ are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Synology DS225+ is 165 mm high, 108 mm wide, and 232.2 mm deep.",
+    "envelope_mm": {
+      "width": 108.0,
+      "height": 165.0,
+      "depth": 232.2
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 108.0,
+        "in": 4.252,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 165.0,
+        "in": 6.496,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 232.2,
+        "in": 9.142,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://global.download.synology.com/download/Document/Hardware/ProductSpec/DiskStation/25-year/DS225+/cht/Product_Spec_DS225+_cht.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "DiskStation DS225+ dimension source",
+      "url": "https://global.download.synology.com/download/Document/Hardware/ProductSpec/DiskStation/25-year/DS225+/cht/Product_Spec_DS225+_cht.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Synology DS225+ is 165 mm high, 108 mm wide, and 232.2 mm deep."
+    }
+  ],
+  "accuracy_notes": "Synology DS225+ is 165 mm high, 108 mm wide, and 232.2 mm deep.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

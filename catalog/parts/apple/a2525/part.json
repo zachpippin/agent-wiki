@@ -1,0 +1,76 @@
+{
+  "id": "apple/a2525",
+  "manufacturer": {
+    "name": "Apple",
+    "slug": "apple"
+  },
+  "mpn": "A2525",
+  "mpn_slug": "a2525",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Studio Display",
+  "revision": null,
+  "aliases": [
+    "A2525",
+    "Studio Display"
+  ],
+  "category": "monitor",
+  "summary": "Studio Display from Apple. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Apple and Studio Display are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Studio Display envelope is approximate and includes a stand estimate.",
+    "envelope_mm": {
+      "width": 623.0,
+      "height": 478.0,
+      "depth": 168.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 623.0,
+        "in": 24.528,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 478.0,
+        "in": 18.819,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 168.0,
+        "in": 6.614,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.apple.com/studio-display/specs/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Studio Display dimension source",
+      "url": "https://www.apple.com/studio-display/specs/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Studio Display envelope is approximate and includes a stand estimate."
+    }
+  ],
+  "accuracy_notes": "Studio Display envelope is approximate and includes a stand estimate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

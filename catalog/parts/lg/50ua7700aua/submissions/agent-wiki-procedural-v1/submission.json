@@ -1,0 +1,46 @@
+{
+  "id": "agent-wiki-procedural-v1",
+  "part_id": "lg/50ua7700aua",
+  "version": "1.0.0",
+  "author": "Agent Wiki contributors",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "attribution": "Agent Wiki contributors",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_tier": "community",
+  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: panel.",
+  "mesh": {
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": "-Z",
+    "origin": "Centered on X and Z, bottom at Y = 0.",
+    "scope": "Envelope or converted official solid. No logo geometry is added."
+  },
+  "files": {
+    "glb": "model.glb",
+    "stl": "model.stl",
+    "usdz": "model.usdz",
+    "preview": "preview.png",
+    "generator": "scripts/generate_top100.py"
+  },
+  "bounding_box_mm": {
+    "width": 1118.0,
+    "height": 650.0,
+    "depth": 70.0
+  },
+  "dimension_tolerance_mm": 25.0,
+  "provenance": [
+    {
+      "title": "50 in UA77 4K TV dimension source",
+      "url": "https://www.displayspecifications.com/en/model/a577440e",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "LG 50UA7700AUA envelope is approximate and excludes a stand."
+    }
+  ],
+  "accuracy_notes": "LG 50UA7700AUA envelope is approximate and excludes a stand. Measured mesh box is 1118.0 x 650.0 x 70.0 mm. Confidence: approximate.",
+  "vote_issue": null,
+  "optimize_hook": "scripts/optimize.py"
+}

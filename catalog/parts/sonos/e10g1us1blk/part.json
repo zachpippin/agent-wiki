@@ -1,0 +1,76 @@
+{
+  "id": "sonos/e10g1us1blk",
+  "manufacturer": {
+    "name": "Sonos",
+    "slug": "sonos"
+  },
+  "mpn": "E10G1US1BLK",
+  "mpn_slug": "e10g1us1blk",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Era 100",
+  "revision": null,
+  "aliases": [
+    "E10G1US1BLK",
+    "Era 100"
+  ],
+  "category": "speaker",
+  "summary": "Era 100 from Sonos. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Sonos and Era 100 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Sonos Era 100 is 182.5 x 120 x 130.5 mm.",
+    "envelope_mm": {
+      "width": 120.0,
+      "height": 182.5,
+      "depth": 130.5
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 120.0,
+        "in": 4.724,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 182.5,
+        "in": 7.185,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 130.5,
+        "in": 5.138,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://catalog.multimediatechnologygroup.com/products/sonos-era-100/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Era 100 dimension source",
+      "url": "https://catalog.multimediatechnologygroup.com/products/sonos-era-100/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Sonos Era 100 is 182.5 x 120 x 130.5 mm."
+    }
+  ],
+  "accuracy_notes": "Sonos Era 100 is 182.5 x 120 x 130.5 mm.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

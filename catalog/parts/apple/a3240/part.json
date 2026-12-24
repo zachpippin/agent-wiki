@@ -1,0 +1,76 @@
+{
+  "id": "apple/a3240",
+  "manufacturer": {
+    "name": "Apple",
+    "slug": "apple"
+  },
+  "mpn": "A3240",
+  "mpn_slug": "a3240",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "MacBook Air 13 in (M4, 2025)",
+  "revision": null,
+  "aliases": [
+    "A3240",
+    "MacBook Air 13 in (M4, 2025)"
+  ],
+  "category": "laptop",
+  "summary": "MacBook Air 13 in (M4, 2025) from Apple. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Apple and MacBook Air 13 in (M4, 2025) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Apple lists MacBook Air 13 M4 as 30.41 x 21.5 x 1.13 cm closed.",
+    "envelope_mm": {
+      "width": 304.1,
+      "height": 11.3,
+      "depth": 215.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 304.1,
+        "in": 11.972,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 11.3,
+        "in": 0.445,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 215.0,
+        "in": 8.465,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://support.apple.com/en-us/122209"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "MacBook Air 13 in (M4, 2025) dimension source",
+      "url": "https://support.apple.com/en-us/122209",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Apple lists MacBook Air 13 M4 as 30.41 x 21.5 x 1.13 cm closed."
+    }
+  ],
+  "accuracy_notes": "Apple lists MacBook Air 13 M4 as 30.41 x 21.5 x 1.13 cm closed.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

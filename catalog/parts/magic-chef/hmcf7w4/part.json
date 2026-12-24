@@ -1,0 +1,76 @@
+{
+  "id": "magic-chef/hmcf7w4",
+  "manufacturer": {
+    "name": "Magic Chef",
+    "slug": "magic-chef"
+  },
+  "mpn": "HMCF7W4",
+  "mpn_slug": "hmcf7w4",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "7.0 cu ft chest freezer",
+  "revision": null,
+  "aliases": [
+    "HMCF7W4",
+    "7.0 cu ft chest freezer"
+  ],
+  "category": "freezer",
+  "summary": "7.0 cu ft chest freezer from Magic Chef. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Magic Chef and 7.0 cu ft chest freezer are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Magic Chef HMCF7W4 envelope is estimated.",
+    "envelope_mm": {
+      "width": 940.0,
+      "height": 850.0,
+      "depth": 560.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 940.0,
+        "in": 37.008,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 850.0,
+        "in": 33.465,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 560.0,
+        "in": 22.047,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.mccubbinsfurniture.com/products/Magic-Chef/mgc/hmcf7w4.html"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "7.0 cu ft chest freezer dimension source",
+      "url": "https://www.mccubbinsfurniture.com/products/Magic-Chef/mgc/hmcf7w4.html",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Magic Chef HMCF7W4 envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Magic Chef HMCF7W4 envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

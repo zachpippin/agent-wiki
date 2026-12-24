@@ -1,0 +1,76 @@
+{
+  "id": "victron/multiplus-ii-48-3000",
+  "manufacturer": {
+    "name": "Victron Energy",
+    "slug": "victron"
+  },
+  "mpn": "MultiPlus-II 48/3000",
+  "mpn_slug": "multiplus-ii-48-3000",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "MultiPlus-II 48/3000",
+  "revision": null,
+  "aliases": [
+    "MultiPlus-II 48/3000",
+    "MultiPlus-II 48/3000"
+  ],
+  "category": "inverter",
+  "summary": "MultiPlus-II 48/3000 from Victron Energy. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Victron Energy and MultiPlus-II 48/3000 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Victron MultiPlus-II 48/3000 envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 360.0,
+      "height": 580.0,
+      "depth": 140.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 360.0,
+        "in": 14.173,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 580.0,
+        "in": 22.835,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 140.0,
+        "in": 5.512,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.manualslib.com/manual/2414478/Victron-Energy-Multiplus-Ii-48-3000-35.html?page=38"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "MultiPlus-II 48/3000 dimension source",
+      "url": "https://www.manualslib.com/manual/2414478/Victron-Energy-Multiplus-Ii-48-3000-35.html?page=38",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Victron MultiPlus-II 48/3000 envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Victron MultiPlus-II 48/3000 envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

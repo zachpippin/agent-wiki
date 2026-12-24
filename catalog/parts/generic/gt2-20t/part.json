@@ -1,0 +1,76 @@
+{
+  "id": "generic/gt2-20t",
+  "manufacturer": {
+    "name": "Generic (GT2)",
+    "slug": "generic"
+  },
+  "mpn": "GT2-20T",
+  "mpn_slug": "gt2-20t",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "GT2 20-tooth timing pulley, 6 mm belt",
+  "revision": null,
+  "aliases": [
+    "GT2-20T",
+    "GT2 20-tooth timing pulley, 6 mm belt"
+  ],
+  "category": "belt-drive",
+  "summary": "GT2 20-tooth timing pulley, 6 mm belt from Generic (GT2). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Generic (GT2) and GT2 20-tooth timing pulley, 6 mm belt are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GT2 20 tooth pulley envelope is approximate. MPN is unverified.",
+    "envelope_mm": {
+      "width": 16.0,
+      "height": 16.0,
+      "depth": 20.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 16.0,
+        "in": 0.63,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 16.0,
+        "in": 0.63,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 20.0,
+        "in": 0.787,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://kernelcad.com/standards/gt2-timing-pulley/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "GT2 20-tooth timing pulley, 6 mm belt dimension source",
+      "url": "https://kernelcad.com/standards/gt2-timing-pulley/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "GT2 20 tooth pulley envelope is approximate. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "GT2 20 tooth pulley envelope is approximate. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

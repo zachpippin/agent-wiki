@@ -1,0 +1,76 @@
+{
+  "id": "goodman/gsxn403610",
+  "manufacturer": {
+    "name": "Goodman",
+    "slug": "goodman"
+  },
+  "mpn": "GSXN403610",
+  "mpn_slug": "gsxn403610",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "GSXN4 3 ton condenser",
+  "revision": null,
+  "aliases": [
+    "GSXN403610",
+    "GSXN4 3 ton condenser"
+  ],
+  "category": "hvac",
+  "summary": "GSXN4 3 ton condenser from Goodman. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Goodman and GSXN4 3 ton condenser are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Goodman GSXN403610 envelope is estimated. This is a representative model, not a confirmed owned unit.",
+    "envelope_mm": {
+      "width": 740.0,
+      "height": 740.0,
+      "depth": 740.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 740.0,
+        "in": 29.134,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 740.0,
+        "in": 29.134,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 740.0,
+        "in": 29.134,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/0691/2124/5505/files/ss-gsxn3.pdf?v=1713884261"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "GSXN4 3 ton condenser dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/0691/2124/5505/files/ss-gsxn3.pdf?v=1713884261",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Goodman GSXN403610 envelope is estimated. This is a representative model, not a confirmed owned unit."
+    }
+  ],
+  "accuracy_notes": "Goodman GSXN403610 envelope is estimated. This is a representative model, not a confirmed owned unit.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

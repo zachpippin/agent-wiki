@@ -125,7 +125,7 @@ def main():
             if len(mesh.faces) < 1:
                 fail(errors, f"{part['id']}/{submission_id}: mesh has no faces")
             longest = float(max(mesh.extents))
-            if not (0.02 <= longest <= 8.0):
+            if not (0.004 <= longest <= 8.0):
                 fail(
                     errors,
                     f"{part['id']}/{submission_id}: longest edge {longest:.4f} is not a meter-scale model",

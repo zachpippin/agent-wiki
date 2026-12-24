@@ -1,0 +1,76 @@
+{
+  "id": "mitsubishi-electric/mxz-multi-split-outdoor-unit",
+  "manufacturer": {
+    "name": "Mitsubishi Electric",
+    "slug": "mitsubishi-electric"
+  },
+  "mpn": "MXZ multi-split outdoor unit",
+  "mpn_slug": "mxz-multi-split-outdoor-unit",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "MXZ multi-split outdoor unit",
+  "revision": null,
+  "aliases": [
+    "MXZ multi-split outdoor unit",
+    "MXZ multi-split outdoor unit"
+  ],
+  "category": "hvac",
+  "summary": "MXZ multi-split outdoor unit from Mitsubishi Electric. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Mitsubishi Electric and MXZ multi-split outdoor unit are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Mitsubishi MXZ outdoor unit envelope is estimated. MPN is an unverified series.",
+    "envelope_mm": {
+      "width": 900.0,
+      "height": 700.0,
+      "depth": 320.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 900.0,
+        "in": 35.433,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 700.0,
+        "in": 27.559,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 320.0,
+        "in": 12.598,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://cdn.shopify.com/s/files/1/0795/1574/6606/files/Flyer_MXZ_Series-2021-05-web.pdf?v=1695125481"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "MXZ multi-split outdoor unit dimension source",
+      "url": "https://cdn.shopify.com/s/files/1/0795/1574/6606/files/Flyer_MXZ_Series-2021-05-web.pdf?v=1695125481",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Mitsubishi MXZ outdoor unit envelope is estimated. MPN is an unverified series."
+    }
+  ],
+  "accuracy_notes": "Mitsubishi MXZ outdoor unit envelope is estimated. MPN is an unverified series.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

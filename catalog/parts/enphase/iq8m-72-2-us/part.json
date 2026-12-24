@@ -1,0 +1,76 @@
+{
+  "id": "enphase/iq8m-72-2-us",
+  "manufacturer": {
+    "name": "Enphase",
+    "slug": "enphase"
+  },
+  "mpn": "IQ8M-72-2-US",
+  "mpn_slug": "iq8m-72-2-us",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "IQ8M microinverter",
+  "revision": null,
+  "aliases": [
+    "IQ8M-72-2-US",
+    "IQ8M microinverter"
+  ],
+  "category": "microinverter",
+  "summary": "IQ8M microinverter from Enphase. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Enphase and IQ8M microinverter are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Enphase IQ8M envelope is estimated.",
+    "envelope_mm": {
+      "width": 180.0,
+      "height": 40.0,
+      "depth": 170.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 40.0,
+        "in": 1.575,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 170.0,
+        "in": 6.693,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://enphase.com/download/iq8m-and-iq8a-microinverters-data-sheet"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "IQ8M microinverter dimension source",
+      "url": "https://enphase.com/download/iq8m-and-iq8a-microinverters-data-sheet",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Enphase IQ8M envelope is estimated."
+    }
+  ],
+  "accuracy_notes": "Enphase IQ8M envelope is estimated.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

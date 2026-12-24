@@ -1,0 +1,76 @@
+{
+  "id": "generic/2020",
+  "manufacturer": {
+    "name": "Generic (2020)",
+    "slug": "generic"
+  },
+  "mpn": "2020",
+  "mpn_slug": "2020",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "2020 metric aluminum extrusion 20 x 20 mm",
+  "revision": null,
+  "aliases": [
+    "2020",
+    "2020 metric aluminum extrusion 20 x 20 mm"
+  ],
+  "category": "extrusion-profile",
+  "summary": "2020 metric aluminum extrusion 20 x 20 mm from Generic (2020). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Generic (2020) and 2020 metric aluminum extrusion 20 x 20 mm are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "2020 extrusion is 20 x 20 mm. This mesh is a 1000 mm sample length. MPN is unverified.",
+    "envelope_mm": {
+      "width": 20.0,
+      "height": 20.0,
+      "depth": 1000.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 20.0,
+        "in": 0.787,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 20.0,
+        "in": 0.787,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 1000.0,
+        "in": 39.37,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://premiumalu.com/2020-aluminum-extrusion-guide/"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "2020 metric aluminum extrusion 20 x 20 mm dimension source",
+      "url": "https://premiumalu.com/2020-aluminum-extrusion-guide/",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "2020 extrusion is 20 x 20 mm. This mesh is a 1000 mm sample length. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "2020 extrusion is 20 x 20 mm. This mesh is a 1000 mm sample length. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

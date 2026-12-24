@@ -1,0 +1,76 @@
+{
+  "id": "wallbox/pulsar-plus-north-america",
+  "manufacturer": {
+    "name": "Wallbox",
+    "slug": "wallbox"
+  },
+  "mpn": "Pulsar Plus (North America)",
+  "mpn_slug": "pulsar-plus-north-america",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Pulsar Plus (North America)",
+  "revision": null,
+  "aliases": [
+    "Pulsar Plus (North America)",
+    "Pulsar Plus (North America)"
+  ],
+  "category": "ev-charging",
+  "summary": "Pulsar Plus (North America) from Wallbox. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Wallbox and Pulsar Plus (North America) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Wallbox Pulsar Plus envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 160.0,
+      "height": 160.0,
+      "depth": 70.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 160.0,
+        "in": 6.299,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 160.0,
+        "in": 6.299,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 70.0,
+        "in": 2.756,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://support.wallbox.com/wp-content/uploads/ht_kb/2024/10/Pulsar-Plus-NA_DS_en_20240310.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Pulsar Plus (North America) dimension source",
+      "url": "https://support.wallbox.com/wp-content/uploads/ht_kb/2024/10/Pulsar-Plus-NA_DS_en_20240310.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Wallbox Pulsar Plus envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Wallbox Pulsar Plus envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

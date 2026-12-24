@@ -1,0 +1,76 @@
+{
+  "id": "gma/gma-48x40",
+  "manufacturer": {
+    "name": "GMA (standard)",
+    "slug": "gma"
+  },
+  "mpn": "GMA 48x40",
+  "mpn_slug": "gma-48x40",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "North American 48 x 40 in pallet",
+  "revision": null,
+  "aliases": [
+    "GMA 48x40",
+    "North American 48 x 40 in pallet"
+  ],
+  "category": "standard-logistics",
+  "summary": "North American 48 x 40 in pallet from GMA (standard). First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "GMA (standard) and North American 48 x 40 in pallet are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate.",
+    "envelope_mm": {
+      "width": 1219.0,
+      "height": 140.0,
+      "depth": 1016.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 1219.0,
+        "in": 47.992,
+        "status": "approximate",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 140.0,
+        "in": 5.512,
+        "status": "approximate",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 1016.0,
+        "in": 40.0,
+        "status": "approximate",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.palletplaces.com/resources/pallet-sizes"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "North American 48 x 40 in pallet dimension source",
+      "url": "https://www.palletplaces.com/resources/pallet-sizes",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate."
+    }
+  ],
+  "accuracy_notes": "GMA pallet footprint is 48 x 40 in. Height varies and is recorded as approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

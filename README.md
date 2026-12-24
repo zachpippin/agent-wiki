@@ -43,12 +43,16 @@ python3 mcp/server.py
 
 ## Seed records
 
+The catalog holds the top 100 seed list in `docs/seeds/top100-seeds.csv`.
+
+The first four parts each have a procedural submission and a datasheet-traced submission:
+
 - Tesla Universal Wall Connector, family MPN `1734412-02-X`
 - Ufixed UEVST-05 pedestal
 - Tesla Powerwall 3, family `1707000-xx-y`
 - Tesla Powerwall 3 Expansion, family `1807000-xx-y`
 
-Each part has a procedural submission and a datasheet-traced submission. No official manufacturer CAD was found for either seed. See `docs/FINDING-OFFICIAL-MODELS.md`.
+The other 96 parts have one first-version submission. Adafruit `4884`, `2652`, and `64` redistribute MIT CAD from Adafruit CAD Parts. Other new parts are envelope meshes. Method C parts are marked low confidence. See `docs/FINDING-OFFICIAL-MODELS.md`.
 
 ## Licenses
 

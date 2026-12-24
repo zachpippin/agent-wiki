@@ -1,0 +1,76 @@
+{
+  "id": "google/nest-hub-2nd-gen",
+  "manufacturer": {
+    "name": "Google",
+    "slug": "google"
+  },
+  "mpn": "Nest Hub (2nd gen)",
+  "mpn_slug": "nest-hub-2nd-gen",
+  "mpn_status": "unverified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "Nest Hub (2nd gen)",
+  "revision": null,
+  "aliases": [
+    "Nest Hub (2nd gen)",
+    "Nest Hub (2nd gen)"
+  ],
+  "category": "smart-display",
+  "summary": "Nest Hub (2nd gen) from Google. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Google and Nest Hub (2nd gen) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Nest Hub 2nd gen envelope is estimated. MPN is unverified.",
+    "envelope_mm": {
+      "width": 180.0,
+      "height": 120.0,
+      "depth": 70.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 180.0,
+        "in": 7.087,
+        "status": "estimated",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 120.0,
+        "in": 4.724,
+        "status": "estimated",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 70.0,
+        "in": 2.756,
+        "status": "estimated",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://store.google.com/product/nest_hub_2nd_gen_specs?hl=en-US"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "Nest Hub (2nd gen) dimension source",
+      "url": "https://store.google.com/product/nest_hub_2nd_gen_specs?hl=en-US",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Nest Hub 2nd gen envelope is estimated. MPN is unverified."
+    }
+  ],
+  "accuracy_notes": "Nest Hub 2nd gen envelope is estimated. MPN is unverified.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

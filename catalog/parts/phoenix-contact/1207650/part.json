@@ -1,0 +1,77 @@
+{
+  "id": "phoenix-contact/1207650",
+  "manufacturer": {
+    "name": "Phoenix Contact",
+    "slug": "phoenix-contact"
+  },
+  "mpn": "1207650",
+  "mpn_slug": "1207650",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "NS 35/7.5 perforated DIN rail, 500 mm",
+  "revision": null,
+  "aliases": [
+    "1207650",
+    "NS 35/7.5 perforated DIN rail, 500 mm"
+  ],
+  "category": "din-rail",
+  "summary": "NS 35/7.5 perforated DIN rail, 500 mm from Phoenix Contact. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Phoenix Contact and NS 35/7.5 perforated DIN rail, 500 mm are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long.",
+    "envelope_mm": {
+      "width": 35.0,
+      "height": 7.5,
+      "depth": 500.0
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 35.0,
+        "in": 1.378,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 7.5,
+        "in": 0.295,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 500.0,
+        "in": 19.685,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://www.3dfindit.com/en/cad-bim-library/manufacturer/phoenix-contact?path=phoenix_contact",
+      "https://www.rastro.ai/resources/din-rail-dimensions-ts-35-ts-32-ts-15-chart"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "NS 35/7.5 perforated DIN rail, 500 mm dimension source",
+      "url": "https://www.rastro.ai/resources/din-rail-dimensions-ts-35-ts-32-ts-15-chart",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "spec_page",
+      "notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long."
+    }
+  ],
+  "accuracy_notes": "Phoenix Contact 1207650 is NS 35/7.5 rail, 500 mm long.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}

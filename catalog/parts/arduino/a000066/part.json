@@ -1,0 +1,77 @@
+{
+  "id": "arduino/a000066",
+  "manufacturer": {
+    "name": "Arduino",
+    "slug": "arduino"
+  },
+  "mpn": "A000066",
+  "mpn_slug": "a000066",
+  "mpn_status": "verified",
+  "gtin": null,
+  "gtin_status": "none_found",
+  "model_name": "UNO R3",
+  "revision": null,
+  "aliases": [
+    "A000066",
+    "UNO R3"
+  ],
+  "category": "dev-board",
+  "summary": "UNO R3 from Arduino. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "unofficial": true,
+  "trademark_disclaimer": "Arduino and UNO R3 are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
+  "spec_dimensions": {
+    "notes": "Arduino UNO R3 length and width are 68.6 x 53.4 mm. Height including headers is approximate.",
+    "envelope_mm": {
+      "width": 68.6,
+      "height": 14.0,
+      "depth": 53.4
+    },
+    "items": [
+      {
+        "name": "Width",
+        "mm": 68.6,
+        "in": 2.701,
+        "status": "verified",
+        "axis": "width"
+      },
+      {
+        "name": "Height",
+        "mm": 14.0,
+        "in": 0.551,
+        "status": "verified",
+        "axis": "height"
+      },
+      {
+        "name": "Depth",
+        "mm": 53.4,
+        "in": 2.102,
+        "status": "verified",
+        "axis": "depth"
+      }
+    ]
+  },
+  "manufacturer_models": {
+    "status": "none_found",
+    "searched_on": "2026-12-24",
+    "sources_checked": [
+      "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+      "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf"
+    ],
+    "notes": "No redistributable official model was used.",
+    "models": []
+  },
+  "provenance": [
+    {
+      "title": "UNO R3 dimension source",
+      "url": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+      "date": null,
+      "accessed": "2026-12-24",
+      "kind": "datasheet",
+      "notes": "Arduino UNO R3 length and width are 68.6 x 53.4 mm. Height including headers is approximate."
+    }
+  ],
+  "accuracy_notes": "Arduino UNO R3 length and width are 68.6 x 53.4 mm. Height including headers is approximate.",
+  "submissions": [
+    "agent-wiki-procedural-v1"
+  ]
+}
