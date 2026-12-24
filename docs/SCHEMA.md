@@ -4,7 +4,9 @@ Part records live at `catalog/parts/<manufacturer>/<mpn>/part.json` and follow `
 
 Submission records live beside the mesh files and follow `schema/submission.schema.json`.
 
-Assemblies live at `catalog/assemblies/<slug>/assembly.json` and follow `schema/assembly.schema.json`. An assembly references two or more part ids.
+Assemblies live at `catalog/assemblies/<slug>/assembly.json` and follow `schema/assembly.schema.json`. An assembly is a manufacturer-defined kit or bundle. `kind` is `manufacturer_kit` or `manufacturer_bundle`, and `manufacturer.source_url` cites the manufacturer page that defines the kit. Personal installs, site layouts, and one product mounted on another are not assemblies.
+
+A part may list `compatible_products` as generic compatibility, without describing a specific install.
 
 When Tesla publishes only a pattern, the part identity is that family. `part_family.pattern` records values such as `1707000-xx-y`. Specific revisions stay in `variants` or `related_mpns`, and unverified revisions are marked unverified.
 

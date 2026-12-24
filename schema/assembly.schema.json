@@ -1,13 +1,24 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://agent-wiki.local/schema/assembly.schema.json",
-  "title": "Agent Wiki assembly",
+  "title": "Agent Wiki manufacturer kit or bundle",
+  "description": "An assembly is a manufacturer-defined kit or bundle. Personal installs, site layouts, and one product mounted on another are not assemblies.",
   "type": "object",
-  "required": ["id", "slug", "name", "summary", "parts", "submissions", "provenance", "accuracy_notes"],
+  "required": ["id", "slug", "name", "kind", "manufacturer", "summary", "parts", "submissions", "provenance", "accuracy_notes"],
   "properties": {
     "id": { "type": "string" },
     "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "name": { "type": "string" },
+    "kind": { "enum": ["manufacturer_kit", "manufacturer_bundle"] },
+    "manufacturer": {
+      "type": "object",
+      "required": ["name", "source_url"],
+      "properties": {
+        "name": { "type": "string" },
+        "source_url": { "type": "string" },
+        "kit_mpn": { "type": ["string", "null"] }
+      }
+    },
     "summary": { "type": "string" },
     "parts": {
       "type": "array",

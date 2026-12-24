@@ -19,9 +19,9 @@ Keep the part identity. Add a new submission folder with its own author, license
 
 If the manufacturer publishes a model, add it as a manufacturer verified record. Redistribute the file only when the license allows. Otherwise store the link and metadata. See `docs/FINDING-OFFICIAL-MODELS.md`.
 
-## Assemblies
+## Manufacturer kits and bundles
 
-If a model is two catalog parts mounted together, add an assembly under `catalog/assemblies/<slug>/` and reference both part ids.
+An assembly is only a manufacturer-defined kit or bundle. Record `kind` as `manufacturer_kit` or `manufacturer_bundle`, name the manufacturer, and cite the manufacturer source that defines the kit. Do not add a personal install, a site layout, a measured gap between separately installed products, or one product mounted on another.
 
 ## What not to commit
 

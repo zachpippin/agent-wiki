@@ -3,7 +3,7 @@
 
 Tools:
   search_objects: search by text, MPN, or GTIN
-  get_object: fetch one part or assembly by id, MPN, or GTIN
+  get_object: fetch one part or manufacturer kit by id, MPN, or GTIN
 """
 
 from __future__ import annotations
@@ -101,7 +101,7 @@ def handle(msg: dict):
                     },
                     {
                         "name": "get_object",
-                        "description": "Get one part or assembly by id, MPN, or GTIN. Returns the best submission by default plus the full scoreboard.",
+                        "description": "Get one part or manufacturer kit by id, MPN, or GTIN. Returns the best submission by default plus the full scoreboard.",
                         "inputSchema": {
                             "type": "object",
                             "properties": {"query": {"type": "string"}},

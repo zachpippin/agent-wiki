@@ -16,7 +16,7 @@
   ],
   "related_mpns": [],
   "category": "ev-fixture",
-  "summary": "Freestanding black pedestal with a square post, flat back panel, overhanging roof, and square base plate. Intended to mount a wall connector when no wall is available.",
+  "summary": "Freestanding black pedestal with a square post, flat back panel, overhanging roof, and square base plate. The back panel is a generic mount surface for a wall connector.",
   "unofficial": true,
   "trademark_disclaimer": "Ufixed is a trademark of its owner. This record is an unofficial independent model made from the published dimension diagram. It is not endorsed by Ufixed. No Ufixed logos or product photographs are included.",
   "spec_dimensions": {
@@ -88,6 +88,23 @@
       "notes": "Used only to confirm the manufacturer part number UEVST-05. Retail claims are not copied into the catalog."
     }
   ],
-  "accuracy_notes": "The diagram labels a 4 in post, 11 x 7.17 in roof, 16.5 in back panel, 7.9 in base plate, and about 47 in to the hood. The 47 in label is ambiguous. One submission fits overall height to a 40.25 in installed measurement and omits the base plate. The procedural submission follows the 47 in hood height and includes the base plate.",
+  "compatible_products": [
+    {
+      "name": "Wall-mounted EV connectors",
+      "note": "The flat back panel is a generic mount surface for a wall connector. The hole pattern is not published on the dimension diagram.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    },
+    {
+      "name": "Tesla Mobile Connector",
+      "note": "Named as compatible on the Ufixed product page.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    },
+    {
+      "name": "J1772 connectors",
+      "note": "Named as compatible on the Ufixed product page.",
+      "source_url": "https://ufixed.net/products/weatherproof-pedestal-with-roof-for-tesla-gen3-ev-charging-stations-heavy-duty-stand-with-top-cover-compatible-with-tesla-mobile-connector-j1772"
+    }
+  ],
+  "accuracy_notes": "The diagram labels a 4 in post, 11 x 7.17 in roof, 16.5 in back panel, 7.9 in base plate, and about 47 in to the hood. The 47 in label is ambiguous. The home twin submission models overall height as 40.25 in and omits the base plate. The procedural submission follows the 47 in hood height and includes the base plate.",
   "submissions": ["zach-pippin-home-twin-v1", "agent-wiki-procedural-v1"]
 }

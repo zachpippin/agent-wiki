@@ -7,7 +7,7 @@ labels: vote
 
 ## Submission
 
-- Part or assembly id:
+- Part or manufacturer kit id:
 - Submission id:
 - Author:
 

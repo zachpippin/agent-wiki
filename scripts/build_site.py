@@ -38,7 +38,6 @@ def page(title: str, body: str, path_hint: str = "") -> str:
     <a class="brand" href="/">{e(name)}<span>Open shelf of dimensioned product models</span></a>
     <nav>
       <a href="/catalog">Catalog</a>
-      <a href="/assemblies/tesla-uwc-on-ufixed-uevst-05">Assembly</a>
       <a href="/docs/scoring">Scoring</a>
       <a href="/llms.txt">llms.txt</a>
       <a href="{e(SITE['repo_url'])}">GitHub</a>
@@ -132,7 +131,13 @@ def md_part(part: dict, submissions: list[dict], best: str) -> str:
     ]
     for item in part["spec_dimensions"]["items"]:
         lines.append(f"- {item['name']}: {item['in']} in / {item['mm']} mm ({item['status']})")
-    lines += ["", "## Manufacturer models", "", part["manufacturer_models"]["notes"], "", "## Submissions", ""]
+    lines += ["", "## Manufacturer models", "", part["manufacturer_models"]["notes"], ""]
+    if part.get("compatible_products"):
+        lines += ["## Compatible products", ""]
+        for item in part["compatible_products"]:
+            lines.append(f"- {item['name']}: {item['note']}")
+        lines.append("")
+    lines += ["## Submissions", ""]
     for sub in submissions:
         score = sub.get("score") or {}
         vote_url = vote_issue_url(sub)
@@ -280,6 +285,9 @@ def render_part(part_dir: Path, part: dict) -> str:
     related = "".join(
         f"<li>{e(item['mpn'])}: {e(item['note'])} ({e(item['status'])})</li>" for item in part.get("related_mpns") or []
     ) or "<li>None recorded.</li>"
+    compatible = "".join(
+        f"<li>{e(item['name'])}: {e(item['note'])}</li>" for item in part.get("compatible_products") or []
+    )
     provenance = "".join(
         f"<li><a href='{e(src['url'])}'>{e(src['title'])}</a> · {e(src.get('date') or 'undated')} · accessed {e(src['accessed'])}</li>"
         for src in part["provenance"]
@@ -319,6 +327,7 @@ def render_part(part_dir: Path, part: dict) -> str:
     <section>
       <h2>Related part numbers</h2>
       <ul>{related}</ul>
+      {f"<h2>Compatible products</h2><ul>{compatible}</ul>" if compatible else ""}
       <h2>Provenance</h2>
       <ul>{provenance}</ul>
       <h2>Accuracy</h2>
@@ -433,9 +442,10 @@ def llms_text(index: dict, full: bool) -> str:
             lines.append(f"  - page: {part['url']}")
             lines.append(f"  - markdown: {part['markdown']}")
             lines.append(f"  - best: {part['best_submission']}")
-    lines += ["", "## Assemblies", ""]
-    for assembly in index["assemblies"]:
-        lines.append(f"- [{assembly['name']}]({assembly['json']})")
+    if index["assemblies"]:
+        lines += ["", "## Manufacturer kits and bundles", ""]
+        for assembly in index["assemblies"]:
+            lines.append(f"- [{assembly['name']}]({assembly['json']})")
     lines += [
         "",
         "## Other endpoints",

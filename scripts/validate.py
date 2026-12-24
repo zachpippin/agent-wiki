@@ -136,6 +136,11 @@ def main():
             jsonschema.validate(assembly, ASSEMBLY_SCHEMA)
         except jsonschema.ValidationError as exc:
             fail(errors, f"{assembly.get('id')}: assembly schema: {exc.message}")
+        if assembly.get("kind") not in {"manufacturer_kit", "manufacturer_bundle"}:
+            fail(errors, f"{assembly.get('id')}: assembly kind must be a manufacturer kit or bundle")
+        manufacturer = assembly.get("manufacturer") or {}
+        if not manufacturer.get("source_url"):
+            fail(errors, f"{assembly.get('id')}: manufacturer kit or bundle needs a manufacturer source URL")
         for submission_id in assembly.get("submissions") or []:
             submission = load_submission(assembly_dir, submission_id)
             try:

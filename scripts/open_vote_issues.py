@@ -77,7 +77,7 @@ def issue_title(catalog_id: str, submission_id: str) -> str:
 def issue_body(catalog_id: str, submission: dict) -> str:
     return (
         "## Submission\n\n"
-        f"- Part or assembly id: {catalog_id}\n"
+        f"- Part or manufacturer kit id: {catalog_id}\n"
         f"- Submission id: {submission['id']}\n"
         f"- Author: {submission['author']}\n\n"
         "## How to vote\n\n"
