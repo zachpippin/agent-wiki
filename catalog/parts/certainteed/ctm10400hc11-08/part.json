@@ -1,6 +1,6 @@
 {
   "id": "certainteed/ctm10400hc11-08",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "CertainTeed",
     "slug": "certainteed"
@@ -17,7 +17,7 @@
     "Solstice 400 W half-cell module"
   ],
   "category": "solar-panel",
-  "summary": "Solstice 400 W half-cell module from CertainTeed. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "CertainTeed Solstice 400 W half-cell module, 1133 x 1721 x 30 mm, with a black frame, glass face, cell grid, busbars, and rear junction box. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "CertainTeed and Solstice 400 W half-cell module are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

@@ -9,25 +9,25 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method A. Shape class: disc.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch3.py"
   },
   "bounding_box_mm": {
-    "width": 103.89,
-    "height": 103.89,
-    "depth": 103.89
+    "width": 103.8,
+    "height": 103.8,
+    "depth": 25.2
   },
   "dimension_tolerance_mm": 8.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted."
     }
   ],
-  "accuracy_notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted. Measured mesh box is 103.89 x 103.89 x 103.89 mm. Confidence: verified.",
+  "accuracy_notes": "ecobee lists Smart Thermostat Premium as 103.89 x 103.89 x 25.9 mm. The trim plate is omitted. Measured mesh box is 103.8 x 103.8 x 25.2 mm. Confidence: verified.",
   "vote_issue": 37,
   "optimize_hook": "scripts/optimize.py"
 }

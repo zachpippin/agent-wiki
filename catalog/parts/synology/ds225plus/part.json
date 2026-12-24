@@ -1,6 +1,6 @@
 {
   "id": "synology/ds225plus",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Synology",
     "slug": "synology"
@@ -17,7 +17,7 @@
     "DiskStation DS225+"
   ],
   "category": "nas",
-  "summary": "DiskStation DS225+ from Synology. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Synology DiskStation DS225+ two-bay NAS, 108 x 165 x 232.2 mm, with front drive trays, status LEDs, power button, USB, and a rear fan. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Synology and DiskStation DS225+ are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {

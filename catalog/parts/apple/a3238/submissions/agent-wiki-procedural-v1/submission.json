@@ -9,25 +9,25 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_tier": "community",
-  "method": "Procedural envelope mesh from published dimensions. Method B. Shape class: box.",
+  "method": "Blender form model from manufacturer or standard dimensions. No logo or wordmark is modeled.",
   "mesh": {
     "units": "m",
     "up_axis": "Y",
     "forward_axis": "-Z",
     "origin": "Centered on X and Z, bottom at Y = 0.",
-    "scope": "Envelope or converted official solid. No logo geometry is added."
+    "scope": "Form model with the product silhouette, openings, and separate materials. No logo geometry is added."
   },
   "files": {
     "glb": "model.glb",
     "stl": "model.stl",
     "usdz": "model.usdz",
     "preview": "preview.png",
-    "generator": "scripts/generate_top100.py"
+    "generator": "scripts/model_wave1_batch3.py"
   },
   "bounding_box_mm": {
     "width": 127.0,
     "height": 50.0,
-    "depth": 127.0
+    "depth": 128.5
   },
   "dimension_tolerance_mm": 8.0,
   "provenance": [
@@ -40,7 +40,7 @@
       "notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in."
     }
   ],
-  "accuracy_notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in. Measured mesh box is 127.0 x 50.0 x 127.0 mm. Confidence: verified.",
+  "accuracy_notes": "Apple lists Mac mini 2024 as 5.0 x 5.0 x 2.0 in. Measured mesh box is 127.0 x 50.0 x 128.5 mm. Confidence: verified.",
   "vote_issue": 23,
   "optimize_hook": "scripts/optimize.py"
 }

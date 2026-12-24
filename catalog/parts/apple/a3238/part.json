@@ -1,6 +1,6 @@
 {
   "id": "apple/a3238",
-  "status": "draft",
+  "status": "published",
   "manufacturer": {
     "name": "Apple",
     "slug": "apple"
@@ -17,7 +17,7 @@
     "Mac mini (2024, M4)"
   ],
   "category": "mini-pc",
-  "summary": "Mac mini (2024, M4) from Apple. First catalog mesh is an envelope model for lookup and layout, not a detailed surface model.",
+  "summary": "Apple Mac mini (2024, M4), 127 x 127 x 50 mm, with a rounded aluminum body, circular foot, front USB-C and headphone jack, and rear ports. No logo is modeled.",
   "unofficial": true,
   "trademark_disclaimer": "Apple and Mac mini (2024, M4) are trademarks of their owners. This record is unofficial. No logo or wordmark is modeled.",
   "spec_dimensions": {
