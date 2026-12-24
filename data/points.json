@@ -1,7 +1,7 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-24T05:18:05Z",
   "policy": "bragging-rights",
-  "note": "Scan points are bragging rights only. No money, prizes, or payouts. The ledger starts empty until a verified scan is merged and community review does not flag it.",
+  "note": "Scan points are bragging rights only. No money, prizes, or payouts. Points finalize after a maintainer merge and only when community votes do not flag the scan.",
   "contributors": {},
   "pending": [],
   "finalized": [],
