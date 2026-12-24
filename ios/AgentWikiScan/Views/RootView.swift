@@ -4,37 +4,19 @@ struct RootView: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        VStack(spacing: 0) {
-            Group {
-                switch model.selectedTab {
-                case .shelf:
-                    BrowseView()
-                case .scan:
-                    ScanFlowView()
-                case .you:
-                    ProfileView()
-                }
+        Group {
+            switch model.selectedTab {
+            case .shelf:
+                BrowseView()
+            case .scan:
+                ScanFlowView()
+            case .you:
+                ProfileView()
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-
-            HStack(spacing: 0) {
-                ForEach(AppModel.Tab.allCases, id: \.self) { tab in
-                    Button {
-                        model.selectedTab = tab
-                    } label: {
-                        Text(tab.rawValue.uppercased())
-                            .font(Theme.mono(12, medium: true))
-                            .tracking(1.4)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 16)
-                            .foregroundStyle(model.selectedTab == tab ? Theme.panel : Theme.ink)
-                            .background(model.selectedTab == tab ? Theme.ink : Theme.paper2)
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("tab.\(tab.rawValue.lowercased())")
-                }
-            }
-            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            tabBar
         }
         .paperScreen()
         .task {
@@ -42,6 +24,32 @@ struct RootView: View {
                 await model.loadShelf()
             }
             await applyUITestScreen()
+        }
+    }
+
+    private var tabBar: some View {
+        GeometryReader { geo in
+            HStack(spacing: 0) {
+                ForEach(AppModel.Tab.allCases, id: \.self) { tab in
+                    Text(tab.rawValue.uppercased())
+                        .font(Theme.mono(12, medium: true))
+                        .tracking(1.4)
+                        .foregroundStyle(model.selectedTab == tab ? Theme.panel : Theme.ink)
+                        .frame(width: geo.size.width / CGFloat(AppModel.Tab.allCases.count), height: 48)
+                        .background(model.selectedTab == tab ? Theme.ink : Theme.paper2)
+                        .contentShape(Rectangle())
+                        .onTapGesture { model.selectedTab = tab }
+                        .accessibilityAddTraits(.isButton)
+                        .accessibilityIdentifier("tab.\(tab.rawValue.lowercased())")
+                }
+            }
+        }
+        .frame(height: 48)
+        .background(Theme.paper2)
+        .overlay(alignment: .top) {
+            Rectangle()
+                .fill(Theme.ink)
+                .frame(height: 1)
         }
     }
 

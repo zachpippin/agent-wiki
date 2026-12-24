@@ -33,6 +33,17 @@ final class CatalogParserTests: XCTestCase {
         XCTAssertEqual(liveWanted[0].modelName, "1734411")
         XCTAssertEqual(liveWanted[0].pointsAvailable, 150)
 
+        let familyNote = try CatalogParser.parseWanted(Data("""
+        {"items":[
+          {"kind":"unmodeled_part_number","manufacturer":"Tesla","part_number":"1734412-XX-X","name":"Install manual family identifier.","reason":"Related manufacturer part number with no catalog model yet.","points_available":150},
+          {"kind":"published_unscanned","id":"skf/608-2z","manufacturer":"SKF","part_number":"608-2Z","name":"608-2Z deep groove ball bearing","reason":"Published catalog model with no verified scan yet.","points_available":80},
+          {"kind":"published_unscanned","id":"tesla/1707000-xx-y","manufacturer":"Tesla","part_number":"1707000-xx-y","name":"Powerwall 3","reason":"Published catalog model with no verified scan yet.","points_available":80}
+        ]}
+        """.utf8))
+        XCTAssertEqual(familyNote.map(\.partNumber), ["608-2Z", "1707000-xx-y"])
+        XCTAssertEqual(familyNote[0].modelName, "608-2Z deep groove ball bearing")
+        XCTAssertFalse(familyNote.contains(where: { $0.modelName.localizedCaseInsensitiveContains("identifier") }))
+
         let liveBoard = try CatalogParser.parseLeaderboard(Data("""
         {"leaders":[],"catalog_contributors":[{"name":"Zach Pippin","catalog_submissions":4}]}
         """.utf8))

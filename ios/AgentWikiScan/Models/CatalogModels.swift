@@ -53,6 +53,7 @@ struct WantedItem: Equatable, Identifiable {
     var reason: String
     var currentBest: String?
     var catalogPartID: String?
+    var kind: String?
 }
 
 struct LeaderboardEntry: Equatable, Identifiable {
@@ -189,10 +190,12 @@ enum CatalogParser {
             let manufacturer = string(row["manufacturer"])
                 ?? (row["manufacturer"] as? [String: Any]).flatMap { string($0["name"]) }
                 ?? ""
+            let rawName = string(row["model_name"]) ?? string(row["name"]) ?? mpn
+            let kind = string(row["kind"])
+            guard isRealWantedPart(partNumber: mpn, name: rawName, kind: kind) else { return nil }
             let points = int(row["points"]) ?? int(row["points_available"]) ?? int(row["pointsAvailable"]) ?? 0
             let id = string(row["id"]) ?? string(row["part_slug"]) ?? "\(manufacturer)/\(mpn)"
-            let rawName = string(row["model_name"]) ?? string(row["name"]) ?? mpn
-            let displayName = rawName.count > 56 ? mpn : rawName
+            let displayName = displayNameForWanted(partNumber: mpn, name: rawName)
             return WantedItem(
                 id: id,
                 manufacturer: manufacturer,
@@ -201,9 +204,58 @@ enum CatalogParser {
                 pointsAvailable: points,
                 reason: string(row["reason"]) ?? string(row["why"]) ?? rawName,
                 currentBest: string(row["current_best_scan"]) ?? string(row["current_best"]) ?? string(row["best_submission"]),
-                catalogPartID: string(row["part_id"]) ?? string(row["id"])
+                catalogPartID: string(row["part_id"]) ?? string(row["id"]),
+                kind: kind
             )
         }
+    }
+
+    static func isRealWantedPart(partNumber: String, name: String, kind: String?) -> Bool {
+        let mpn = partNumber.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !mpn.isEmpty else { return false }
+        if looksLikeDocumentationNote(mpn) { return false }
+        if hasFamilyWildcard(mpn) {
+            // Catalog family keys such as 1707000-xx-y stay. Bare manual identifiers do not.
+            if kind == "unmodeled_part_number" || looksLikeDocumentationNote(name) {
+                return false
+            }
+        }
+        return true
+    }
+
+    static func displayNameForWanted(partNumber: String, name: String) -> String {
+        if looksLikeDocumentationNote(name) || name.count > 56 {
+            return partNumber
+        }
+        return name
+    }
+
+    static func looksLikeDocumentationNote(_ name: String) -> Bool {
+        let lowered = name.lowercased()
+        let markers = [
+            "identifier",
+            "install manual",
+            "installer manual",
+            "application note",
+            "guidance says",
+            "replacement family",
+            "listed on the",
+            "installation sheet",
+            "family identifier"
+        ]
+        if markers.contains(where: { lowered.contains($0) }) { return true }
+        return name.count > 72 && name.contains(".")
+    }
+
+    static func hasFamilyWildcard(_ partNumber: String) -> Bool {
+        let tokens = partNumber.uppercased().split { $0 == "-" || $0 == " " || $0 == "_" }
+        return tokens.contains { token in
+            !token.isEmpty && token.allSatisfy { $0 == "X" }
+        } || hasDoubleXWildcard(partNumber)
+    }
+
+    static func hasDoubleXWildcard(_ partNumber: String) -> Bool {
+        partNumber.range(of: #"(^|[-_ ])x{2,}([-_ ]|$)"#, options: [.regularExpression, .caseInsensitive]) != nil
     }
 
     static func parseLeaderboard(_ data: Data) throws -> [LeaderboardEntry] {
@@ -245,7 +297,8 @@ enum CatalogParser {
                 pointsAvailable: beatPoints,
                 reason: "A higher-detail verified scan that beats the current best can earn points.",
                 currentBest: part.bestSubmission,
-                catalogPartID: part.id
+                catalogPartID: part.id,
+                kind: "published_unscanned"
             )
         }
     }
