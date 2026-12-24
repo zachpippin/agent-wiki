@@ -4,6 +4,10 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+  issues: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -16,7 +20,16 @@ jobs:
         run: python3 -m pip install trimesh jsonschema numpy
       - name: Validate manifests and meshes
         run: python3 scripts/validate.py
+      - name: Check published parts
+        run: python3 scripts/test_published.py
+      - name: Check model feedback triage
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/check_model_feedback.py
       - name: Score submissions
         run: python3 scripts/score.py
       - name: Build site
         run: python3 scripts/build_site.py
+      - name: Smoke test built site
+        run: python3 scripts/smoke_site.py --dist dist

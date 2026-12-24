@@ -7,6 +7,7 @@ import html
 import json
 import shutil
 from pathlib import Path
+from urllib.parse import urlencode
 
 from awlib import ROOT, SITE, file_record, iter_assemblies, iter_published_parts, load_json, load_submission, part_url, submission_dir
 from score import main as score_main
@@ -294,6 +295,19 @@ def render_part(part_dir: Path, part: dict) -> str:
         f"<li><a href='{e(src['url'])}'>{e(src['title'])}</a> · {e(src.get('date') or 'undated')} · accessed {e(src['accessed'])}</li>"
         for src in part["provenance"]
     )
+    feedback_query = urlencode(
+        {
+            "labels": "model-feedback",
+            "title": f"Model feedback: {part['mpn']}",
+            "body": (
+                f"Part: {part['id']}\n"
+                f"MPN: {part['mpn']}\n"
+                f"Page: {SITE['site_url']}{part_url(part)}\n\n"
+                "What looks wrong with this model?\n"
+            ),
+        }
+    )
+    feedback_url = f"{SITE['repo_url']}/issues/new?{feedback_query}"
     body = f"""
     <div class="kicker">{e(part['manufacturer']['name'])} · {e(part['mpn'])} · {e(part['mpn_status'])}</div>
     <h1>{e(part['model_name'])}</h1>
@@ -306,6 +320,7 @@ def render_part(part_dir: Path, part: dict) -> str:
         </div>
         <div class="downloads">{''.join(downloads)}</div>
         <p class="meta">Viewer shows the current best submission: {e(best)}. <a href="{part_url(part)}.json">JSON</a> · <a href="{part_url(part)}.md">Markdown</a></p>
+        <p class="feedback"><a href="{e(feedback_url)}">Report a problem with this model</a></p>
       </div>
       <div>
         <h2>Dimensions</h2>
@@ -482,6 +497,10 @@ def main():
             if doc.suffix == ".md":
                 write(DIST / "docs" / doc.stem.lower() / "index.html", page(doc.stem, f"<pre>{e(doc.read_text())}</pre>", f"/docs/{doc.stem.lower()}"))
                 copy_file(doc, DIST / "docs" / f"{doc.stem.lower()}.md")
+        elif doc.is_dir() and doc.name == "previews":
+            for preview in doc.rglob("*"):
+                if preview.is_file():
+                    copy_file(preview, DIST / "docs" / "previews" / preview.relative_to(doc))
 
     parts = list(iter_published_parts())
     assemblies = list(iter_assemblies())

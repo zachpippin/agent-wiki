@@ -10,6 +10,8 @@ The site name lives in `config/site.json`.
 - `catalog/assemblies/<slug>/` holds manufacturer-defined kits or bundles. Personal installs are not catalog records.
 - `schema/` holds the JSON schemas.
 - `scripts/validate.py` checks manifests, mesh scale, and the published quality bar.
+- `scripts/test_published.py` checks published meshes, spec envelopes, and committed preview renders.
+- `scripts/smoke_site.py` checks the built or deployed site, including part pages and agent endpoints.
 - Draft parts stay in `catalog/` and are omitted from the public site until they graduate.
 - `scripts/score.py` publishes the open score.
 - `scripts/fetch_votes.py` reads +1 reactions from each submission vote issue.
@@ -22,7 +24,9 @@ The site name lives in `config/site.json`.
 ```
 python3 -m pip install trimesh jsonschema numpy
 python3 scripts/validate.py
+python3 scripts/test_published.py
 python3 scripts/build_site.py
+python3 scripts/smoke_site.py --dist dist
 python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```
 
